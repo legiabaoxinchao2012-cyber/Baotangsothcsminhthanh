@@ -1,0 +1,2328 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Di sản Văn hóa Đồng Nai - Hành Trình Trở Về Đất Linh Thiêng</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        heritage: {
+                            bg: '#FAF6EE',        // Giấy dó kem ấm
+                            card: '#FFFDF8',      // Nền thẻ sáng
+                            dark: '#1C1917',      // Mực tàu trầm
+                            gold: '#D4AF37',      // Vàng đồng cổ điển
+                            goldLight: '#F4E7C3', // Vàng nhạt
+                            red: '#8B261D',       // Đỏ gạch Trấn Biên
+                            jade: '#1B4D3E',      // Xanh ngọc bích gốm Biên Hòa
+                            jadeLight: '#E4EFEA', // Xanh ngọc nhạt
+                        }
+                    },
+                    animation: {
+                        'spin-slow': 'spin 90s linear infinite',
+                        'spin-reverse-slow': 'spinReverse 120s linear infinite',
+                        'pulse-glow': 'pulseGlow 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        spinReverse: {
+                            '0%': { transform: 'rotate(360deg)' },
+                            '100%': { transform: 'rotate(0deg)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: '0.22', transform: 'scale(1)' },
+                            '50%': { opacity: '0.36', transform: 'scale(1.03)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Nền giấy dó và họa tiết trống đồng Đông Sơn tinh xảo */
+        body {
+            background-color: #FAF6EE;
+            color: #1C1917;
+        }
+        .hero-royal-bg {
+            background: radial-gradient(circle at 50% 45%, #235E4C 0%, #163B30 48%, #1C1917 100%);
+        }
+        .drum-glow {
+            filter: drop-shadow(0 0 24px rgba(212, 175, 55, 0.35));
+        }
+        /* Thanh cuộn tinh tế */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6EE;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8B261D;
+        }
+        /* Con trỏ kéo 360 độ */
+        .cursor-grab-360 {
+            cursor: grab;
+        }
+        .cursor-grab-360:active {
+            cursor: grabbing;
+        }
+        /* Hiệu ứng sóng hotspot trong 360 VR */
+        @keyframes rippleRing {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            100% { transform: scale(1.9); opacity: 0; }
+        }
+        .hotspot-ripple::before {
+            content: '';
+            position: absolute;
+            inset: -6px;
+            border-radius: 9999px;
+            border: 2px solid #D4AF37;
+            animation: rippleRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-heritage-gold selection:text-heritage-dark overflow-x-hidden">
+
+    <!-- ==================== WATERMARK TRỐNG ĐỒNG ĐÔNG SƠN XOAY NỀN TOÀN TRANG ==================== -->
+    <div class="fixed inset-0 pointer-events-none z-0 flex items-center justify-center overflow-hidden opacity-[0.06]">
+        <svg class="w-[820px] h-[820px] md:w-[1150px] md:h-[1150px] animate-spin-slow" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Các vòng đồng tâm Trống đồng Đông Sơn -->
+            <circle cx="200" cy="200" r="194" stroke="#8B261D" stroke-width="2"/>
+            <circle cx="200" cy="200" r="186" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <circle cx="200" cy="200" r="168" stroke="#1B4D3E" stroke-width="2"/>
+            <circle cx="200" cy="200" r="145" stroke="#8B261D" stroke-width="1.5" stroke-dasharray="8 6"/>
+            <circle cx="200" cy="200" r="120" stroke="#D4AF37" stroke-width="2"/>
+            <circle cx="200" cy="200" r="95" stroke="#1B4D3E" stroke-width="1.5"/>
+            <circle cx="200" cy="200" r="68" stroke="#8B261D" stroke-width="2"/>
+            <circle cx="200" cy="200" r="42" stroke="#D4AF37" stroke-width="1.5"/>
+            <!-- Ngôi sao 12 cánh trung tâm -->
+            <g fill="#8B261D">
+                <polygon points="200,158 205,182 200,200 195,182"/>
+                <polygon points="200,242 205,218 200,200 195,218"/>
+                <polygon points="158,200 182,195 200,200 182,205"/>
+                <polygon points="242,200 218,195 200,200 218,205"/>
+                <polygon points="170,170 190,184 200,200 184,190"/>
+                <polygon points="230,230 210,216 200,200 216,210"/>
+                <polygon points="230,170 216,190 200,200 210,184"/>
+                <polygon points="170,230 184,210 200,200 190,216"/>
+            </g>
+            <!-- Chim Lạc cách điệu 4 hướng -->
+            <g stroke="#1B4D3E" stroke-width="2" fill="#D4AF37">
+                <path d="M200 44 L214 56 L200 52 L186 56 Z"/>
+                <path d="M200 356 L214 344 L200 348 L186 344 Z"/>
+                <path d="M44 200 L56 186 L52 200 L56 214 Z"/>
+                <path d="M356 200 L344 186 L348 200 L344 214 Z"/>
+            </g>
+        </svg>
+    </div>
+
+    <!-- ==================== TOP NAVIGATION BAR (3 CHUYÊN MỤC TÁCH BIỆT RÕ RÀNG) ==================== -->
+    <header class="sticky top-0 z-40 bg-heritage-dark/95 backdrop-blur-md border-b border-heritage-gold/40 text-white shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <!-- Thương hiệu -->
+                <button onclick="switchMainTab('heritage')" class="flex items-center space-x-3 text-left group focus:outline-none">
+                    <div class="w-10 h-10 md:w-11 md:h-11 rounded-2xl bg-gradient-to-br from-heritage-gold via-amber-500 to-heritage-red flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-dharmachakra text-heritage-dark text-xl animate-[spin_25s_linear_infinite]"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-extrabold text-lg md:text-xl tracking-wide text-heritage-gold block leading-none">ĐỒNG NAI</span>
+                        <span class="text-[10px] md:text-[11px] uppercase tracking-[0.2em] text-stone-300 mt-0.5 block">Đất Linh Thiêng & Di Sản</span>
+                    </div>
+                </button>
+
+                <!-- 3 Tab Chính Trên Desktop -->
+                <nav class="hidden md:flex items-center bg-stone-900/90 p-1.5 rounded-2xl border border-heritage-gold/30 space-x-1">
+                    <button id="nav-tab-heritage" onclick="switchMainTab('heritage')" class="main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 bg-gradient-to-r from-heritage-jade to-emerald-800 text-white shadow-md">
+                        <i class="fa-solid fa-landmark text-heritage-gold"></i>
+                        <span>Hành Trình Di Sản</span>
+                    </button>
+                    <button id="nav-tab-vr360" onclick="switchMainTab('vr360')" class="main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-stone-300 hover:text-white hover:bg-white/5">
+                        <i class="fa-solid fa-vr-cardboard text-heritage-gold"></i>
+                        <span>Bảo Tàng 360° & Street View</span>
+                    </button>
+                    <button id="nav-tab-quiz" onclick="switchMainTab('quiz')" class="main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-stone-300 hover:text-white hover:bg-white/5">
+                        <i class="fa-solid fa-award text-heritage-gold"></i>
+                        <span>Thử Thách Tri Thức</span>
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" aria-label="Mở menu điều hướng" class="md:hidden p-2.5 rounded-xl bg-white/10 text-heritage-gold hover:bg-white/20 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Tabs -->
+        <div id="mobile-menu" class="hidden md:hidden bg-stone-900 border-t border-heritage-gold/25 px-4 py-3 space-y-2">
+            <button onclick="switchMainTab('heritage'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-heritage-jade text-white flex items-center space-x-3">
+                <i class="fa-solid fa-landmark text-heritage-gold w-5"></i>
+                <span>1. Hành Trình Di Sản Văn Hóa</span>
+            </button>
+            <button onclick="switchMainTab('vr360'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-white/10 flex items-center space-x-3">
+                <i class="fa-solid fa-vr-cardboard text-heritage-gold w-5"></i>
+                <span>2. Bảo Tàng 360° & Street View Di Tích</span>
+            </button>
+            <button onclick="switchMainTab('quiz'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-white/10 flex items-center space-x-3">
+                <i class="fa-solid fa-award text-heritage-gold w-5"></i>
+                <span>3. Thử Thách Tri Thức (Riêng biệt)</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ========================================================================================
+         TAB 1: HÀNH TRÌNH DI SẢN (ĐẤT LINH THIÊNG • VĂN HỌC • CON NGƯỜI • DI TÍCH & BẢO VẬT)
+         ======================================================================================== -->
+    <main id="view-heritage" class="relative z-10">
+        
+        <!-- HERO SECTION VỚI TRỐNG ĐỒNG ĐÔNG SƠN PHÁT SÁNG XOAY NGHỆ THUẬT -->
+        <section class="relative hero-royal-bg text-white overflow-hidden border-b-4 border-heritage-gold">
+            <!-- Hoa văn Trống đồng Đông Sơn nhiều lớp xoay ngược chiều nhau cực kỳ tinh xảo -->
+            <div class="absolute inset-0 pointer-events-none flex items-center justify-center overflow-hidden">
+                <!-- Vòng ngoài lớn xoay thuận -->
+                <svg class="w-[680px] h-[680px] sm:w-[920px] sm:h-[920px] lg:w-[1150px] lg:h-[1150px] animate-spin-slow drum-glow opacity-25" viewBox="0 0 500 500" fill="none">
+                    <circle cx="250" cy="250" r="242" stroke="#D4AF37" stroke-width="1.5"/>
+                    <circle cx="250" cy="250" r="232" stroke="#F4E7C3" stroke-width="1" stroke-dasharray="3 5"/>
+                    <circle cx="250" cy="250" r="212" stroke="#D4AF37" stroke-width="2"/>
+                    <!-- Vành răng cưa hình học Đông Sơn -->
+                    <circle cx="250" cy="250" r="196" stroke="#D4AF37" stroke-width="6" stroke-dasharray="2 8"/>
+                    <circle cx="250" cy="250" r="180" stroke="#F4E7C3" stroke-width="1"/>
+                    <!-- 8 Chim Lạc bay quanh mặt trống -->
+                    <g fill="#D4AF37">
+                        <path d="M250 28 L266 42 L250 37 L234 42 Z"/>
+                        <path d="M250 472 L266 458 L250 463 L234 458 Z"/>
+                        <path d="M28 250 L42 234 L37 250 L42 266 Z"/>
+                        <path d="M472 250 L458 234 L463 250 L458 266 Z"/>
+                        <path d="M93 93 L113 96 L104 104 L96 113 Z"/>
+                        <path d="M407 407 L387 404 L396 396 L404 387 Z"/>
+                        <path d="M407 93 L404 113 L396 104 L387 96 Z"/>
+                        <path d="M93 407 L96 387 L104 396 L113 404 Z"/>
+                    </g>
+                </svg>
+
+                <!-- Vòng trong mặt trời 16 tia xoay ngược chiều -->
+                <svg class="absolute w-[340px] h-[340px] sm:w-[460px] sm:h-[460px] animate-spin-reverse-slow animate-pulse-glow" viewBox="0 0 300 300" fill="none">
+                    <circle cx="150" cy="150" r="138" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="6 4"/>
+                    <circle cx="150" cy="150" r="110" stroke="#F4E7C3" stroke-width="1"/>
+                    <circle cx="150" cy="150" r="78" stroke="#D4AF37" stroke-width="2"/>
+                    <!-- Mặt trời trung tâm -->
+                    <circle cx="150" cy="150" r="32" fill="#D4AF37" fill-opacity="0.25" stroke="#D4AF37" stroke-width="2"/>
+                    <g fill="#D4AF37">
+                        <polygon points="150,74 156,115 150,150 144,115"/>
+                        <polygon points="150,226 156,185 150,150 144,185"/>
+                        <polygon points="74,150 115,144 150,150 115,156"/>
+                        <polygon points="226,150 185,144 150,150 185,156"/>
+                        <polygon points="96,96 128,120 150,150 120,128"/>
+                        <polygon points="204,204 172,180 150,150 180,172"/>
+                        <polygon points="204,96 180,128 150,150 172,120"/>
+                        <polygon points="96,204 120,172 150,150 128,180"/>
+                    </g>
+                </svg>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 text-center">
+                <div class="inline-flex items-center space-x-2.5 px-4 py-1.5 rounded-full bg-black/30 border border-heritage-gold/50 backdrop-blur-md mb-6">
+                    <i class="fa-solid fa-sun text-heritage-gold text-xs animate-spin"></i>
+                    <span class="text-xs sm:text-sm font-semibold tracking-wider uppercase text-heritage-goldLight">
+                        Từ năm 1698 • Hào khí Trấn Biên – Biên Hòa – Đồng Nai
+                    </span>
+                </div>
+
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto mb-6 drop-shadow-lg">
+                    Hành Trình Trở Về
+                    <span class="block text-heritage-gold mt-2 text-2xl sm:text-4xl lg:text-5xl">
+                        Đất Linh Thiêng & Di Sản Đồng Nai
+                    </span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-stone-200 max-w-3xl mx-auto mb-10 leading-relaxed font-light">
+                    Nơi từng tấc đất thấm đẫm mồ hôi mở cõi, máu đào giữ nước, ngân vang tiếng đàn đá ngàn năm, rực rỡ sắc men gốm Biên Hòa và tỏa sáng những áng văn chương bất hủ phương Nam.
+                </p>
+
+                <!-- Nút điều hướng nhanh tới các trải nghiệm -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#dat-linh-thieng" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-heritage-gold to-amber-500 text-heritage-dark font-bold text-base hover:brightness-110 transition-all shadow-xl flex items-center justify-center">
+                        <i class="fa-solid fa-map-location-dot mr-2"></i>
+                        <span>Khám phá Từng Tấc Đất Thiêng</span>
+                    </a>
+                    <button onclick="switchMainTab('vr360')" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-heritage-red/90 hover:bg-heritage-red border border-heritage-gold/50 text-white font-bold text-base transition-all shadow-xl flex items-center justify-center">
+                        <i class="fa-solid fa-street-view mr-2 text-heritage-gold"></i>
+                        <span>Tham Quan Street View & 360°</span>
+                    </button>
+                </div>
+
+                <!-- Thanh menu neo nội bộ của Tab Di sản -->
+                <div class="mt-14 pt-6 border-t border-white/15 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+                    <a href="#dat-linh-thieng" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-mountain-sun mr-1.5"></i>Từng Tấc Đất Linh Thiêng
+                    </a>
+                    <a href="#di-san-van-hoc" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-feather-pointed mr-1.5"></i>Di Sản Văn Học & Thi Ca
+                    </a>
+                    <a href="#con-nguoi-ban-sac" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-people-group mr-1.5"></i>Con Người & Bản Sắc
+                    </a>
+                    <a href="#kho-tang-di-tich" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-gem mr-1.5"></i>Di Tích & Bảo Vật Quốc Gia
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PHẦN 1: TỪNG TẤC ĐẤT LINH THIÊNG ĐỒNG NAI ==================== -->
+        <section id="dat-linh-thieng" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-flex items-center px-3.5 py-1 rounded-full bg-heritage-red/10 text-heritage-red font-bold text-xs uppercase tracking-widest mb-3">
+                    <i class="fa-solid fa-compass mr-1.5"></i>Địa Linh Nhân Kiệt
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-heritage-dark mb-4">
+                    Từng Tấc Đất Linh Thiêng Xứ Đồng Nai
+                </h2>
+                <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                    Mỗi vùng đất trên bản đồ Đồng Nai đều mang trong mình một linh hồn riêng: từ bến cảng Cù Lao Phố sầm uất buổi đầu khai hoang, thánh đường hiếu học Trấn Biên đến đại ngàn Chiến khu Đ anh hùng.
+                </p>
+            </div>
+
+            <!-- Interactive Sacred Land Explorer -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div id="sacred-land-tabs" class="lg:col-span-5 space-y-3"></div>
+                <div id="sacred-land-detail" class="lg:col-span-7 bg-heritage-card rounded-3xl border-2 border-heritage-gold/35 shadow-xl overflow-hidden"></div>
+            </div>
+        </section>
+
+        <!-- ==================== PHẦN 2: DI SẢN VĂN HỌC & THI CA ĐỒNG NAI ==================== -->
+        <section id="di-san-van-hoc" class="py-16 md:py-24 bg-gradient-to-b from-heritage-jade to-stone-900 text-white relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                    <div>
+                        <span class="inline-flex items-center px-3.5 py-1 rounded-full bg-heritage-gold/20 border border-heritage-gold/40 text-heritage-gold text-xs font-bold uppercase tracking-widest mb-3">
+                            <i class="fa-solid fa-scroll mr-1.5"></i>Mạch Nguồn Thi Ca & Sử Học
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+                            Di Sản Văn Học Vùng Đất Trấn Biên – Đồng Nai
+                        </h2>
+                    </div>
+                    <p class="text-stone-300 text-sm sm:text-base max-w-xl">
+                        Từ những áng địa chí kinh điển thời mở cõi đến vần thơ hào sảng của "thi tướng" chiến khu và kho tàng văn học dân gian đặc sắc.
+                    </p>
+                </div>
+
+                <!-- Trích thơ nổi bật của Thi tướng Huỳnh Văn Nghệ -->
+                <div class="mb-12 p-6 sm:p-8 rounded-3xl bg-black/30 border border-heritage-gold/40 backdrop-blur-sm flex flex-col lg:flex-row items-center justify-between gap-6">
+                    <div class="space-y-2 text-center lg:text-left">
+                        <span class="text-xs uppercase tracking-widest text-heritage-gold font-semibold">Thi phẩm bất hủ của người con đất Tân Uyên - Chiến khu Đ</span>
+                        <blockquote class="font-serif italic text-xl sm:text-2xl text-heritage-goldLight leading-relaxed">
+                            “Ai về Bắc ta đi với / Thăm lại non sông giống Lạc Hồng<br class="hidden sm:inline">
+                            Từ thuở mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.”
+                        </blockquote>
+                        <p class="text-xs text-stone-300 pt-1">— <strong>Huỳnh Văn Nghệ</strong> (Bài thơ <em>Nhớ Bắc</em>, sáng tác năm 1946)</p>
+                    </div>
+                    <button onclick="openLiteratureModal(2)" class="shrink-0 px-6 py-3 rounded-2xl bg-heritage-gold text-heritage-dark font-bold text-sm hover:bg-amber-400 transition-all shadow-lg">
+                        <i class="fa-solid fa-book-open-reader mr-2"></i>Đọc bình giảng tác phẩm
+                    </button>
+                </div>
+
+                <div id="literature-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- ==================== PHẦN 3: CON NGƯỜI & BẢN SẮC VĂN HÓA ĐỒNG NAI ==================== -->
+        <section id="con-nguoi-ban-sac" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-flex items-center px-3.5 py-1 rounded-full bg-heritage-jadeLight text-heritage-jade font-bold text-xs uppercase tracking-widest mb-3">
+                    <i class="fa-solid fa-hands-holding-circle mr-1.5"></i>Hồn Cốt Con Người Phương Nam
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-heritage-dark mb-4">
+                    Con Người Đồng Nai & Sắc Màu Cộng Đồng Dân Tộc
+                </h2>
+                <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                    Sự hòa quyện giữa cốt cách hào sảng của lưu dân mở cõi, tinh thần bất khuất của chiến sĩ miền Đông và bản sắc nguyên sơ của các dân tộc bản địa tạo nên chân dung con người Đồng Nai nghĩa tình, sáng tạo.
+                </p>
+            </div>
+
+            <!-- 4 Phẩm chất cốt lõi của Con người Đồng Nai -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+                <div class="p-6 rounded-3xl bg-heritage-card border border-heritage-gold/30 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-heritage-red text-white flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-heritage-dark mb-2">Hào Sảng & Mở Cõi</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Những lớp người đi tiên phong từ thế kỷ XVII đã vượt rừng rậm, sông sâu, biến vùng đất hoang sơ thành trù phú với tấm lòng rộng mở, trọng nghĩa khinh tài.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-heritage-card border border-heritage-gold/30 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-heritage-jade text-white flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-heritage-dark mb-2">Kiên Trung Bất Khuất</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Làm nên truyền thống "Miền Đông gian lao mà anh dũng", nơi mỗi người dân đều là một chiến sĩ kiên cường bảo vệ từng tấc đất quê hương.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-heritage-card border border-heritage-gold/30 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-heritage-gold text-heritage-dark flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-heritage-dark mb-2">Hiếu Học & Trọng Đạo</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Kế thừa mạch nguồn từ Văn miếu Trấn Biên 1715, người Đồng Nai luôn đề cao tri thức, tôn sư trọng đạo và nuôi dưỡng bao thế hệ nhân tài đất Việt.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-heritage-card border border-heritage-gold/30 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-700 text-white flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-heritage-dark mb-2">Tài Hoa & Sáng Tạo</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Từ đôi bàn tay khéo léo của nghệ nhân gốm Biên Hòa, đúc đồng, chạm đá Bửu Long đến sự năng động, tiên phong trong công nghiệp hóa hiện đại.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Cộng đồng các dân tộc anh em tại Đồng Nai -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-amber-50 to-orange-50/70 border border-heritage-gold/40 flex flex-col sm:flex-row gap-5 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-heritage-red text-heritage-goldLight flex items-center justify-center text-2xl shrink-0 shadow-md">
+                        <i class="fa-solid fa-drum"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-heritage-red">Cư dân bản địa lâu đời</span>
+                        <h3 class="font-serif text-2xl font-bold text-heritage-dark mt-1 mb-2">Đồng bào Chơ Ro, Mạ & S'tiêng</h3>
+                        <p class="text-sm text-stone-700 leading-relaxed mb-3">
+                            Sinh sống gắn bó với núi rừng Xuân Lộc, Định Quán, Tân Phú, Vĩnh Cửu, Long Khánh. Đồng bào lưu giữ kho tàng sử thi truyền miệng, nghệ thuật diễn tấu <strong>cồng chiêng</strong> vang vọng đại ngàn, nghề dệt thổ cẩm tinh xảo và các lễ hội nông nghiệp thiêng liêng như <strong>Sayangva</strong> (cúng thần Lúa), <strong>Sayangbri</strong> (cúng thần Rừng).
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-heritage-dark border border-stone-200">Lễ hội Sayangva</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-heritage-dark border border-stone-200">Cồng chiêng Chơ Ro</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-heritage-dark border border-stone-200">Thổ cẩm dân tộc Mạ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-emerald-50 to-teal-50/70 border border-heritage-jade/30 flex flex-col sm:flex-row gap-5 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-heritage-jade text-heritage-goldLight flex items-center justify-center text-2xl shrink-0 shadow-md">
+                        <i class="fa-solid fa-torii-gate"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-heritage-jade">Giao thoa văn hóa Việt - Hoa</span>
+                        <h3 class="font-serif text-2xl font-bold text-heritage-dark mt-1 mb-2">Cộng đồng Người Việt & Người Hoa</h3>
+                        <p class="text-sm text-stone-700 leading-relaxed mb-3">
+                            Từ năm 1679 (nhóm Trần Thượng Xuyên đến Cù Lao Phố) và năm 1698 (Lễ Thành Hầu Nguyễn Hữu Cảnh lập dinh Trấn Biên), người Việt và người Hoa đã cùng nhau khai phá ruộng đồng, lập phố chợ, sáng tạo nên dòng <strong>Gốm Biên Hòa</strong> trứ danh và các lễ hội đặc sắc như <strong>Lễ hội Chùa Ông</strong>, <strong>Lễ Kỳ yên Đình Tân Lân</strong>.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-heritage-dark border border-stone-200">Gốm mỹ nghệ Biên Hòa</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-heritage-dark border border-stone-200">Lễ hội Chùa Ông</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-heritage-dark border border-stone-200">Đờn ca tài tử</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PHẦN 4: KHO TÀNG DI TÍCH, BẢO VẬT & NGHỆ THUẬT ==================== -->
+        <section id="kho-tang-di-tich" class="py-16 md:py-24 bg-heritage-card border-t border-heritage-gold/25">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-10">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-heritage-gold/20 text-heritage-dark font-bold text-xs uppercase tracking-widest mb-3">
+                        Danh Mục Di Sản Tiêu Biểu
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-heritage-dark mb-4">
+                        Di Tích, Bảo Vật Quốc Gia & Nghệ Thuật Truyền Thống
+                    </h2>
+                    <p class="text-stone-600 text-sm sm:text-base">
+                        Lọc theo từng nhóm di sản hoặc nhấn <strong>"Xem Street View / 360°"</strong> trực tiếp trên các di tích có hỗ trợ tham quan thực tế ảo.
+                    </p>
+                </div>
+
+                <!-- Bộ lọc danh mục -->
+                <div id="filter-container" class="flex flex-wrap items-center justify-center gap-2.5 mb-10">
+                    <button data-filter="all" class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-jade text-white ring-2 ring-heritage-jade/40">
+                        <i class="fa-solid fa-layer-group mr-1.5"></i>Tất cả Di sản (9)
+                    </button>
+                    <button data-filter="architecture" class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-bg text-heritage-dark hover:bg-heritage-goldLight border border-stone-200">
+                        <i class="fa-solid fa-landmark mr-1.5 text-heritage-red"></i>Di tích Lịch sử - Kiến trúc
+                    </button>
+                    <button data-filter="landscape" class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-bg text-heritage-dark hover:bg-heritage-goldLight border border-stone-200">
+                        <i class="fa-solid fa-tree mr-1.5 text-heritage-jade"></i>Danh lam Thắng cảnh
+                    </button>
+                    <button data-filter="intangible" class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-bg text-heritage-dark hover:bg-heritage-goldLight border border-stone-200">
+                        <i class="fa-solid fa-music mr-1.5 text-amber-600"></i>Di sản Phi vật thể
+                    </button>
+                    <button data-filter="treasure" class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-bg text-heritage-dark hover:bg-heritage-goldLight border border-stone-200">
+                        <i class="fa-solid fa-crown mr-1.5 text-heritage-gold"></i>Bảo vật Quốc gia
+                    </button>
+                </div>
+
+                <div id="heritage-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================================================================
+         TAB 2: BẢO TÀNG 360°, GOOGLE STREET VIEW THỰC TẾ & TOUR VR VĂN MIẾU TRẤN BIÊN
+         ======================================================================================== -->
+    <section id="view-vr360" class="hidden relative z-10 min-h-[calc(100vh-5rem)] bg-stone-950 text-white py-8 md:py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header & Chuyển đổi 3 Chế độ: Street View Thực Tế • Bảo Tàng 360° • Tour VR Văn Miếu Trấn Biên -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-6">
+                <div>
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-heritage-gold/20 border border-heritage-gold/40 text-heritage-gold text-xs font-bold uppercase tracking-wider mb-2">
+                        <i class="fa-solid fa-street-view"></i>
+                        <span>Google Street View Thực Tế & Tour Thực Tế Ảo 360° Đồng Nai</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white">
+                        Bảo Tàng 360° & Tour Tham Quan Di Tích Đồng Nai
+                    </h2>
+                    <p class="text-stone-400 text-xs sm:text-sm mt-1">
+                        Xem trực tiếp Google Street View 360° của 10 di tích Đồng Nai, khám phá Bảo Tàng 360° hoặc đi dạo từng khu trong Văn Miếu Trấn Biên ngay tại đây.
+                    </p>
+                </div>
+
+                <!-- 3 Chế độ xem -->
+                <div class="flex flex-wrap items-center gap-1.5 bg-stone-900 p-1.5 rounded-2xl border border-stone-800 shrink-0">
+                    <button id="vr-mode-streetview" onclick="setVRMode('streetview')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-heritage-gold text-heritage-dark shadow">
+                        <i class="fa-solid fa-map-pin mr-1.5"></i>Street View 360° (10 Địa điểm)
+                    </button>
+                    <button id="vr-mode-museum" onclick="setVRMode('museum')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-stone-300 hover:text-white hover:bg-white/5">
+                        <i class="fa-solid fa-building-columns mr-1.5 text-heritage-gold"></i>Bảo Tàng 360°
+                    </button>
+                    <button id="vr-mode-tour" onclick="setVRMode('tour')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-stone-300 hover:text-white hover:bg-white/5">
+                        <i class="fa-solid fa-route mr-1.5 text-heritage-gold"></i>Tour VR: Văn Miếu Trấn Biên
+                    </button>
+                </div>
+            </div>
+
+            <!-- ==================== CHẾ ĐỘ A: GOOGLE STREET VIEW THỰC TẾ (IFRAME) ==================== -->
+            <div id="streetview-real-panel" class="space-y-6">
+                <!-- Thanh chọn 10 địa điểm đã có mã nhúng Google Street View thực tế -->
+                <div class="p-4 sm:p-5 rounded-3xl bg-stone-900/95 border border-heritage-gold/35 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-heritage-gold">
+                            <i class="fa-solid fa-street-view mr-1.5"></i>Danh mục Google Street View 360° thực tế tại Đồng Nai (10 địa điểm)
+                        </span>
+                        <span class="text-xs text-emerald-400 font-medium">
+                            <i class="fa-solid fa-circle-check mr-1"></i>Đã nhúng trực tiếp mã Google Maps Embed
+                        </span>
+                    </div>
+                    <div id="sv-real-tabs" class="flex flex-wrap gap-2">
+                        <!-- JS render 10 nút địa điểm Street View -->
+                    </div>
+                </div>
+
+                <!-- Khung hiển thị Iframe Google Street View lớn + Bảng thông tin địa điểm -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Khung Iframe Street View 360° -->
+                    <div class="lg:col-span-8 rounded-3xl overflow-hidden border-2 border-heritage-gold/50 bg-stone-900 shadow-2xl">
+                        <div class="px-4 py-3 bg-stone-900 border-b border-stone-800 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center space-x-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                <span id="sv-current-badge" class="text-xs font-bold text-heritage-gold uppercase tracking-wider">Google Street View 360°</span>
+                            </div>
+                            <span id="sv-current-location" class="text-xs text-stone-400"></span>
+                        </div>
+                        <div id="sv-iframe-container" class="w-full h-[420px] sm:h-[500px] lg:h-[540px] bg-stone-950 relative">
+                            <!-- JS inject iframe -->
+                        </div>
+                        <div class="px-4 py-3 bg-stone-900/90 border-t border-stone-800 text-xs text-stone-400 flex flex-wrap items-center justify-between gap-2">
+                            <span><i class="fa-solid fa-computer-mouse mr-1.5 text-heritage-gold"></i>Kéo chuột / vuốt trực tiếp trên khung bản đồ để xoay 360°, cuộn hoặc dùng nút +/- trên bản đồ để phóng to/thu nhỏ.</span>
+                            <span id="sv-coord-text" class="font-mono text-[11px] text-heritage-gold"></span>
+                        </div>
+                    </div>
+
+                    <!-- Bảng thuyết minh & giá trị di sản bên cạnh -->
+                    <div id="sv-info-card" class="lg:col-span-4 bg-stone-900 rounded-3xl border border-heritage-gold/35 p-6 shadow-xl space-y-4">
+                        <!-- JS render thông tin địa điểm Street View đang chọn -->
+                    </div>
+                </div>
+
+                <!-- DANH MỤC CÁC ĐIỂM / DI SẢN ĐỒNG NAI CÒN THIẾU MÃ NHÚNG (ĐỂ BẠN GỬI THÊM) -->
+                <div class="p-6 sm:p-7 rounded-3xl bg-gradient-to-br from-stone-900 via-stone-900 to-emerald-950/40 border-2 border-dashed border-heritage-gold/50 space-y-5">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div>
+                            <span class="inline-flex items-center px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-wider mb-2">
+                                <i class="fa-solid fa-plus-circle mr-1.5"></i>Danh Mục Chờ Bổ Sung Mã Nhúng Street View
+                            </span>
+                            <h3 class="font-serif text-2xl font-bold text-white">
+                                Các Di Sản & Địa Danh Đồng Nai Khác Bạn Có Thể Gửi Thêm Mã Nhúng
+                            </h3>
+                            <p class="text-xs sm:text-sm text-stone-300 mt-1">
+                                Ngoài 10 địa điểm đã có sẵn ở trên, dưới đây là các di sản / điểm đến tiêu biểu khác của Đồng Nai đang chờ bạn gửi thêm mã nhúng <code class="text-heritage-gold">&lt;iframe&gt;</code>:
+                            </p>
+                        </div>
+                        <button onclick="openPendingEmbedGuide()" class="shrink-0 px-4 py-2.5 rounded-xl bg-heritage-gold text-heritage-dark font-bold text-xs sm:text-sm hover:brightness-110 transition-all shadow">
+                            <i class="fa-solid fa-code mr-1.5"></i>Cách gửi thêm mã nhúng
+                        </button>
+                    </div>
+
+                    <div id="pending-sites-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <!-- JS render các địa điểm chờ bổ sung -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== CHẾ ĐỘ B: BẢO TÀNG 360° INTERACTIVE ==================== -->
+            <div id="vr-canvas-panel" class="hidden">
+                <!-- KHUNG TRÌNH CHIẾU PANORAMA 360° INTERACTIVE -->
+                <div id="vr-viewport-wrapper" class="relative w-full h-[460px] sm:h-[540px] lg:h-[600px] rounded-3xl overflow-hidden border-2 border-heritage-gold/50 shadow-2xl bg-stone-900 select-none">
+                    <canvas id="panorama-canvas" class="w-full h-full block cursor-grab-360"></canvas>
+                    <div id="vr-overlay-layer" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+
+                    <!-- HUD Góc Trên Trái: Thông tin khu vực hiện tại & La bàn -->
+                    <div class="absolute top-4 left-4 right-4 flex flex-wrap items-start justify-between gap-3 pointer-events-none">
+                        <div class="bg-black/70 backdrop-blur-md border border-heritage-gold/40 rounded-2xl px-4 py-3 max-w-md pointer-events-auto">
+                            <div class="flex items-center space-x-2 text-[11px] uppercase tracking-wider text-heritage-gold font-bold">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                <span id="vr-hud-subtitle">Bảo Tàng Số Di Sản Văn Hóa Đồng Nai</span>
+                            </div>
+                            <h3 id="vr-hud-title" class="font-serif text-lg sm:text-xl font-bold text-white mt-0.5">
+                                Đại Sảnh Trưng Bày Bảo Vật & Tinh Hoa Trấn Biên 360°
+                            </h3>
+                            <p id="vr-hud-desc" class="text-xs text-stone-300 mt-1 line-clamp-2">
+                                Chiêm ngưỡng toàn cảnh các bảo vật quốc gia, trống đồng, gốm Biên Hòa cổ và cổ thư Trấn Biên trong không gian 360°.
+                            </p>
+                        </div>
+
+                        <!-- Mini-map Radar / La bàn góc nhìn 360° -->
+                        <div class="bg-black/75 backdrop-blur-md border border-heritage-gold/40 rounded-2xl p-3 flex items-center space-x-3 pointer-events-auto">
+                            <div class="relative w-14 h-14 rounded-full bg-stone-900 border border-heritage-gold/50 flex items-center justify-center">
+                                <svg id="vr-compass-cone" class="w-12 h-12 transition-transform duration-75" viewBox="0 0 60 60">
+                                    <path d="M30 30 L14 8 A26 26 0 0 1 46 8 Z" fill="rgba(212, 175, 55, 0.35)" stroke="#D4AF37" stroke-width="1"/>
+                                    <circle cx="30" cy="30" r="4" fill="#D4AF37"/>
+                                </svg>
+                                <span class="absolute top-0.5 text-[8px] font-bold text-heritage-gold">B</span>
+                                <span class="absolute bottom-0.5 text-[8px] font-bold text-stone-400">N</span>
+                                <span class="absolute left-1 text-[8px] font-bold text-stone-400">T</span>
+                                <span class="absolute right-1 text-[8px] font-bold text-stone-400">Đ</span>
+                            </div>
+                            <div class="text-xs">
+                                <div class="text-stone-400">Góc xoay 360°</div>
+                                <div id="vr-yaw-readout" class="font-mono font-bold text-heritage-gold text-sm">0° Bắc</div>
+                                <div class="text-[10px] text-emerald-400 mt-0.5"><i class="fa-solid fa-arrows-left-right mr-1"></i>Kéo để xoay</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HUD Góc Dưới: Thanh điều khiển Camera 360° -->
+                    <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
+                        <div class="hidden sm:flex items-center space-x-2 bg-black/65 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15 text-xs text-stone-300 pointer-events-auto">
+                            <i class="fa-solid fa-hand-pointer text-heritage-gold"></i>
+                            <span>Nhấn vào <strong>điểm sáng vàng</strong> để xem hiện vật trưng bày</span>
+                        </div>
+
+                        <div class="flex items-center space-x-1.5 bg-black/75 backdrop-blur-md p-1.5 rounded-2xl border border-heritage-gold/40 pointer-events-auto mx-auto sm:mx-0">
+                            <button onclick="nudgeYaw(-35)" title="Xoay trái" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-white flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-rotate-left"></i>
+                            </button>
+                            <button onclick="nudgeYaw(35)" title="Xoay phải" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-white flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-rotate-right"></i>
+                            </button>
+                            <button onclick="adjustZoom(0.15)" title="Phóng to" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-white flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </button>
+                            <button onclick="adjustZoom(-0.15)" title="Thu nhỏ" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-white flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-magnifying-glass-minus"></i>
+                            </button>
+                            <button id="vr-autorotate-btn" onclick="toggleAutoRotate()" title="Tự động xoay 360°" class="px-3 h-9 rounded-xl bg-heritage-jade text-white text-xs font-semibold flex items-center space-x-1.5 transition-colors">
+                                <i class="fa-solid fa-play"></i>
+                                <span>Tự xoay</span>
+                            </button>
+                            <button onclick="toggleVRFullscreen()" title="Toàn màn hình" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-heritage-gold hover:text-heritage-dark text-white flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Thẻ Thuyết Minh Hiện Vật Nổi Lên Trong Không Gian 360° -->
+                    <div id="vr-hotspot-card" class="hidden absolute bottom-20 left-4 right-4 sm:left-auto sm:right-6 sm:w-96 bg-heritage-card text-heritage-dark rounded-2xl p-5 border-2 border-heritage-gold shadow-2xl z-30">
+                        <div class="flex items-start justify-between gap-2 mb-2">
+                            <span id="vr-card-tag" class="px-2.5 py-0.5 rounded-full bg-heritage-jadeLight text-heritage-jade text-[11px] font-bold uppercase">
+                                Hiện vật trưng bày
+                            </span>
+                            <button onclick="closeVRHotspotCard()" class="w-7 h-7 rounded-full bg-stone-200 hover:bg-heritage-red hover:text-white flex items-center justify-center text-xs transition-colors">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+                        <h4 id="vr-card-title" class="font-serif text-xl font-bold text-heritage-dark mb-1.5">Tên hiện vật</h4>
+                        <p id="vr-card-body" class="text-xs sm:text-sm text-stone-700 leading-relaxed mb-3">Nội dung thuyết minh</p>
+                        <div id="vr-card-extra" class="text-[11px] font-semibold text-heritage-red bg-heritage-goldLight/60 px-3 py-2 rounded-xl">
+                            Giá trị lịch sử
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== CHẾ ĐỘ C: TOUR VR TỪNG KHU – VĂN MIẾU TRẤN BIÊN (NHÚNG TRỰC TIẾP TRONG WEB) ==================== -->
+            <div id="vr-tour-3dvista-panel" class="hidden space-y-5">
+                <!-- Thanh tiêu đề & Điều khiển Tour Văn Miếu Trấn Biên -->
+                <div class="p-4 sm:p-5 rounded-3xl bg-stone-900/95 border border-heritage-gold/40 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div>
+                            <div class="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-heritage-gold mb-1">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                <span>Không Gian Thực Tế Ảo Toàn Khu • Bảo Tàng Đồng Nai</span>
+                            </div>
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">
+                                Khám Phá Từng Khu Vực: Di Tích Quốc Gia Văn Miếu Trấn Biên
+                            </h3>
+                            <p class="text-xs text-stone-300 mt-0.5">
+                                Trải nghiệm góc nhìn từ trên cao, di chuyển từng khu (Văn Miếu Môn, Nhà Bia, Khuê Văn Các, Hồ Tịnh Quang, Bái Đường) và nghe thuyết minh trực tiếp ngay bên trong web.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                            <button onclick="reload3DVistaTour()" class="px-3.5 py-2 rounded-xl bg-stone-800 hover:bg-stone-700 border border-stone-700 text-xs font-semibold text-stone-200 transition-colors flex items-center">
+                                <i class="fa-solid fa-rotate-right mr-1.5 text-heritage-gold"></i>Tải lại Tour
+                            </button>
+                            <button onclick="toggle3DVistaFullscreen()" class="px-3.5 py-2 rounded-xl bg-heritage-jade hover:bg-emerald-800 border border-heritage-gold/50 text-xs font-bold text-white transition-colors flex items-center">
+                                <i class="fa-solid fa-expand mr-1.5 text-heritage-gold"></i>Toàn màn hình
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Khung Iframe Trình Chiếu Văn Miếu Trấn Biên Trực Tiếp Trong Web -->
+                <div id="tdv-tour-wrapper" class="relative w-full h-[500px] sm:h-[580px] lg:h-[660px] rounded-3xl overflow-hidden border-2 border-heritage-gold/60 bg-black shadow-2xl">
+                    <iframe
+                        id="tdv-tour-iframe"
+                        src="http://tranbien.baotangdongnai.com.vn/"
+                        title="Tour Thực Tế Ảo 360 Văn Miếu Trấn Biên"
+                        class="w-full h-full border-0 block"
+                        allow="accelerometer; gyroscope; vr; fullscreen; autoplay"
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <!-- Thanh ghi chú nguồn hiển thị -->
+                <div class="p-4 rounded-2xl bg-stone-900/80 border border-stone-800 text-xs text-stone-300 flex flex-col sm:flex-row sm:items-center justify-between gap-3 leading-relaxed">
+                    <div>
+                        <strong class="text-heritage-gold"><i class="fa-solid fa-circle-info mr-1.5"></i>Lưu ý hiển thị:</strong>
+                        Nguồn tour sử dụng đường dẫn <code>http://tranbien.baotangdongnai.com.vn/</code>. Nếu bạn mở file <code>.html</code> trực tiếp trên máy tính, tour sẽ chạy ngay trong khung. (Trường hợp bạn đưa web lên hosting <code>https://</code>, một số trình duyệt có thể chặn nhúng khung <code>http://</code> bên trong trang <code>https://</code>).
+                    </div>
+                    <span class="shrink-0 font-mono text-[11px] px-3 py-1.5 rounded-xl bg-black/60 border border-stone-700 text-emerald-400">
+                        Nguồn: tranbien.baotangdongnai.com.vn
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================================================
+         TAB 3: THỬ THÁCH TRI THỨC (TRANG TRẮC NGHIỆM HOÀN TOÀN RIÊNG BIỆT)
+         ======================================================================================== -->
+    <section id="view-quiz" class="hidden relative z-10 min-h-[calc(100vh-5rem)] py-12 md:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Tiêu đề Trang Trắc Nghiệm Riêng -->
+            <div class="text-center mb-10">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-heritage-red/10 border border-heritage-red/30 text-heritage-red text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Chuyên Mục Ôn Tập & Tương Tác Độc Lập</span>
+                </div>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-heritage-dark mb-3">
+                    Thử Thách Tri Thức Di Sản Đồng Nai
+                </h2>
+                <p class="text-stone-600 text-sm sm:text-base max-w-2xl mx-auto">
+                    Chọn chủ đề yêu thích bên dưới để kiểm tra sự am hiểu của bạn về lịch sử mở cõi, các vùng đất linh thiêng, di sản văn học và bản sắc con người Đồng Nai.
+                </p>
+
+                <!-- Bộ lọc chủ đề câu hỏi -->
+                <div id="quiz-category-bar" class="flex flex-wrap items-center justify-center gap-2 mt-6">
+                    <button onclick="selectQuizCategory('all')" data-qcat="all" class="qcat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-heritage-jade text-white shadow">
+                        Tất cả chủ đề (10 câu)
+                    </button>
+                    <button onclick="selectQuizCategory('land')" data-qcat="land" class="qcat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-heritage-dark border border-stone-300 hover:bg-heritage-goldLight">
+                        Đất linh thiêng & Lịch sử
+                    </button>
+                    <button onclick="selectQuizCategory('literature')" data-qcat="literature" class="qcat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-heritage-dark border border-stone-300 hover:bg-heritage-goldLight">
+                        Văn học & Danh nhân
+                    </button>
+                    <button onclick="selectQuizCategory('people')" data-qcat="people" class="qcat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-heritage-dark border border-stone-300 hover:bg-heritage-goldLight">
+                        Con người & Phi vật thể
+                    </button>
+                </div>
+            </div>
+
+            <!-- Khung Bài Trắc Nghiệm -->
+            <div class="bg-heritage-card border-2 border-heritage-gold/40 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <!-- Thanh tiến độ & Điểm -->
+                <div id="quiz-header" class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-6 border-b border-stone-200">
+                    <div class="flex items-center space-x-3">
+                        <span id="question-counter" class="px-4 py-1.5 rounded-xl bg-heritage-jade text-white font-bold text-sm">
+                            Câu 1 / 10
+                        </span>
+                        <div class="w-32 sm:w-52 h-3 bg-stone-200 rounded-full overflow-hidden">
+                            <div id="quiz-progress-bar" class="h-full bg-gradient-to-r from-heritage-gold to-heritage-red transition-all duration-300" style="width: 10%;"></div>
+                        </div>
+                    </div>
+                    <div class="px-4 py-1.5 rounded-xl bg-heritage-goldLight text-heritage-dark text-sm font-bold">
+                        <i class="fa-solid fa-star text-heritage-red mr-1.5"></i>Điểm: <span id="quiz-score">0</span>
+                    </div>
+                </div>
+
+                <!-- Nội dung câu hỏi -->
+                <div id="quiz-body">
+                    <span id="quiz-topic-tag" class="inline-block px-3 py-1 rounded-lg bg-stone-100 text-stone-600 text-xs font-semibold mb-3">
+                        Chủ đề: Lịch sử & Địa danh
+                    </span>
+                    <h3 id="quiz-question" class="font-serif text-xl sm:text-2xl font-bold text-heritage-dark mb-6 leading-snug">
+                        Đang tải câu hỏi...
+                    </h3>
+
+                    <div id="quiz-options" class="space-y-3"></div>
+
+                    <div id="quiz-feedback" class="hidden mt-6 p-5 rounded-2xl border text-sm leading-relaxed"></div>
+
+                    <div class="mt-7 flex justify-end">
+                        <button id="next-question-btn" class="hidden px-7 py-3.5 rounded-2xl bg-heritage-jade hover:bg-emerald-900 text-white font-bold text-sm transition-all shadow-lg flex items-center">
+                            <span>Câu tiếp theo</span>
+                            <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Màn hình Tổng kết -->
+                <div id="quiz-result" class="hidden text-center py-8 space-y-6">
+                    <div class="w-24 h-24 rounded-full bg-gradient-to-br from-heritage-gold to-amber-500 flex items-center justify-center mx-auto text-4xl text-heritage-dark shadow-xl">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <div>
+                        <span id="result-rank-badge" class="inline-block px-4 py-1 rounded-full bg-heritage-jadeLight text-heritage-jade font-bold text-xs uppercase tracking-widest mb-2">
+                            Danh hiệu: Sứ Giả Di Sản Đồng Nai
+                        </span>
+                        <h3 class="font-serif text-3xl font-bold text-heritage-dark mb-2">Hoàn Thành Thử Thách!</h3>
+                        <p id="result-message" class="text-stone-600 text-base max-w-lg mx-auto"></p>
+                    </div>
+                    <div class="inline-block px-10 py-5 rounded-3xl bg-heritage-bg border-2 border-heritage-gold/50">
+                        <span class="text-xs uppercase tracking-wider text-stone-500 block font-semibold">Kết quả chung cuộc</span>
+                        <span id="final-score" class="font-serif text-4xl sm:text-5xl font-extrabold text-heritage-red">10 / 10</span>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-3 pt-3">
+                        <button id="restart-quiz-btn" class="px-7 py-3.5 rounded-2xl bg-heritage-jade hover:bg-emerald-900 text-white font-bold text-sm transition-all shadow-lg inline-flex items-center">
+                            <i class="fa-solid fa-rotate-right mr-2"></i>Thử thách lại
+                        </button>
+                        <button onclick="switchMainTab('vr360')" class="px-7 py-3.5 rounded-2xl bg-heritage-gold text-heritage-dark font-bold text-sm hover:brightness-110 transition-all shadow-lg inline-flex items-center">
+                            <i class="fa-solid fa-vr-cardboard mr-2"></i>Khám phá Street View & 360°
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="relative z-10 bg-stone-950 text-stone-400 border-t-2 border-heritage-gold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-stone-800">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-9 h-9 rounded-xl bg-heritage-gold flex items-center justify-center text-heritage-dark">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <span class="font-serif font-bold text-lg text-white">Di sản Văn hóa Đồng Nai</span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-stone-400">
+                        Không gian số bảo tồn và tôn vinh giá trị lịch sử, đất linh thiêng, văn học nghệ thuật và bản sắc con người vùng đất Biên Hòa – Đồng Nai hơn 325 năm.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Chuyên mục chính</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><button onclick="switchMainTab('heritage')" class="hover:text-heritage-gold transition-colors">Hành trình Di sản & Đất linh thiêng</button></li>
+                        <li><button onclick="switchMainTab('vr360')" class="hover:text-heritage-gold transition-colors">Street View 360° & Tour Văn Miếu Trấn Biên</button></li>
+                        <li><button onclick="switchMainTab('quiz')" class="hover:text-heritage-gold transition-colors">Thử thách Tri thức Di sản</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Tinh hoa Trấn Biên</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-stone-900 border border-stone-800 text-xs text-heritage-gold">Cù Lao Phố 1698</span>
+                        <span class="px-3 py-1 rounded-lg bg-stone-900 border border-stone-800 text-xs text-emerald-400">Văn Miếu Trấn Biên</span>
+                        <span class="px-3 py-1 rounded-lg bg-stone-900 border border-stone-800 text-xs text-amber-300">Gia Định Thành Thông Chí</span>
+                        <span class="px-3 py-1 rounded-lg bg-stone-900 border border-stone-800 text-xs text-rose-400">Gốm Biên Hòa</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-stone-500 gap-4">
+                <p>&copy; 2026 Cổng Thông Tin Số Di Sản Văn Hóa Tỉnh Đồng Nai.</p>
+                <p>Hào khí phương Nam • Ngàn năm vang vọng.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL CHI TIẾT DI SẢN / TÁC PHẨM VĂN HỌC ==================== -->
+    <div id="detail-modal" class="fixed inset-0 z-50 hidden overflow-y-auto" role="dialog" aria-modal="true">
+        <div id="modal-backdrop" class="fixed inset-0 bg-black/80 backdrop-blur-sm transition-opacity"></div>
+        <div class="flex min-h-full items-center justify-center p-4 sm:p-6">
+            <div class="relative w-full max-w-2xl rounded-3xl bg-heritage-card border-2 border-heritage-gold/50 shadow-2xl overflow-hidden">
+                <button id="close-modal-btn" aria-label="Đóng" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-heritage-red text-white flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+                <div id="modal-banner" class="w-full h-48 sm:h-56 relative flex items-center justify-center overflow-hidden"></div>
+                <div class="p-6 sm:p-8">
+                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                        <span id="modal-badge-1" class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-heritage-jadeLight text-heritage-jade"></span>
+                        <span id="modal-badge-2" class="px-3 py-1 rounded-full text-xs font-semibold bg-heritage-goldLight text-heritage-dark"></span>
+                    </div>
+                    <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-heritage-dark mb-2"></h3>
+                    <p id="modal-subtitle" class="text-sm font-semibold text-heritage-red mb-5"></p>
+                    <div class="space-y-4 text-stone-700 text-sm sm:text-base leading-relaxed border-t border-stone-200 pt-5">
+                        <div>
+                            <h4 id="modal-sec1-title" class="font-bold text-heritage-dark mb-1"></h4>
+                            <p id="modal-sec1-body"></p>
+                        </div>
+                        <div>
+                            <h4 id="modal-sec2-title" class="font-bold text-heritage-dark mb-1"></h4>
+                            <p id="modal-sec2-body"></p>
+                        </div>
+                    </div>
+                    <div class="mt-7 pt-4 border-t border-stone-200 flex flex-wrap justify-between items-center gap-3">
+                        <button id="modal-vr-jump-btn" class="hidden px-5 py-2.5 rounded-xl bg-heritage-gold text-heritage-dark font-bold text-sm hover:brightness-110 transition-all">
+                            <i class="fa-solid fa-street-view mr-1.5"></i>Xem Street View / 360° địa điểm này
+                        </button>
+                        <button id="modal-close-footer-btn" class="ml-auto px-6 py-2.5 rounded-xl bg-heritage-dark hover:bg-stone-800 text-white font-semibold text-sm transition-colors">
+                            Đóng lại
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================================================
+         JAVASCRIPT: DỮ LIỆU & LOGIC TƯƠNG TÁC TOÀN DIỆN
+         ======================================================================================== -->
+    <script>
+        // =========================================================================
+        // 1. ĐIỀU HƯỚNG 3 TAB CHÍNH (DI SẢN • STREET VIEW & 360° • TRẮC NGHIỆM RIÊNG)
+        // =========================================================================
+        function switchMainTab(tabName) {
+            const views = {
+                heritage: document.getElementById('view-heritage'),
+                vr360: document.getElementById('view-vr360'),
+                quiz: document.getElementById('view-quiz')
+            };
+            const navBtns = {
+                heritage: document.getElementById('nav-tab-heritage'),
+                vr360: document.getElementById('nav-tab-vr360'),
+                quiz: document.getElementById('nav-tab-quiz')
+            };
+
+            Object.keys(views).forEach(key => {
+                if (key === tabName) {
+                    views[key].classList.remove('hidden');
+                    navBtns[key].className = "main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 bg-gradient-to-r from-heritage-jade to-emerald-800 text-white shadow-md";
+                } else {
+                    views[key].classList.add('hidden');
+                    navBtns[key].className = "main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-stone-300 hover:text-white hover:bg-white/5";
+                }
+            });
+
+            const mobileBtns = document.querySelectorAll('.mobile-tab-btn');
+            const tabOrder = ['heritage', 'vr360', 'quiz'];
+            mobileBtns.forEach((btn, idx) => {
+                if (tabOrder[idx] === tabName) {
+                    btn.className = "mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-heritage-jade text-white flex items-center space-x-3";
+                } else {
+                    btn.className = "mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-stone-200 hover:bg-white/10 flex items-center space-x-3";
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            if (tabName === 'vr360') {
+                setTimeout(() => {
+                    resizePanoramaCanvas();
+                }, 50);
+            }
+        }
+
+        function toggleMobileMenu(forceState) {
+            const menu = document.getElementById('mobile-menu');
+            if (typeof forceState === 'boolean') {
+                menu.classList.toggle('hidden', !forceState);
+            } else {
+                menu.classList.toggle('hidden');
+            }
+        }
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => toggleMobileMenu());
+
+        // Nhảy sang Street View thực tế nếu có mã nhúng, hoặc sang Tour VR Văn Miếu Trấn Biên
+        function launchVRTourForSite(siteId) {
+            switchMainTab('vr360');
+            const hasStreetView = realStreetViewPlaces.some(p => p.id === siteId);
+            if (hasStreetView) {
+                setVRMode('streetview');
+                selectStreetViewPlace(siteId);
+            } else {
+                setVRMode('tour');
+            }
+        }
+
+        // =========================================================================
+        // 2. DỮ LIỆU & RENDER "TỪNG TẤC ĐẤT LINH THIÊNG XỨ ĐỒNG NAI"
+        // =========================================================================
+        const sacredLands = [
+            {
+                id: 'culaopho',
+                name: 'Cù Lao Phố (Nông Nại Đại Phố)',
+                region: 'Phường Hiệp Hòa, TP. Biên Hòa',
+                titleTag: 'Đất Phát Tích Phương Nam (1679 – 1698)',
+                vrSiteId: 'culaopho',
+                summary: 'Vùng đất được bao bọc bởi hai nhánh sông Đồng Nai hiền hòa, từng là thương cảng quốc tế phồn hoa bậc nhất Nam Bộ thế kỷ XVII – XVIII.',
+                sacredValue: 'Là nơi Trần Thượng Xuyên cùng nhóm người Hoa lập nên Nông Nại Đại Phố sầm uất, đồng thời là nơi Lễ Thành Hầu Nguyễn Hữu Cảnh đặt bản doanh thiết lập chủ quyền hành chính dinh Trấn Biên năm 1698. Từng tấc đất nơi đây ghi dấu sự giao hòa Việt – Hoa và lòng tri ân bậc tiền nhân mở cõi.',
+                spiritualSites: ['Đền thờ Lễ Thành Hầu Nguyễn Hữu Cảnh', 'Chùa Ông (Thất Phủ Cổ Miếu - 1684)', 'Đình Bình Kính & Chùa Đại Giác'],
+                gradient: 'from-amber-900 via-red-900 to-stone-900'
+            },
+            {
+                id: 'vanmieu',
+                name: 'Vùng Đất Thiêng Bửu Long – Văn Miếu Trấn Biên',
+                region: 'Phường Bửu Long, TP. Biên Hòa',
+                titleTag: 'Thánh Đường Đạo Học Phương Nam (1715)',
+                vrSiteId: 'vanmieu',
+                summary: 'Tựa lưng vào danh thắng núi Bửu Long sơn thủy hữu tình, hướng mặt ra dòng sông Đồng Nai, nơi đây là biểu tượng ngàn đời của truyền thống hiếu học.',
+                sacredValue: 'Được chúa Nguyễn Phúc Chu cho xây dựng năm 1715, Văn Miếu Trấn Biên là văn miếu đầu tiên tại vùng đất Nam Bộ. Đất thiêng Bửu Long – Trấn Biên hội tụ khí thiêng sông núi, thờ Khổng Tử, Chu Văn An, Nguyễn Trãi cùng các bậc hiền tài khai mở văn hóa phương Nam.',
+                spiritualSites: ['Văn Miếu Trấn Biên (1715)', 'Danh thắng Bửu Long & Chùa Bửu Phong', 'Chùa Long Sơn Thạch Động'],
+                gradient: 'from-red-900 via-amber-800 to-stone-900'
+            },
+            {
+                id: 'chienkhud',
+                name: 'Đại Ngàn Chiến Khu Đ – Đất Thép Mã Đà',
+                region: 'Huyện Vĩnh Cửu, Tỉnh Đồng Nai',
+                titleTag: 'Cái Nôi Cách Mạng Miền Đông (1946)',
+                vrSiteId: 'chienkhud',
+                summary: 'Vùng rừng rậm bạt ngàn bên hồ Trị An và sông Bé, nơi che chở cho Trung ương Cục miền Nam và Bộ Tư lệnh Miền suốt hai cuộc kháng chiến.',
+                sacredValue: 'Mỗi gốc cây, ngọn suối ở Chiến khu Đ đều thấm đẫm mồ hôi và máu đào của bao thế hệ chiến sĩ "Miền Đông gian lao mà anh dũng". Đây là vùng đất linh thiêng giáo dục lòng yêu nước, nơi nghĩa trang liệt sĩ và đền tưởng niệm uy nghiêm giữa đại ngàn xanh thẳm.',
+                spiritualSites: ['Căn cứ Trung ương Cục miền Nam', 'Khu ủy miền Đông Nam Bộ', 'Đền thờ Liệt sĩ Chiến khu Đ'],
+                gradient: 'from-emerald-950 via-teal-900 to-stone-900'
+            },
+            {
+                id: 'cattien',
+                name: 'Rừng Thiêng Cát Tiên & Thánh Địa Óc Eo',
+                region: 'Huyện Tân Phú, Tỉnh Đồng Nai',
+                titleTag: 'Khu Dự Trữ Sinh Quyển Thế Giới & Di Chỉ Cổ Đại',
+                vrSiteId: 'cattien',
+                summary: 'Vùng đất giao thoa giữa hệ sinh thái rừng mưa nhiệt đới nguyên sinh kỳ vĩ và dấu tích đền tháp gạch cổ của nền văn minh Óc Eo – Phù Nam.',
+                sacredValue: 'Không chỉ là lá phổi xanh của miền Đông Nam Bộ với Bàu Sấu và những cây Tung cổ thụ hàng trăm năm tuổi, vùng đất Cát Tiên còn ẩn chứa những phế tích đền tháp linh thiêng có niên đại từ thế kỷ IV – IX, phản ánh đời sống tâm linh rực rỡ của cư dân cổ.',
+                spiritualSites: ['Vườn Quốc gia Cát Tiên', 'Khu đất ngập nước Bàu Sấu (Ramsar)', 'Quần thể di tích khảo cổ Cát Tiên'],
+                gradient: 'from-green-950 via-emerald-900 to-stone-900'
+            },
+            {
+                id: 'chuachan',
+                name: 'Núi Chứa Chan (Gia Lào) – Đệ Nhị Thiên Sơn',
+                region: 'Huyện Xuân Lộc, Tỉnh Đồng Nai',
+                titleTag: 'Ngọn Núi Linh Thiêng Vùng Đông Nam Bộ',
+                vrSiteId: 'chuachan',
+                summary: 'Ngọn núi cao thứ hai Nam Bộ (837m) dáng hình bát úp uy nghi giữa đồng bằng trù phú, quanh năm mây phủ và suối reo.',
+                sacredValue: 'Núi Chứa Chan từ lâu đã đi vào tâm thức tín ngưỡng của người dân miền Đông với ngôi chùa Bửu Quang (Chùa Gia Lào) ẩn mình trong hang đá tự nhiên, cây đa ba gốc một ngọn kỳ bí và căn cứ kháng chiến Hầm Hinh bất khuất.',
+                spiritualSites: ['Chùa Bửu Quang (Chùa Gia Lào)', 'Cây Đa Ba Gốc Một Ngọn huyền bí', 'Di tích lịch sử mật khu Hầm Hinh'],
+                gradient: 'from-teal-950 via-cyan-950 to-stone-900'
+            },
+            {
+                id: 'tantrieu',
+                name: 'Làng Cổ Tân Triều & Làng Gốm Biên Hòa',
+                region: 'Vĩnh Cửu & Biên Hòa, Tỉnh Đồng Nai',
+                titleTag: 'Tinh Hoa Nghề Truyền Thống Bên Sông Đồng Nai',
+                vrSiteId: 'tantrieu',
+                summary: 'Dải đất phù sa màu mỡ ven sông Đồng Nai nuôi dưỡng những vườn bưởi đường lá cam trứ danh và các lò gốm mỹ nghệ hơn 300 năm tuổi.',
+                sacredValue: 'Nơi kết tinh tinh hoa lao động sáng tạo của người Đồng Nai: từ đất sét trắng mịn ven sông hóa thành những kiệt tác gốm men xanh đồng trổ bông, đến vị ngọt thanh của đặc sản bưởi Tân Triều vang danh khắp cả nước.',
+                spiritualSites: ['Làng bưởi Tân Triều (xã Tân Bình)', 'Làng gốm Bửu Hòa – Tân Vạn', 'Nhà cổ Trần Ngọc Du'],
+                gradient: 'from-amber-900 via-yellow-900 to-stone-900'
+            }
+        ];
+
+        let activeSacredId = 'culaopho';
+
+        function renderSacredLands() {
+            const tabsEl = document.getElementById('sacred-land-tabs');
+            const detailEl = document.getElementById('sacred-land-detail');
+            tabsEl.innerHTML = '';
+
+            sacredLands.forEach((land, idx) => {
+                const isActive = land.id === activeSacredId;
+                const btn = document.createElement('button');
+                btn.className = isActive
+                    ? "w-full text-left p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-heritage-jade to-emerald-900 text-white shadow-lg border-2 border-heritage-gold transition-all flex items-center justify-between"
+                    : "w-full text-left p-4 sm:p-5 rounded-2xl bg-heritage-card hover:bg-heritage-goldLight/50 text-heritage-dark border border-heritage-gold/30 transition-all flex items-center justify-between";
+                
+                btn.innerHTML = `
+                    <div class="pr-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider ${isActive ? 'text-heritage-gold' : 'text-heritage-red'} block">
+                            0${idx + 1} • ${land.region}
+                        </span>
+                        <span class="font-serif text-lg font-bold block mt-0.5">${land.name}</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right ${isActive ? 'text-heritage-gold' : 'text-stone-400'}"></i>
+                `;
+                btn.onclick = () => {
+                    activeSacredId = land.id;
+                    renderSacredLands();
+                };
+                tabsEl.appendChild(btn);
+            });
+
+            const current = sacredLands.find(l => l.id === activeSacredId);
+            detailEl.innerHTML = `
+                <div class="bg-gradient-to-r ${current.gradient} p-6 sm:p-8 text-white relative overflow-hidden">
+                    <span class="inline-block px-3 py-1 rounded-full bg-black/40 border border-heritage-gold/40 text-heritage-goldLight text-xs font-semibold mb-3">
+                        ${current.titleTag}
+                    </span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">${current.name}</h3>
+                    <p class="text-xs sm:text-sm text-heritage-gold font-medium">
+                        <i class="fa-solid fa-location-dot mr-1.5"></i>${current.region}
+                    </p>
+                </div>
+                <div class="p-6 sm:p-8 space-y-5">
+                    <div>
+                        <h4 class="font-bold text-heritage-dark text-sm uppercase tracking-wider mb-1.5 flex items-center">
+                            <i class="fa-solid fa-landmark text-heritage-red mr-2"></i>Dấu ấn Lịch sử & Địa linh
+                        </h4>
+                        <p class="text-stone-700 text-sm sm:text-base leading-relaxed">${current.summary}</p>
+                    </div>
+                    <div class="p-4 sm:p-5 rounded-2xl bg-heritage-bg border border-heritage-gold/35">
+                        <h4 class="font-bold text-heritage-jade text-sm uppercase tracking-wider mb-1.5 flex items-center">
+                            <i class="fa-solid fa-sparkles text-heritage-gold mr-2"></i>Giá trị Văn hóa & Tâm linh
+                        </h4>
+                        <p class="text-stone-700 text-sm leading-relaxed">${current.sacredValue}</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-heritage-dark text-xs uppercase tracking-wider mb-2.5">Quần thể Di tích & Điểm đến tiêu biểu:</h4>
+                        <div class="flex flex-wrap gap-2">
+                            ${current.spiritualSites.map(s => `
+                                <span class="px-3 py-1.5 rounded-xl bg-heritage-jadeLight text-heritage-jade text-xs font-semibold">
+                                    <i class="fa-solid fa-check-circle mr-1"></i>${s}
+                                </span>
+                            `).join('')}
+                        </div>
+                    </div>
+                    ${current.vrSiteId ? `
+                        <div class="pt-3 border-t border-stone-200 flex flex-wrap justify-end gap-2">
+                            ${current.vrSiteId === 'vanmieu' ? `
+                                <button onclick="switchMainTab('vr360'); setVRMode('tour');" class="px-4 py-3 rounded-2xl bg-heritage-jade text-white font-bold text-sm hover:bg-emerald-900 transition-all shadow-md flex items-center">
+                                    <i class="fa-solid fa-route mr-2 text-heritage-gold"></i>Mở Tour VR Toàn Khu
+                                </button>
+                            ` : ''}
+                            <button onclick="launchVRTourForSite('${current.vrSiteId}')" class="px-5 py-3 rounded-2xl bg-heritage-gold text-heritage-dark font-bold text-sm hover:brightness-110 transition-all shadow-md flex items-center">
+                                <i class="fa-solid fa-street-view mr-2"></i>Xem Street View 360°
+                            </button>
+                        </div>
+                    ` : ''}
+                </div>
+            `;
+        }
+
+        // =========================================================================
+        // 3. DỮ LIỆU & RENDER "DI SẢN VĂN HỌC & THI CA ĐỒNG NAI"
+        // =========================================================================
+        const literatureItems = [
+            {
+                id: 1,
+                author: "Trịnh Hoài Đức (1765 – 1825)",
+                work: "Gia Định Thành Thông Chí & Cấn Trai Thi Tập",
+                period: "Thế kỷ XVIII – XIX • Gia Định Tam Gia",
+                excerpt: "“Trấn Biên đất rộng người thưa, núi sông tú lệ, phong tục thuần hậu, văn vật rạng ngời cõi Nam...”",
+                summary: "Danh nhân văn hóa kiệt xuất của đất Biên Hòa, đứng đầu 'Gia Định Tam Gia' (cùng Lê Quang Định, Ngô Nhân Tịnh). Bộ sách 'Gia Định Thành Thông Chí' của ông là di sản sử học – địa lý học vô giá về vùng đất Đồng Nai và Nam Bộ xưa.",
+                value: "Đặt nền móng cho thư tịch cổ phương Nam, ghi chép tỉ mỉ núi sông, sản vật, thành trì, phong tục và văn hiến xứ Đồng Nai – Gia Định."
+            },
+            {
+                id: 2,
+                author: "Huỳnh Văn Nghệ (1914 – 1977)",
+                work: "Chiến Khu Xanh, Nhớ Bắc & Thơ Văn Kháng Chiến",
+                period: "Thế kỷ XX • Thi Tướng Chiến Khu Đ",
+                excerpt: "“Từ thuở mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.”",
+                summary: "Người con ưu tú của vùng đất Tân Uyên – Chiến khu Đ, vừa là vị chỉ huy quân sự tài ba, vừa là nhà thơ lớn với giọng thơ hào sảng, lãng mạn cách mạng và đậm tình quê hương.",
+                value: "Thơ ca của ông trở thành tiếng kèn xung trận và là cầu nối tâm hồn thiêng liêng giữa miền Đông Nam Bộ với cội nguồn dân tộc."
+            },
+            {
+                id: 3,
+                author: "Thi Xã Bình Than & Tao Đàn Bạch Mai",
+                work: "Xướng Họa Thi Ca Đất Biên Hòa Xưa",
+                period: "Thế kỷ XVIII – XIX • Văn Đàn Trấn Biên",
+                excerpt: "“Bình Than trăng rọi dòng sông biếc / Bạch Mai hoa nở ngát trời Nam.”",
+                summary: "Các tao đàn văn học nổi tiếng do các bậc túc nho, danh sĩ tại Biên Hòa – Gia Định sáng lập, quy tụ nhiều nhà thơ yêu nước sáng tác thơ chữ Hán và chữ Nôm ca ngợi cảnh đẹp sơn thủy Trấn Biên.",
+                value: "Khẳng định đời sống tinh thần tao nhã, trình độ học vấn uyên thâm của tầng lớp trí thức Đồng Nai ngay từ buổi đầu khai mở."
+            },
+            {
+                id: 4,
+                author: "Lý Văn Sâm (1922 – 2000)",
+                work: "Kòn Trô, Sương Gió Biên Thùy & Nắng Bên Kia Làng",
+                period: "Thế kỷ XX • Nhà Văn Đất Biên Hòa",
+                excerpt: "Những trang văn đường rừng hào hiệp, thấm đẫm chất nhân văn và khí phách người miền Đông.",
+                summary: "Sinh ra tại làng Bình Trước (Biên Hòa), nhà văn Lý Văn Sâm nổi tiếng với dòng văn học đường rừng độc đáo và những tác phẩm viết về cuộc kháng chiến kiên cường của nhân dân Đồng Nai.",
+                value: "Góp phần định hình phong cách văn xuôi Nam Bộ hiện đại: mộc mạc, nghĩa hiệp, giàu kịch tính và chan chứa tình yêu thiên nhiên."
+            },
+            {
+                id: 5,
+                author: "Bình Nguyên Lộc & Hoàng Văn Bổn",
+                work: "Đò Dọc, Rừng Mắm & Trên Mảnh Đất Này",
+                period: "Thế kỷ XX • Những Cây Bút Lớn Miền Đông",
+                excerpt: "“Đất đỏ miền Đông gian lao mà anh dũng, mỗi tấc đất là một trang sử sống.”",
+                summary: "Bình Nguyên Lộc (người con Tân Uyên – Biên Hòa) và Hoàng Văn Bổn (người con Bình Lợi – Vĩnh Cửu) đã để lại gia tài tiểu thuyết, truyện ngắn đồ sộ khắc họa chân thực con người và lịch sử vùng đất Đồng Nai.",
+                value: "Lưu giữ ký ức văn hóa vùng đất đỏ, từ phong tục tập quán khẩn hoang đến những bản anh hùng ca thời đại mới."
+            },
+            {
+                id: 6,
+                author: "Văn Học Dân Gian Đồng Nai",
+                work: "Ca Dao Sông Đồng Nai & Sử Thi Chơ Ro, Mạ",
+                period: "Truyền Khẩu Nghìn Đời • Kho Tàng Dân Gian",
+                excerpt: "“Đồng Nai gạo trắng nước trong / Ai đi đến đó lòng không muốn về.”",
+                summary: "Bao gồm hàng ngàn câu ca dao, hò đối đáp trên sông Đồng Nai, truyện cổ giải thích địa danh (núi Chứa Chan, đá Ba Chồng) cùng các trường ca, sử thi của đồng bào Chơ Ro, Mạ, S'tiêng.",
+                value: "Là tiếng lòng mộc mạc của nhân dân lao động, kết tinh trí tuệ dân gian và tình yêu tha thiết với quê hương xứ sở."
+            }
+        ];
+
+        function renderLiterature() {
+            const grid = document.getElementById('literature-grid');
+            grid.innerHTML = '';
+
+            literatureItems.forEach(item => {
+                const card = document.createElement('div');
+                card.className = "bg-white/10 backdrop-blur-md border border-heritage-gold/30 rounded-3xl p-6 flex flex-col justify-between hover:bg-white/15 hover:border-heritage-gold transition-all";
+                card.innerHTML = `
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-heritage-gold block mb-1">${item.period}</span>
+                        <h3 class="font-serif text-xl font-bold text-white mb-1">${item.author}</h3>
+                        <p class="text-xs font-semibold text-emerald-300 mb-3"><i class="fa-solid fa-book mr-1.5"></i>${item.work}</p>
+                        <blockquote class="italic font-serif text-sm text-heritage-goldLight bg-black/25 p-3.5 rounded-2xl border-l-2 border-heritage-gold mb-3">
+                            ${item.excerpt}
+                        </blockquote>
+                        <p class="text-xs sm:text-sm text-stone-300 leading-relaxed line-clamp-3">${item.summary}</p>
+                    </div>
+                    <div class="pt-4 mt-4 border-t border-white/10">
+                        <button onclick="openLiteratureModal(${item.id})" class="text-xs font-bold text-heritage-gold hover:text-amber-300 flex items-center">
+                            <span>Tìm hiểu giá trị văn học</span>
+                            <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function openLiteratureModal(id) {
+            const item = literatureItems.find(l => l.id === id);
+            if (!item) return;
+
+            document.getElementById('modal-banner').className = "w-full h-44 bg-gradient-to-r from-heritage-jade via-emerald-900 to-stone-900 p-6 flex flex-col items-center justify-center text-center text-white";
+            document.getElementById('modal-banner').innerHTML = `
+                <i class="fa-solid fa-feather-pointed text-4xl text-heritage-gold mb-3"></i>
+                <p class="font-serif italic text-base sm:text-lg text-heritage-goldLight max-w-lg">${item.excerpt}</p>
+            `;
+            document.getElementById('modal-badge-1').textContent = "Di sản Văn học Đồng Nai";
+            document.getElementById('modal-badge-2').textContent = item.period;
+            document.getElementById('modal-title').textContent = item.author;
+            document.getElementById('modal-subtitle').innerHTML = `<i class="fa-solid fa-book-open mr-1.5"></i>Tác phẩm tiêu biểu: ${item.work}`;
+            document.getElementById('modal-sec1-title').textContent = "Tổng quan Tác giả & Tác phẩm";
+            document.getElementById('modal-sec1-body').textContent = item.summary;
+            document.getElementById('modal-sec2-title').textContent = "Giá trị Tư tưởng & Nghệ thuật";
+            document.getElementById('modal-sec2-body').textContent = item.value;
+            document.getElementById('modal-vr-jump-btn').classList.add('hidden');
+
+            document.getElementById('detail-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // =========================================================================
+        // 4. DỮ LIỆU & RENDER KHO TÀNG DI TÍCH, BẢO VẬT & NGHỆ THUẬT
+        // =========================================================================
+        const heritageData = [
+            {
+                id: 1,
+                title: "Văn Miếu Trấn Biên",
+                category: "architecture",
+                categoryLabel: "Di tích Lịch sử - Kiến trúc",
+                location: "Phường Bửu Long, TP. Biên Hòa",
+                year: "Xây dựng năm 1715 • Di tích Quốc gia",
+                vrSiteId: "vanmieu",
+                summary: "Văn miếu đầu tiên được xây dựng ở vùng đất Nam Bộ, biểu tượng rạng ngời của truyền thống hiếu học, tôn sư trọng đạo phương Nam.",
+                history: "Được chúa Nguyễn Phúc Chu cho xây dựng vào năm Ất Mùi (1715). Đây là nơi thờ Khổng Tử, các danh nhân văn hóa Việt Nam như Chu Văn An, Nguyễn Trãi, Nguyễn Bỉnh Khiêm, Lê Quý Đôn cùng các bậc tiền hiền có công mở cõi phương Nam.",
+                value: "Là 'địa chỉ đỏ' giáo dục truyền thống hiếu học, nơi tổ chức lễ báo công, tuyên dương nhân tài của tỉnh Đồng Nai.",
+                gradient: "from-red-900 via-amber-900 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><circle cx="160" cy="65" r="35" fill="#F4E7C3" opacity="0.25"/><path d="M55 85 Q160 55 265 85 L252 96 Q160 72 68 96 Z" fill="#D4AF37"/><path d="M80 65 Q160 42 240 65 L230 74 Q160 56 90 74 Z" fill="#8B261D"/><rect x="85" y="96" width="12" height="58" fill="#FFFDF8" opacity="0.9"/><rect x="125" y="96" width="12" height="58" fill="#FFFDF8" opacity="0.9"/><rect x="183" y="96" width="12" height="58" fill="#FFFDF8" opacity="0.9"/><rect x="223" y="96" width="12" height="58" fill="#FFFDF8" opacity="0.9"/><rect x="65" y="154" width="190" height="10" rx="2" fill="#D4AF37"/></svg>`
+            },
+            {
+                id: 2,
+                title: "Đàn Đá Bình Đa (Bảo Vật Quốc Gia)",
+                category: "treasure",
+                categoryLabel: "Bảo vật Quốc gia",
+                location: "Bảo tàng tỉnh Đồng Nai (TP. Biên Hòa)",
+                year: "Niên đại ~3.000 năm • Bảo vật Quốc gia (2013)",
+                vrSiteId: "baotangdn",
+                summary: "Bộ nhạc khí bằng đá cổ đại có niên đại khoảng 3.000 năm, minh chứng rực rỡ cho nền văn hóa tiền sử Đồng Nai.",
+                history: "Được phát hiện tại di chỉ khảo cổ Bình Đa (TP. Biên Hòa) vào năm 1979. Bộ đàn gồm các thanh đá bazan được ghè đẽo tinh xảo theo thang âm chuẩn xác, phát ra âm thanh trong trẻo vang vọng.",
+                value: "Là báu vật vô giá khẳng định trình độ thẩm âm, chế tác đá bậc thầy của cư dân cổ lưu vực sông Đồng Nai cách đây 3 thiên niên kỷ.",
+                gradient: "from-yellow-900 via-amber-800 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><rect x="70" y="40" width="18" height="102" rx="4" fill="#A8A29E" stroke="#D4AF37" stroke-width="1.5"/><rect x="100" y="48" width="18" height="94" rx="4" fill="#D6D3D1" stroke="#D4AF37" stroke-width="1.5"/><rect x="130" y="56" width="18" height="86" rx="4" fill="#A8A29E" stroke="#D4AF37" stroke-width="1.5"/><rect x="160" y="64" width="18" height="78" rx="4" fill="#D6D3D1" stroke="#D4AF37" stroke-width="1.5"/><rect x="190" y="72" width="18" height="70" rx="4" fill="#A8A29E" stroke="#D4AF37" stroke-width="1.5"/><rect x="220" y="80" width="18" height="62" rx="4" fill="#D6D3D1" stroke="#D4AF37" stroke-width="1.5"/></svg>`
+            },
+            {
+                id: 3,
+                title: "Mộ Cự Thạch Hàng Gòn",
+                category: "architecture",
+                categoryLabel: "Di tích Quốc gia Đặc biệt",
+                location: "Xã Hàng Gòn, TP. Long Khánh",
+                year: "Niên đại ~2.000 năm • Di tích Quốc gia Đặc biệt",
+                vrSiteId: "hanggon",
+                summary: "Công trình kiến trúc mộ cổ bằng đá hoa cương khổng lồ nặng hàng chục tấn, độc nhất vô nhị tại Đông Nam Á.",
+                history: "Phát hiện năm 1927 tại Hàng Gòn (Long Khánh). Ngôi mộ có hình hộp chữ nhật dài 4,2m, rộng 2,7m ghép từ 6 tấm đá hoa cương đẽo gọt công phu cùng hệ thống trụ đá cao tới 7,5m xung quanh.",
+                value: "Minh chứng kỳ vĩ về kỹ thuật vận chuyển và lắp ghép đá cự thạch của cư dân cổ Đông Nam Bộ.",
+                gradient: "from-stone-800 via-amber-950 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><rect x="65" y="45" width="12" height="105" rx="2" fill="#A8A29E"/><rect x="243" y="45" width="12" height="105" rx="2" fill="#A8A29E"/><rect x="95" y="75" width="130" height="16" rx="2" fill="#D6D3D1"/><rect x="102" y="91" width="116" height="55" fill="#78716C"/><ellipse cx="160" cy="152" rx="125" ry="10" fill="#D4AF37" opacity="0.4"/></svg>`
+            },
+            {
+                id: 4,
+                title: "Khu Di Tích Chiến Khu Đ",
+                category: "architecture",
+                categoryLabel: "Di tích Lịch sử Quốc gia",
+                location: "Xã Mã Đà, Huyện Vĩnh Cửu",
+                year: "Thành lập năm 1946 • Căn cứ Cách mạng",
+                vrSiteId: "chienkhud",
+                summary: "Căn cứ địa cách mạng kiên trung, nơi ra đời lực lượng vũ trang miền Đông Nam Bộ trong hai cuộc kháng chiến.",
+                history: "Hình thành từ tháng 2/1946 trên vùng rừng núi hiểm trở Vĩnh Cửu. Nơi đây từng là đại bản doanh của Trung ương Cục miền Nam, Khu ủy miền Đông và Bộ Tư lệnh Miền.",
+                value: "Biểu tượng sáng ngời của chủ nghĩa anh hùng cách mạng với danh hiệu 'Miền Đông gian lao mà anh dũng'.",
+                gradient: "from-emerald-950 via-teal-900 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><path d="M20 160 L75 75 L130 160 Z" fill="#1B4D3E"/><path d="M95 160 L160 55 L225 160 Z" fill="#287261"/><path d="M185 160 L245 80 L300 160 Z" fill="#164238"/><polygon points="160,30 165,45 180,45 168,54 172,68 160,59 148,68 152,54 140,45 155,45" fill="#D4AF37"/></svg>`
+            },
+            {
+                id: 5,
+                title: "Vườn Quốc Gia Cát Tiên",
+                category: "landscape",
+                categoryLabel: "Khu Dự trữ Sinh quyển Thế giới",
+                location: "Huyện Tân Phú, Tỉnh Đồng Nai",
+                year: "UNESCO công nhận năm 2001",
+                vrSiteId: "cattien",
+                summary: "Vùng rừng nhiệt đới ẩm vùng thấp lớn nhất Việt Nam với hệ sinh thái đa dạng và khu đất ngập nước Bàu Sấu.",
+                history: "Thành lập năm 1992 và được UNESCO công nhận là Khu Dự trữ Sinh quyển Thế giới năm 2001. Bàu Sấu tại đây được công nhận là Khu Ramsar quốc tế.",
+                value: "Báu vật thiên nhiên xanh bảo tồn hàng trăm loài động thực vật quý hiếm và những cây Tung cổ thụ hàng trăm năm tuổi.",
+                gradient: "from-emerald-900 via-green-900 to-teal-950",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><circle cx="240" cy="48" r="22" fill="#F4E7C3" opacity="0.7"/><circle cx="110" cy="85" r="42" fill="#2E7D32"/><circle cx="155" cy="72" r="48" fill="#1B4D3E"/><circle cx="195" cy="90" r="38" fill="#388E3C"/><rect x="148" y="95" width="14" height="55" fill="#5D4037"/></svg>`
+            },
+            {
+                id: 6,
+                title: "Tượng Thần Vishnu Bình Hòa",
+                category: "treasure",
+                categoryLabel: "Bảo vật Quốc gia",
+                location: "Bảo tàng tỉnh Đồng Nai (TP. Biên Hòa)",
+                year: "Thế kỷ VI – VII • Bảo vật Quốc gia (2014)",
+                vrSiteId: "baotangdn",
+                summary: "Kiệt tác điêu khắc đá sa thạch thời kỳ văn hóa Óc Eo được phát hiện tại vùng đất Biên Hòa – Đồng Nai.",
+                history: "Được tìm thấy tại xã Bình Hòa (Vĩnh Cửu) và lưu giữ tại Bảo tàng Đồng Nai. Tượng tạc thần Vishnu đứng uy nghiêm với 4 tay cầm các pháp khí đặc trưng.",
+                value: "Khẳng định sự giao lưu văn hóa – tôn giáo rực rỡ của lưu vực sông Đồng Nai trong dòng chảy văn minh Óc Eo cổ đại.",
+                gradient: "from-amber-950 via-stone-800 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><circle cx="160" cy="52" r="16" fill="#D4AF37"/><path d="M134 150 L144 74 L176 74 L186 150 Z" fill="#D4AF37" opacity="0.85"/><path d="M144 85 L115 65 M176 85 L205 65 M144 102 L112 115 M176 102 L208 115" stroke="#F4E7C3" stroke-width="4" stroke-linecap="round"/></svg>`
+            },
+            {
+                id: 7,
+                title: "Nghề Gốm Biên Hòa Truyền Thống",
+                category: "intangible",
+                categoryLabel: "Di sản Văn hóa Phi vật thể",
+                location: "TP. Biên Hòa (Bửu Hòa, Tân Vạn, Hiệp Hòa)",
+                year: "Hơn 300 năm lịch sử • Danh tiếng Quốc tế",
+                vrSiteId: null,
+                summary: "Tinh hoa gốm mỹ nghệ nổi tiếng với kỹ thuật khắc chìm, chấm men độc đáo và sắc men 'xanh đồng trổ bông' huyền thoại.",
+                history: "Khởi nguồn từ thế kỷ XVII, kết hợp tinh hoa gốm Việt – Hoa – Chăm và mỹ thuật Trường Bá nghệ Biên Hòa (1903), từng đoạt huy chương vàng tại triển lãm Paris.",
+                value: "Biểu tượng tài hoa của nghệ nhân đất Trấn Biên, đưa thương hiệu gốm Đồng Nai vươn tầm thế giới.",
+                gradient: "from-teal-900 via-emerald-900 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><path d="M135 35 L185 35 L178 52 C210 68 215 115 185 148 L135 148 C105 115 110 68 142 52 Z" fill="#1B4D3E" stroke="#D4AF37" stroke-width="2.5"/><path d="M128 88 Q160 105 192 88" stroke="#F4E7C3" stroke-width="2" fill="none"/><circle cx="160" cy="100" r="6" fill="#D4AF37"/></svg>`
+            },
+            {
+                id: 8,
+                title: "Lễ Hội Sayangva (Cúng Thần Lúa)",
+                category: "intangible",
+                categoryLabel: "Di sản Phi vật thể Quốc gia",
+                location: "Đồng bào Chơ Ro (Long Khánh, Xuân Lộc, Định Quán)",
+                year: "Di sản Văn hóa Phi vật thể Quốc gia",
+                vrSiteId: null,
+                summary: "Lễ hội nông nghiệp lớn nhất trong năm của đồng bào Chơ Ro, tạ ơn thần Lúa (Yang Va) và cầu mong buôn làng ấm no.",
+                history: "Tổ chức vào tháng 3 âm lịch sau mùa thu hoạch lúa rẫy với cây nêu truyền thống, cơm lam, rượu cần và tiếng cồng chiêng vang vọng núi rừng.",
+                value: "Bảo tồn bản sắc văn hóa nguyên sơ, tinh thần đoàn kết cộng đồng của cư dân bản địa Đồng Nai.",
+                gradient: "from-red-950 via-amber-900 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><rect x="156" y="25" width="8" height="125" fill="#D4AF37"/><path d="M125 45 Q160 25 195 45" stroke="#F4E7C3" stroke-width="2.5" fill="none"/><circle cx="105" cy="110" r="24" fill="#D4AF37" stroke="#FFFDF8" stroke-width="2"/><circle cx="215" cy="110" r="24" fill="#D4AF37" stroke="#FFFDF8" stroke-width="2"/></svg>`
+            },
+            {
+                id: 9,
+                title: "Núi Chứa Chan – Chùa Bửu Quang",
+                category: "landscape",
+                categoryLabel: "Danh lam Thắng cảnh Quốc gia",
+                location: "Huyện Xuân Lộc, Tỉnh Đồng Nai",
+                year: "Danh thắng Quốc gia (2012)",
+                vrSiteId: "chuachan",
+                summary: "Ngọn núi cao 837m uy nghi giữa đồng bằng Xuân Lộc với ngôi chùa Gia Lào nằm trong hang đá tự nhiên linh thiêng.",
+                history: "Gắn liền với lịch sử khẩn hoang miền Đông, kiến trúc chùa hang Bửu Quang độc đáo và căn cứ kháng chiến mật khu Hầm Hinh.",
+                value: "Điểm hành hương tâm linh và du lịch sinh thái kỳ vĩ bậc nhất của tỉnh Đồng Nai.",
+                gradient: "from-cyan-950 via-teal-900 to-stone-900",
+                svg: `<svg viewBox="0 0 320 180" class="w-full h-full"><path d="M25 155 Q160 20 295 155 Z" fill="#1B4D3E" stroke="#D4AF37" stroke-width="1.5"/><path d="M115 110 Q160 85 205 110" stroke="#F4E7C3" stroke-width="2" fill="none"/><circle cx="235" cy="45" r="18" fill="#D4AF37" opacity="0.6"/></svg>`
+            }
+        ];
+
+        const heritageGrid = document.getElementById('heritage-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+
+        function renderHeritageCards(filterType = 'all') {
+            heritageGrid.innerHTML = '';
+            const filtered = filterType === 'all' ? heritageData : heritageData.filter(i => i.category === filterType);
+
+            filtered.forEach(item => {
+                const card = document.createElement('article');
+                card.className = "group bg-heritage-bg rounded-3xl overflow-hidden border border-heritage-gold/30 shadow-md hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between";
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-48 bg-gradient-to-br ${item.gradient} p-4 flex items-center justify-center overflow-hidden">
+                            <div class="w-full h-full transform group-hover:scale-105 transition-transform duration-500">
+                                ${item.svg}
+                            </div>
+                            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-black/55 text-heritage-goldLight backdrop-blur-md border border-white/15">
+                                ${item.categoryLabel}
+                            </span>
+                            ${item.vrSiteId ? `
+                                <button onclick="launchVRTourForSite('${item.vrSiteId}')" title="Xem Street View / Tour 360°" class="absolute bottom-3 right-3 px-3 py-1.5 rounded-xl bg-heritage-gold text-heritage-dark font-bold text-[11px] shadow-lg hover:scale-105 transition-transform flex items-center">
+                                    <i class="fa-solid fa-street-view mr-1"></i>Street View / 360°
+                                </button>
+                            ` : ''}
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center text-xs text-heritage-red font-semibold mb-1.5">
+                                <i class="fa-solid fa-location-dot mr-1.5"></i><span>${item.location}</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-heritage-dark group-hover:text-heritage-jade transition-colors mb-1.5">
+                                ${item.title}
+                            </h3>
+                            <p class="text-xs text-stone-500 font-medium mb-3">
+                                <i class="fa-regular fa-calendar-check mr-1 text-heritage-gold"></i>${item.year}
+                            </p>
+                            <p class="text-sm text-stone-600 leading-relaxed line-clamp-3">${item.summary}</p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openHeritageModal(${item.id})" class="w-full py-3 px-4 rounded-2xl bg-heritage-card hover:bg-heritage-jade text-heritage-dark hover:text-white font-semibold text-sm border border-heritage-gold/35 hover:border-heritage-jade transition-all flex items-center justify-center">
+                            <span>Xem chi tiết di sản</span>
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+                `;
+                heritageGrid.appendChild(card);
+            });
+        }
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const f = btn.dataset.filter;
+                filterBtns.forEach(b => {
+                    if (b.dataset.filter === f) {
+                        b.className = "filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-jade text-white ring-2 ring-heritage-jade/40";
+                    } else {
+                        b.className = "filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-sm bg-heritage-bg text-heritage-dark hover:bg-heritage-goldLight border border-stone-200";
+                    }
+                });
+                renderHeritageCards(f);
+            });
+        });
+
+        function openHeritageModal(id) {
+            const item = heritageData.find(d => d.id === id);
+            if (!item) return;
+
+            document.getElementById('modal-banner').className = `w-full h-48 sm:h-56 relative flex items-center justify-center overflow-hidden bg-gradient-to-br ${item.gradient} p-6`;
+            document.getElementById('modal-banner').innerHTML = item.svg;
+            document.getElementById('modal-badge-1').textContent = item.categoryLabel;
+            document.getElementById('modal-badge-2').textContent = item.year;
+            document.getElementById('modal-title').textContent = item.title;
+            document.getElementById('modal-subtitle').innerHTML = `<i class="fa-solid fa-location-dot mr-1.5"></i>${item.location}`;
+            document.getElementById('modal-sec1-title').textContent = "Lịch sử hình thành & Kiến trúc";
+            document.getElementById('modal-sec1-body').textContent = item.history;
+            document.getElementById('modal-sec2-title').textContent = "Giá trị Di sản & Ý nghĩa";
+            document.getElementById('modal-sec2-body').textContent = item.value;
+
+            const vrJumpBtn = document.getElementById('modal-vr-jump-btn');
+            if (item.vrSiteId) {
+                vrJumpBtn.classList.remove('hidden');
+                vrJumpBtn.onclick = () => {
+                    closeDetailModal();
+                    launchVRTourForSite(item.vrSiteId);
+                };
+            } else {
+                vrJumpBtn.classList.add('hidden');
+            }
+
+            document.getElementById('detail-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDetailModal() {
+            document.getElementById('detail-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('close-modal-btn').addEventListener('click', closeDetailModal);
+        document.getElementById('modal-close-footer-btn').addEventListener('click', closeDetailModal);
+        document.getElementById('modal-backdrop').addEventListener('click', closeDetailModal);
+
+        // =========================================================================
+        // 5. GOOGLE STREET VIEW THỰC TẾ (10 MÃ NHÚNG) + BẢO TÀNG 360° + TOUR VĂN MIẾU TRẤN BIÊN
+        // =========================================================================
+        const realStreetViewPlaces = [
+            {
+                id: "vanmieu",
+                name: "Văn Miếu Trấn Biên",
+                location: "Phường Bửu Long, TP. Biên Hòa",
+                tag: "Di tích Lịch sử • Đạo học 1715",
+                coords: "10.9645° N, 106.8017° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796133973596!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREVsTUxya3dF!2m2!1d10.96447936106239!2d106.8017261289868!3f25.784154317773243!4f-15.9273309102053!5f0.7820865974627469",
+                description: "Không gian Street View 360° thực tế tại Văn Miếu Trấn Biên – ngôi văn miếu đầu tiên của vùng đất Nam Bộ, biểu tượng rạng ngời của truyền thống hiếu học xứ Đồng Nai.",
+                highlights: ["Tôn vinh Khổng Tử, Chu Văn An, Nguyễn Trãi & danh nhân Trấn Biên", "Gắn liền danh thắng núi Bửu Long và sông Đồng Nai"]
+            },
+            {
+                id: "culaopho",
+                name: "Cù Lao Phố (Đền thờ Nguyễn Hữu Cảnh)",
+                location: "Phường Hiệp Hòa, TP. Biên Hòa",
+                tag: "Đất mở cõi 1698 • Nông Nại Đại Phố",
+                coords: "10.8858° N, 106.8295° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796134220134!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ2t5TkxTZnc.!2m2!1d10.88579917804351!2d106.8295077267201!3f260.67854301971187!4f-28.593330799427704!5f0.7820865974627469",
+                description: "Góc nhìn Street View thực tế quanh khu vực Đền thờ Lễ Thành Hầu Nguyễn Hữu Cảnh trên Cù Lao Phố – vùng đất phát tích đặt nền móng hành chính dinh Trấn Biên năm 1698.",
+                highlights: ["Tưởng niệm Lễ Thành Hầu Nguyễn Hữu Cảnh", "Chứng tích thương cảng cổ Nông Nại Đại Phố"]
+            },
+            {
+                id: "chienkhud",
+                name: "Chiến Khu Đ (Khu di tích)",
+                location: "Huyện Vĩnh Cửu, Tỉnh Đồng Nai",
+                tag: "Căn cứ Cách mạng • Miền Đông anh hùng",
+                coords: "11.1263° N, 106.8653° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796134348841!6m8!1m7!1sCAoSHENJQUJJaEFHYnlmUXpoenVUV2ZTem44QUE2WnY.!2m2!1d11.12626671952104!2d106.8653490787495!3f290.15812781193387!4f-17.048701384521422!5f0.7820865974627469",
+                description: "Khung cảnh thực tế tại Khu di tích Chiến khu Đ – căn cứ địa cách mạng kiên trung của miền Đông Nam Bộ qua hai cuộc kháng chiến.",
+                highlights: ["Biểu tượng 'Miền Đông gian lao mà anh dũng'", "Gắn liền đại ngàn rừng xanh và truyền thống bất khuất"]
+            },
+            {
+                id: "cattien",
+                name: "Vườn Quốc Gia Cát Tiên",
+                location: "Huyện Tân Phú, Tỉnh Đồng Nai",
+                tag: "Sinh quyển Thế giới UNESCO",
+                coords: "11.4234° N, 107.4310° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796134399653!6m8!1m7!1sCf8yGvW-udb0t6s3FCnK0g!2m2!1d11.42335812912792!2d107.4310099602524!3f173.08870406024826!4f7.694144457958714!5f0.7820865974627469",
+                description: "Trải nghiệm khung cảnh Street View tại Vườn Quốc gia Cát Tiên – khu dự trữ sinh quyển thế giới giàu đa dạng sinh học bậc nhất miền Đông Nam Bộ.",
+                highlights: ["Rừng nhiệt đới ẩm vùng thấp đặc trưng", "Liền kề hệ sinh thái Bàu Sấu & di tích khảo cổ cổ đại"]
+            },
+            {
+                id: "chuachan",
+                name: "Núi Chứa Chan (Gia Lào)",
+                location: "Huyện Xuân Lộc, Tỉnh Đồng Nai",
+                tag: "Danh thắng Quốc gia • Đệ nhị thiên sơn",
+                coords: "10.9373° N, 107.3766° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!3m2!1svi!2s!4v1796134450863!5m2!1svi!2s!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREV2ZmU3blFF!2m2!1d10.93733449988025!2d107.376623877096!3f250.10510850720007!4f-9.67881736547018!5f0.7820865974627469",
+                description: "Ngắm nhìn góc Street View thực tế quanh Núi Chứa Chan (cao 837m) – ngọn núi linh thiêng gắn liền với chùa Bửu Quang và huyền thoại miền Đông.",
+                highlights: ["Ngọn núi cao thứ hai vùng Nam Bộ (837m)", "Không gian tâm linh & du lịch sinh thái Xuân Lộc"]
+            },
+            {
+                id: "tantrieu",
+                name: "Làng Bưởi Tân Triều",
+                location: "Xã Tân Bình, Huyện Vĩnh Cửu, Đồng Nai",
+                tag: "Làng nghề & Đặc sản trứ danh",
+                coords: "10.9964° N, 106.7863° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!3m2!1svi!2s!4v1796134487947!5m2!1svi!2s!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2syTm45cFFF!2m2!1d10.99642118502622!2d106.7863139421934!3f187.92409034625757!4f-24.430155320836136!5f0.7820865974627469",
+                description: "Khung cảnh Street View tại Làng bưởi Tân Triều bên dòng sông Đồng Nai – vùng đất phù sa nổi tiếng với bưởi đường lá cam và văn hóa miệt vườn.",
+                highlights: ["Đặc sản bưởi Tân Triều nổi tiếng phương Nam", "Văn hóa nhà vườn ven sông Đồng Nai"]
+            },
+            {
+                id: "baotangdn",
+                name: "Bảo Tàng Đồng Nai",
+                location: "Số 01 Nguyễn Ái Quốc, TP. Biên Hòa",
+                tag: "Lưu giữ Bảo vật Quốc gia",
+                coords: "10.9586° N, 106.8298° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!3m2!1svi!2s!4v1796134561958!5m2!1svi!2s!6m8!1m7!1sCAoSFkNJSE0wb2dJRHFoZEdmT0E.!2m2!1d10.95855561484309!2d106.8297896867432!3f240.21573869049533!4f-39.11486961427047!5f0.7820865974627469",
+                description: "Góc nhìn Street View thực tế tại Bảo tàng tỉnh Đồng Nai – nơi bảo tồn, trưng bày Đàn đá Bình Đa, tượng thần Vishnu và hàng ngàn hiện vật lịch sử – văn hóa.",
+                highlights: ["Nơi lưu giữ Bảo vật Quốc gia Đàn đá Bình Đa", "Cầu nối lịch sử tiền sử, Óc Eo và Trấn Biên"]
+            },
+            {
+                id: "hanggon",
+                name: "Mộ Cự Thạch Hàng Gòn",
+                location: "Xã Hàng Gòn, TP. Long Khánh",
+                tag: "Di tích Quốc gia Đặc biệt • ~2.000 năm",
+                coords: "10.8644° N, 107.2307° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796136128282!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRG1qSlNsbWdF!2m2!1d10.86436019356384!2d107.2306726382809!3f308.5803146531884!4f-15.756754785633987!5f0.7820865974627469",
+                description: "Khung cảnh Street View 360° thực tế tại Mộ Cự Thạch Hàng Gòn – công trình kiến trúc mộ cổ bằng đá hoa cương khổng lồ có niên đại khoảng 2.000 năm, độc nhất vô nhị tại Đông Nam Á.",
+                highlights: ["Ghép từ 6 tấm đá hoa cương nặng hàng chục tấn", "Xếp hạng Di tích Quốc gia Đặc biệt"]
+            },
+            {
+                id: "chuaong",
+                name: "Chùa Ông (Thất Phủ Cổ Miếu)",
+                location: "Phường Hiệp Hòa (Cù Lao Phố), TP. Biên Hòa",
+                tag: "Ngôi miếu cổ 1684 • Di tích Quốc gia",
+                coords: "10.9299° N, 106.8258° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796136327281!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREVsTXltS0E.!2m2!1d10.92987298855297!2d106.8257626971899!3f50.53214626551321!4f-12.030575547095964!5f0.7820865974627469",
+                description: "Góc nhìn Street View 360° thực tế tại Chùa Ông (Thất Phủ Cổ Miếu) – ngôi miếu cổ xây dựng từ năm 1684 trên Cù Lao Phố, nổi bật với nghệ thuật trang trí gốm men Biên Hòa tinh xảo.",
+                highlights: ["Biểu tượng giao thoa văn hóa Việt – Hoa trên đất Trấn Biên", "Lễ hội Chùa Ông là Di sản Văn hóa Phi vật thể Quốc gia"]
+            },
+            {
+                id: "buulong",
+                name: "Danh Thắng Bửu Long",
+                location: "Phường Bửu Long, TP. Biên Hòa",
+                tag: "Danh thắng Quốc gia • Vịnh Hạ Long thu nhỏ",
+                coords: "10.9613° N, 106.7904° E",
+                embedSrc: "https://www.google.com/maps/embed?pb=!4v1796136392016!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREVuX0t0dlFF!2m2!1d10.96128671399116!2d106.7904050330927!3f117.76304802716052!4f-40.27536003072335!5f0.7820865974627469",
+                description: "Trải nghiệm Street View 360° thực tế tại Danh thắng Bửu Long – quần thể núi đá vôi, hồ Long Ẩn sơn thủy hữu tình được ví như 'Vịnh Hạ Long thu nhỏ' của miền Đông Nam Bộ.",
+                highlights: ["Quần thể hồ Long Ẩn, núi Bình Điện và chùa Bửu Phong cổ kính", "Không gian cảnh quan gắn liền vùng đất thiêng Trấn Biên"]
+            }
+        ];
+
+        // Danh sách các địa điểm / di sản Đồng Nai còn thiếu mã nhúng để bạn gửi thêm
+        const pendingStreetViewPlaces = [
+            {
+                name: "Rừng Mã Đà & Bàu Sấu",
+                area: "Vĩnh Cửu & Tân Phú",
+                note: "Không gian sinh thái & khu Ramsar • Chờ mã nhúng <iframe>"
+            },
+            {
+                name: "Đình Tân Lân",
+                area: "TP. Biên Hòa",
+                note: "Di tích lịch sử – kiến trúc gắn liền lễ Kỳ yên • Chờ mã nhúng <iframe>"
+            },
+            {
+                name: "Làng Gốm Biên Hòa & Các Điểm Khác",
+                area: "Toàn tỉnh Đồng Nai",
+                note: "Bổ sung thêm bất kỳ mã nhúng Street View nào bạn tìm được"
+            }
+        ];
+
+        let activeStreetViewId = "vanmieu";
+
+        function renderStreetViewRealSection() {
+            const tabsEl = document.getElementById('sv-real-tabs');
+            const pendingGrid = document.getElementById('pending-sites-grid');
+            tabsEl.innerHTML = '';
+
+            realStreetViewPlaces.forEach((place, idx) => {
+                const isSelected = place.id === activeStreetViewId;
+                const btn = document.createElement('button');
+                btn.className = isSelected
+                    ? "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-heritage-jade text-white border border-heritage-gold shadow-md transition-all"
+                    : "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-800 text-stone-300 hover:bg-stone-700 border border-stone-700 transition-all";
+                btn.innerHTML = `<i class="fa-solid fa-location-dot mr-1.5 text-heritage-gold"></i>${idx + 1}. ${place.name}`;
+                btn.onclick = () => selectStreetViewPlace(place.id);
+                tabsEl.appendChild(btn);
+            });
+
+            pendingGrid.innerHTML = '';
+            pendingStreetViewPlaces.forEach(item => {
+                const card = document.createElement('div');
+                card.className = "p-4 rounded-2xl bg-black/35 border border-stone-700/80 flex flex-col justify-between";
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="text-[11px] font-bold text-amber-300 uppercase tracking-wider">${item.area}</span>
+                            <span class="px-2 py-0.5 rounded-md bg-stone-800 text-stone-400 text-[10px] font-semibold">Chờ mã nhúng</span>
+                        </div>
+                        <h4 class="font-serif text-base font-bold text-white mb-1">${item.name}</h4>
+                        <p class="text-xs text-stone-400 leading-relaxed">${item.note}</p>
+                    </div>
+                `;
+                pendingGrid.appendChild(card);
+            });
+
+            selectStreetViewPlace(activeStreetViewId);
+        }
+
+        function selectStreetViewPlace(placeId) {
+            const place = realStreetViewPlaces.find(p => p.id === placeId) || realStreetViewPlaces[0];
+            activeStreetViewId = place.id;
+
+            // Cập nhật trạng thái nút chọn
+            const btns = document.getElementById('sv-real-tabs').querySelectorAll('button');
+            btns.forEach((btn, idx) => {
+                const p = realStreetViewPlaces[idx];
+                if (p && p.id === activeStreetViewId) {
+                    btn.className = "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-heritage-jade text-white border border-heritage-gold shadow-md transition-all";
+                } else {
+                    btn.className = "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-800 text-stone-300 hover:bg-stone-700 border border-stone-700 transition-all";
+                }
+            });
+
+            document.getElementById('sv-current-badge').textContent = `Google Street View 360° • ${place.name}`;
+            document.getElementById('sv-current-location').innerHTML = `<i class="fa-solid fa-map-pin mr-1 text-heritage-gold"></i>${place.location}`;
+            document.getElementById('sv-coord-text').textContent = place.coords;
+
+            // Nhúng trực tiếp iframe Google Street View thực tế
+            document.getElementById('sv-iframe-container').innerHTML = `
+                <iframe
+                    src="${place.embedSrc}"
+                    class="w-full h-full border-0 block"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            `;
+
+            // Render thẻ thông tin bên cạnh
+            document.getElementById('sv-info-card').innerHTML = `
+                <span class="inline-block px-3 py-1 rounded-full bg-heritage-gold/20 border border-heritage-gold/40 text-heritage-gold text-[11px] font-bold uppercase tracking-wider">
+                    ${place.tag}
+                </span>
+                <h3 class="font-serif text-2xl font-bold text-white leading-snug">${place.name}</h3>
+                <p class="text-xs text-emerald-400 font-semibold">
+                    <i class="fa-solid fa-location-dot mr-1.5"></i>${place.location}
+                </p>
+                <p class="text-sm text-stone-300 leading-relaxed">${place.description}</p>
+                <div class="pt-3 border-t border-stone-800 space-y-2">
+                    <div class="text-xs font-bold uppercase tracking-wider text-heritage-gold">Điểm nhấn di sản:</div>
+                    ${place.highlights.map(h => `
+                        <div class="text-xs text-stone-200 bg-black/35 px-3 py-2 rounded-xl border border-stone-800 flex items-start space-x-2">
+                            <i class="fa-solid fa-star text-heritage-gold mt-0.5 shrink-0"></i>
+                            <span>${h}</span>
+                        </div>
+                    `).join('')}
+                </div>
+                <div class="pt-3 border-t border-stone-800 flex flex-col gap-2">
+                    <button onclick="setVRMode('tour')" class="w-full py-2.5 px-4 rounded-xl bg-heritage-gold text-heritage-dark font-bold text-xs sm:text-sm hover:brightness-110 transition-all flex items-center justify-center">
+                        <i class="fa-solid fa-route mr-2"></i>Mở Tour VR: Văn Miếu Trấn Biên (Toàn Khu)
+                    </button>
+                </div>
+            `;
+        }
+
+        function openPendingEmbedGuide() {
+            document.getElementById('modal-banner').className = "w-full h-40 bg-gradient-to-r from-heritage-dark via-heritage-jade to-stone-900 p-6 flex flex-col items-center justify-center text-center text-white";
+            document.getElementById('modal-banner').innerHTML = `
+                <i class="fa-solid fa-street-view text-4xl text-heritage-gold mb-2"></i>
+                <p class="font-serif text-lg font-bold text-white">Bổ Sung Thêm Mã Nhúng Street View Đồng Nai</p>
+            `;
+            document.getElementById('modal-badge-1').textContent = "Hướng dẫn cập nhật";
+            document.getElementById('modal-badge-2').textContent = "Google Street View Embed";
+            document.getElementById('modal-title').textContent = "Gửi Thêm Mã Nhúng Cho Bất Kỳ Địa Điểm Nào";
+            document.getElementById('modal-subtitle').textContent = "Áp dụng cho Rừng Mã Đà, Bàu Sấu, Đình Tân Lân, Làng Gốm Biên Hòa...";
+            document.getElementById('modal-sec1-title').textContent = "Cách lấy mã nhúng trên Google Maps";
+            document.getElementById('modal-sec1-body').textContent = "Vào điểm Street View 360° trên Google Maps, mở menu dấu ba chấm (⋮) -> chọn 'Nhúng hình ảnh' (Embed image) -> sao chép toàn bộ đoạn <iframe ...></iframe> rồi gửi vào khung chat.";
+            document.getElementById('modal-sec2-title').textContent = "Cam kết giữ nguyên giao diện";
+            document.getElementById('modal-sec2-body').textContent = "Mình sẽ ghép đúng mã nhúng mới vào danh mục Street View 360° mà không làm mất hay thay đổi các phần đẹp có sẵn của trang web.";
+            document.getElementById('modal-vr-jump-btn').classList.add('hidden');
+            document.getElementById('detail-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // --- CHẾ ĐỘ C: ĐIỀU KHIỂN TOUR VĂN MIẾU TRẤN BIÊN (TRONG WEB) ---
+        function reload3DVistaTour() {
+            const iframe = document.getElementById('tdv-tour-iframe');
+            iframe.src = "http://tranbien.baotangdongnai.com.vn/";
+        }
+
+        function toggle3DVistaFullscreen() {
+            const wrapper = document.getElementById('tdv-tour-wrapper');
+            if (!document.fullscreenElement) {
+                if (wrapper.requestFullscreen) wrapper.requestFullscreen();
+            } else {
+                if (document.exitFullscreen) document.exitFullscreen();
+            }
+        }
+
+        // --- CHẾ ĐỘ B: BẢO TÀNG 360° INTERACTIVE ---
+        const vrMuseumScene = {
+            subtitle: "Bảo Tàng Số Di Sản Văn Hóa Đồng Nai",
+            title: "Đại Sảnh Trưng Bày Bảo Vật & Tinh Hoa Trấn Biên 360°",
+            desc: "Xoay 360° quanh đại sảnh bảo tàng để chiêm ngưỡng các bệ trưng bày Bảo vật Quốc gia, Trống đồng, Gốm Biên Hòa cổ và cổ thư Gia Định Thành Thông Chí.",
+            theme: "museum",
+            skyTop: "#1C140D",
+            skyBottom: "#3B2818",
+            groundColor: "#261A12",
+            accentColor: "#D4AF37",
+            hotspots: [
+                {
+                    yaw: 0, pitch: 2,
+                    tag: "Bảo vật Quốc gia • Tiền sử",
+                    title: "Bộ Sưu Tập Đàn Đá Bình Đa (3.000 năm)",
+                    body: "Trưng bày trang trọng tại trung tâm đại sảnh: 11 thanh đàn đá bazan cổ đại tìm thấy tại Biên Hòa, minh chứng cho nền âm nhạc sơ khai rực rỡ của cư dân cổ Đồng Nai.",
+                    extra: "Công nhận Bảo vật Quốc gia năm 2013 • Bảo tàng Đồng Nai"
+                },
+                {
+                    yaw: 60, pitch: 0,
+                    tag: "Thư tịch & Văn học cổ",
+                    title: "Bộ Sách Gia Định Thành Thông Chí",
+                    body: "Bản khắc mộc bản và cổ thư quý của danh nhân Trịnh Hoài Đức biên soạn đầu thế kỷ XIX, ghi chép toàn diện về địa lý, lịch sử, phong tục xứ Trấn Biên – Đồng Nai.",
+                    extra: "Di sản tư liệu quý giá của 'Gia Định Tam Gia'"
+                },
+                {
+                    yaw: 120, pitch: 3,
+                    tag: "Thủ công mỹ nghệ truyền thống",
+                    title: "Chóe Rồng & Bình Gốm Biên Hòa Men Xanh Đồng",
+                    body: "Tác phẩm gốm mỹ nghệ trứ danh đầu thế kỷ XX với kỹ thuật khắc chìm tinh xảo và lớp men 'xanh đồng trổ bông' độc nhất vô nhị.",
+                    extra: "Tinh hoa hơn 300 năm làng gốm Biên Hòa"
+                },
+                {
+                    yaw: 180, pitch: 1,
+                    tag: "Bảo vật Quốc gia • Văn hóa Óc Eo",
+                    title: "Tượng Thần Vishnu Bình Hòa (Thế kỷ VI – VII)",
+                    body: "Tượng đá sa thạch nguyên khối tạc hình thần Vishnu 4 tay uy nghiêm, phản ánh sự giao thoa rực rỡ của văn hóa Óc Eo trên lưu vực sông Đồng Nai.",
+                    extra: "Công nhận Bảo vật Quốc gia năm 2014"
+                },
+                {
+                    yaw: 240, pitch: 2,
+                    tag: "Văn hóa bản địa Chơ Ro",
+                    title: "Bộ Cồng Chiêng Đồng & Cây Nêu Lễ Hội Sayangva",
+                    body: "Nhạc khí linh thiêng của đồng bào Chơ Ro tại Xuân Lộc, Long Khánh, Định Quán – vang lên trong lễ cúng thần Lúa cầu mưa thuận gió hòa.",
+                    extra: "Di sản Văn hóa Phi vật thể Quốc gia"
+                },
+                {
+                    yaw: 300, pitch: 4,
+                    tag: "Lịch sử mở cõi 1698",
+                    title: "Sắc Phong & Ấn Kiếm Lễ Thành Hầu Nguyễn Hữu Cảnh",
+                    body: "Tái hiện sắc phong triều Nguyễn tôn vinh vị tướng khai quốc công thần đã vâng lệnh vào kinh lược phương Nam, lập nên dinh Trấn Biên năm 1698.",
+                    extra: "Mốc son khai sinh vùng đất Biên Hòa – Đồng Nai"
+                }
+            ]
+        };
+
+        let vrState = {
+            mode: 'streetview',     // 'streetview' | 'museum' | 'tour'
+            yaw: 0,
+            pitch: 0,
+            zoom: 1.0,
+            autoRotate: true,
+            isDragging: false,
+            lastX: 0,
+            lastY: 0
+        };
+
+        const panoCanvas = document.getElementById('panorama-canvas');
+        const panoCtx = panoCanvas.getContext('2d');
+        const vrOverlayLayer = document.getElementById('vr-overlay-layer');
+
+        function setVRMode(mode) {
+            vrState.mode = mode;
+            vrState.yaw = 0;
+            vrState.pitch = 0;
+            closeVRHotspotCard();
+
+            const svBtn = document.getElementById('vr-mode-streetview');
+            const museumBtn = document.getElementById('vr-mode-museum');
+            const tourBtn = document.getElementById('vr-mode-tour');
+
+            const activeCls = "px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-heritage-gold text-heritage-dark shadow";
+            const idleCls = "px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-stone-300 hover:text-white hover:bg-white/5";
+
+            svBtn.className = mode === 'streetview' ? activeCls : idleCls;
+            museumBtn.className = mode === 'museum' ? activeCls : idleCls;
+            tourBtn.className = mode === 'tour' ? activeCls : idleCls;
+
+            const realPanel = document.getElementById('streetview-real-panel');
+            const canvasPanel = document.getElementById('vr-canvas-panel');
+            const tour3DVistaPanel = document.getElementById('vr-tour-3dvista-panel');
+
+            realPanel.classList.add('hidden');
+            canvasPanel.classList.add('hidden');
+            tour3DVistaPanel.classList.add('hidden');
+
+            if (mode === 'streetview') {
+                realPanel.classList.remove('hidden');
+            } else if (mode === 'museum') {
+                canvasPanel.classList.remove('hidden');
+                updateVRHudAndOverlays();
+                setTimeout(resizePanoramaCanvas, 40);
+            } else if (mode === 'tour') {
+                tour3DVistaPanel.classList.remove('hidden');
+            }
+        }
+
+        function updateVRHudAndOverlays() {
+            const scene = vrMuseumScene;
+            document.getElementById('vr-hud-subtitle').textContent = scene.subtitle;
+            document.getElementById('vr-hud-title').textContent = scene.title;
+            document.getElementById('vr-hud-desc').textContent = scene.desc;
+
+            vrOverlayLayer.innerHTML = '';
+
+            scene.hotspots.forEach((hs, idx) => {
+                const el = document.createElement('button');
+                el.id = `vr-hs-${idx}`;
+                el.className = "pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 group flex flex-col items-center focus:outline-none";
+                el.innerHTML = `
+                    <div class="relative w-10 h-10 rounded-full bg-heritage-gold text-heritage-dark flex items-center justify-center shadow-xl border-2 border-white hotspot-ripple group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-eye text-sm"></i>
+                    </div>
+                    <span class="mt-2 px-2.5 py-1 rounded-lg bg-black/80 text-white text-[11px] font-semibold whitespace-nowrap border border-heritage-gold/50 shadow-lg">
+                        ${hs.title}
+                    </span>
+                `;
+                el.onclick = (e) => {
+                    e.stopPropagation();
+                    vrState.autoRotate = false;
+                    updateAutoRotateBtn();
+                    openVRHotspotCard(hs);
+                };
+                vrOverlayLayer.appendChild(el);
+            });
+        }
+
+        function openVRHotspotCard(hs) {
+            document.getElementById('vr-card-tag').textContent = hs.tag;
+            document.getElementById('vr-card-title').textContent = hs.title;
+            document.getElementById('vr-card-body').textContent = hs.body;
+            document.getElementById('vr-card-extra').innerHTML = `<i class="fa-solid fa-award mr-1.5"></i>${hs.extra}`;
+            document.getElementById('vr-hotspot-card').classList.remove('hidden');
+        }
+
+        function closeVRHotspotCard() {
+            document.getElementById('vr-hotspot-card').classList.add('hidden');
+        }
+
+        function resizePanoramaCanvas() {
+            const wrapper = document.getElementById('vr-viewport-wrapper');
+            if (!wrapper) return;
+            panoCanvas.width = wrapper.clientWidth;
+            panoCanvas.height = wrapper.clientHeight;
+        }
+        window.addEventListener('resize', resizePanoramaCanvas);
+
+        function normalizeAngle(deg) {
+            return ((deg % 360) + 360) % 360;
+        }
+
+        function shortestAngleDiff(a, b) {
+            let diff = normalizeAngle(a) - normalizeAngle(b);
+            if (diff > 180) diff -= 360;
+            if (diff < -180) diff += 360;
+            return diff;
+        }
+
+        function renderPanoramaFrame() {
+            const viewVR = document.getElementById('view-vr360');
+            const canvasPanel = document.getElementById('vr-canvas-panel');
+            if (!viewVR.classList.contains('hidden') && !canvasPanel.classList.contains('hidden')) {
+                if (vrState.autoRotate && !vrState.isDragging) {
+                    vrState.yaw = normalizeAngle(vrState.yaw + 0.14);
+                }
+
+                const w = panoCanvas.width;
+                const h = panoCanvas.height;
+                if (w > 0 && h > 0) {
+                    const scene = vrMuseumScene;
+                    const horizonY = h * 0.56 + (vrState.pitch * 4);
+
+                    const skyGrad = panoCtx.createLinearGradient(0, 0, 0, horizonY);
+                    skyGrad.addColorStop(0, scene.skyTop);
+                    skyGrad.addColorStop(1, scene.skyBottom);
+                    panoCtx.fillStyle = skyGrad;
+                    panoCtx.fillRect(0, 0, w, horizonY);
+
+                    const groundGrad = panoCtx.createLinearGradient(0, horizonY, 0, h);
+                    groundGrad.addColorStop(0, scene.groundColor);
+                    groundGrad.addColorStop(1, "#120E0B");
+                    panoCtx.fillStyle = groundGrad;
+                    panoCtx.fillRect(0, horizonY, w, h - horizonY);
+
+                    panoCtx.strokeStyle = "rgba(212, 175, 55, 0.14)";
+                    panoCtx.lineWidth = 1;
+                    for (let r = 1; r <= 5; r++) {
+                        const gy = horizonY + Math.pow(r / 5, 1.6) * (h - horizonY);
+                        panoCtx.beginPath();
+                        panoCtx.moveTo(0, gy);
+                        panoCtx.lineTo(w, gy);
+                        panoCtx.stroke();
+                    }
+
+                    const fov = 95 / vrState.zoom;
+                    const pixelsPerDeg = w / fov;
+
+                    for (let sectorDeg = 0; sectorDeg < 360; sectorDeg += 60) {
+                        const relDeg = shortestAngleDiff(sectorDeg, vrState.yaw);
+                        if (Math.abs(relDeg) > fov * 0.85) continue;
+
+                        const screenX = w / 2 + relDeg * pixelsPerDeg;
+                        drawPanoramaSectorArt(panoCtx, screenX, horizonY, vrState.zoom);
+                    }
+
+                    panoCtx.strokeStyle = "rgba(212, 175, 55, 0.35)";
+                    panoCtx.lineWidth = 1.5;
+                    panoCtx.beginPath();
+                    panoCtx.moveTo(0, horizonY);
+                    panoCtx.lineTo(w, horizonY);
+                    panoCtx.stroke();
+
+                    scene.hotspots.forEach((hs, idx) => {
+                        const el = document.getElementById(`vr-hs-${idx}`);
+                        if (!el) return;
+                        const rel = shortestAngleDiff(hs.yaw, vrState.yaw);
+                        if (Math.abs(rel) < fov * 0.52) {
+                            el.style.display = 'flex';
+                            el.style.left = `${w / 2 + rel * pixelsPerDeg}px`;
+                            el.style.top = `${horizonY - 45 - hs.pitch * 4}px`;
+                        } else {
+                            el.style.display = 'none';
+                        }
+                    });
+
+                    const compassCone = document.getElementById('vr-compass-cone');
+                    if (compassCone) {
+                        compassCone.style.transform = `rotate(${vrState.yaw}deg)`;
+                    }
+                    const degInt = Math.round(vrState.yaw);
+                    const dirs = ["Bắc", "Đông Bắc", "Đông", "Đông Nam", "Nam", "Tây Nam", "Tây", "Tây Bắc"];
+                    const dirName = dirs[Math.round(degInt / 45) % 8];
+                    document.getElementById('vr-yaw-readout').textContent = `${degInt}° ${dirName}`;
+                }
+            }
+            requestAnimationFrame(renderPanoramaFrame);
+        }
+
+        function drawPanoramaSectorArt(ctx, cx, hy, zoom) {
+            ctx.save();
+            ctx.translate(cx, hy);
+            ctx.scale(zoom, zoom);
+
+            ctx.fillStyle = "#2E1F14";
+            ctx.fillRect(-130, -230, 26, 230);
+            ctx.fillRect(104, -230, 26, 230);
+            const spot = ctx.createLinearGradient(0, -220, 0, 10);
+            spot.addColorStop(0, "rgba(212, 175, 55, 0.25)");
+            spot.addColorStop(1, "rgba(212, 175, 55, 0.0)");
+            ctx.fillStyle = spot;
+            ctx.beginPath();
+            ctx.moveTo(-20, -220);
+            ctx.lineTo(20, -220);
+            ctx.lineTo(85, 10);
+            ctx.lineTo(-85, 10);
+            ctx.closePath();
+            ctx.fill();
+
+            ctx.fillStyle = "#1A120B";
+            ctx.strokeStyle = "#D4AF37";
+            ctx.lineWidth = 2;
+            ctx.fillRect(-48, -55, 96, 55);
+            ctx.strokeRect(-48, -55, 96, 55);
+
+            ctx.fillStyle = "#D4AF37";
+            ctx.beginPath();
+            ctx.arc(0, -82, 18, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.restore();
+        }
+
+        panoCanvas.addEventListener('mousedown', (e) => {
+            vrState.isDragging = true;
+            vrState.lastX = e.clientX;
+            vrState.lastY = e.clientY;
+        });
+        window.addEventListener('mousemove', (e) => {
+            if (!vrState.isDragging) return;
+            const dx = e.clientX - vrState.lastX;
+            const dy = e.clientY - vrState.lastY;
+            vrState.yaw = normalizeAngle(vrState.yaw - dx * 0.28);
+            vrState.pitch = Math.max(-18, Math.min(18, vrState.pitch + dy * 0.15));
+            vrState.lastX = e.clientX;
+            vrState.lastY = e.clientY;
+        });
+        window.addEventListener('mouseup', () => {
+            vrState.isDragging = false;
+        });
+
+        panoCanvas.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                vrState.isDragging = true;
+                vrState.lastX = e.touches[0].clientX;
+                vrState.lastY = e.touches[0].clientY;
+            }
+        }, { passive: true });
+        panoCanvas.addEventListener('touchmove', (e) => {
+            if (!vrState.isDragging || e.touches.length !== 1) return;
+            const dx = e.touches[0].clientX - vrState.lastX;
+            const dy = e.touches[0].clientY - vrState.lastY;
+            vrState.yaw = normalizeAngle(vrState.yaw - dx * 0.35);
+            vrState.pitch = Math.max(-18, Math.min(18, vrState.pitch + dy * 0.18));
+            vrState.lastX = e.touches[0].clientX;
+            vrState.lastY = e.touches[0].clientY;
+        }, { passive: true });
+        panoCanvas.addEventListener('touchend', () => {
+            vrState.isDragging = false;
+        });
+
+        panoCanvas.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            adjustZoom(e.deltaY < 0 ? 0.1 : -0.1);
+        }, { passive: false });
+
+        function nudgeYaw(delta) {
+            vrState.yaw = normalizeAngle(vrState.yaw + delta);
+        }
+        function adjustZoom(delta) {
+            vrState.zoom = Math.max(0.8, Math.min(1.6, +(vrState.zoom + delta).toFixed(2)));
+        }
+        function toggleAutoRotate() {
+            vrState.autoRotate = !vrState.autoRotate;
+            updateAutoRotateBtn();
+        }
+        function updateAutoRotateBtn() {
+            const btn = document.getElementById('vr-autorotate-btn');
+            if (vrState.autoRotate) {
+                btn.className = "px-3 h-9 rounded-xl bg-heritage-jade text-white text-xs font-semibold flex items-center space-x-1.5 transition-colors";
+                btn.innerHTML = `<i class="fa-solid fa-pause"></i><span>Đang xoay</span>`;
+            } else {
+                btn.className = "px-3 h-9 rounded-xl bg-white/15 text-stone-200 text-xs font-semibold flex items-center space-x-1.5 transition-colors";
+                btn.innerHTML = `<i class="fa-solid fa-play"></i><span>Tự xoay</span>`;
+            }
+        }
+        function toggleVRFullscreen() {
+            const wrapper = document.getElementById('vr-viewport-wrapper');
+            if (!document.fullscreenElement) {
+                if (wrapper.requestFullscreen) wrapper.requestFullscreen();
+            } else {
+                if (document.exitFullscreen) document.exitFullscreen();
+            }
+        }
+
+        // =========================================================================
+        // 6. LOGIC TRANG TRẮC NGHIỆM ĐỘC LẬP (10 CÂU HỎI ĐA CHỦ ĐỀ)
+        // =========================================================================
+        const allQuizQuestions = [
+            {
+                cat: "land",
+                topic: "Đất linh thiêng & Lịch sử",
+                question: "Mùa xuân năm 1698, vị danh tướng nào vâng lệnh chúa Nguyễn vào kinh lược phương Nam, lập nên dinh Trấn Biên (Biên Hòa - Đồng Nai)?",
+                options: ["Trần Thượng Xuyên", "Nguyễn Hữu Cảnh", "Trịnh Hoài Đức", "Mạc Cửu"],
+                correct: 1,
+                explanation: "Chính xác! Thống suất Nguyễn Hữu Cảnh đã thiết lập dinh Trấn Biên vào năm Mậu Dần (1698), đánh dấu cột mốc hơn 325 năm lịch sử vùng đất Biên Hòa – Đồng Nai."
+            },
+            {
+                cat: "land",
+                topic: "Đất linh thiêng & Lịch sử",
+                question: "Vùng đất nào tại TP. Biên Hòa từng là thương cảng quốc tế phồn hoa bậc nhất Nam Bộ thế kỷ XVII – XVIII với tên gọi 'Nông Nại Đại Phố'?",
+                options: ["Cù Lao Phố (Hiệp Hòa)", "Bửu Long", "Tân Triều", "Long Bình"],
+                correct: 0,
+                explanation: "Đúng rồi! Cù Lao Phố từng là trung tâm giao thương sầm uất bậc nhất phương Nam, nơi hội tụ thuyền buôn trong và ngoài nước."
+            },
+            {
+                cat: "land",
+                topic: "Đất linh thiêng & Lịch sử",
+                question: "Văn Miếu Trấn Biên được chúa Nguyễn Phúc Chu cho xây dựng vào năm 1715 có ý nghĩa lịch sử đặc biệt gì?",
+                options: [
+                    "Là thương cảng lớn nhất miền Đông",
+                    "Là ngôi văn miếu đầu tiên được xây dựng ở vùng đất Nam Bộ",
+                    "Là căn cứ quân sự thời Tây Sơn",
+                    "Là xưởng đúc tiền cổ"
+                ],
+                correct: 1,
+                explanation: "Tuyệt vời! Văn Miếu Trấn Biên (1715) là văn miếu đầu tiên của phương Nam, biểu tượng cho truyền thống hiếu học và tôn sư trọng đạo của người Đồng Nai."
+            },
+            {
+                cat: "literature",
+                topic: "Văn học & Danh nhân",
+                question: "Danh nhân văn hóa đất Biên Hòa Trịnh Hoài Đức là tác giả của bộ sách địa chí – sử học kinh điển nào về vùng đất Nam Bộ?",
+                options: ["Phủ Biên Tạp Lục", "Gia Định Thành Thông Chí", "Đại Nam Nhất Thống Chí", "Vân Đài Loại Ngữ"],
+                correct: 1,
+                explanation: "Chính xác! 'Gia Định Thành Thông Chí' của Trịnh Hoài Đức là bộ sách bách khoa vô giá ghi chép toàn diện về lịch sử, địa lý, phong tục xứ Đồng Nai – Gia Định."
+            },
+            {
+                cat: "literature",
+                topic: "Văn học & Danh nhân",
+                question: "Hai câu thơ bất hủ: 'Từ thuở mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long' là của vị 'thi tướng' nào gắn liền với Chiến khu Đ?",
+                options: ["Lý Văn Sâm", "Bình Nguyên Lộc", "Huỳnh Văn Nghệ", "Hoàng Văn Bổn"],
+                correct: 2,
+                explanation: "Xuất sắc! Đó là hai câu thơ nổi tiếng trong bài 'Nhớ Bắc' của nhà thơ, vị chỉ huy quân sự Chiến khu Đ Huỳnh Văn Nghệ."
+            },
+            {
+                cat: "literature",
+                topic: "Văn học & Danh nhân",
+                question: "Ba danh sĩ nổi tiếng đất Biên Hòa – Gia Định thế kỷ XVIII – XIX gồm Trịnh Hoài Đức, Lê Quang Định và Ngô Nhân Tịnh được người đời tôn xưng là gì?",
+                options: ["Trấn Biên Tứ Hổ", "Gia Định Tam Gia", "Bình Than Thi Xã", "Đồng Nai Tam Kiệt"],
+                correct: 1,
+                explanation: "Đúng vậy! Họ được tôn xưng là 'Gia Định Tam Gia' – ba ngôi sao sáng rực rỡ trên bầu trời văn học, sử học phương Nam."
+            },
+            {
+                cat: "people",
+                topic: "Con người & Phi vật thể",
+                question: "Lễ hội Sayangva (Lễ cúng thần Lúa) là di sản văn hóa phi vật thể quốc gia đặc sắc của đồng bào dân tộc bản địa nào tại Đồng Nai?",
+                options: ["Dân tộc Chơ Ro", "Dân tộc Khmer", "Dân tộc Chăm", "Dân tộc Tày"],
+                correct: 0,
+                explanation: "Chính xác! Lễ hội Sayangva là lễ hội nông nghiệp lớn nhất trong năm của đồng bào dân tộc Chơ Ro tại Đồng Nai để tạ ơn thần Lúa và cầu mùa màng bội thu."
+            },
+            {
+                cat: "people",
+                topic: "Con người & Phi vật thể",
+                question: "Sắc men đặc trưng huyền thoại làm nên danh tiếng quốc tế cho nghề gốm mỹ nghệ Biên Hòa truyền thống là gì?",
+                options: ["Men lam Huế", "Men xanh đồng trổ bông", "Men rạn Bát Tràng", "Men ngọc Lý Trần"],
+                correct: 1,
+                explanation: "Tuyệt vời! Kỹ thuật khắc chìm kết hợp chấm men tạo nên sắc men 'xanh đồng trổ bông' độc đáo chính là linh hồn của gốm Biên Hòa."
+            },
+            {
+                cat: "land",
+                topic: "Đất linh thiêng & Lịch sử",
+                question: "Ngọn núi cao 837m ở huyện Xuân Lộc được mệnh danh là 'Đệ nhị thiên sơn' của vùng Đông Nam Bộ và có ngôi chùa hang Bửu Quang linh thiêng là núi nào?",
+                options: ["Núi Bửu Long", "Núi Chứa Chan (Gia Lào)", "Núi Thị Vải", "Núi Châu Thới"],
+                correct: 1,
+                explanation: "Đúng rồi! Núi Chứa Chan (Gia Lào) cao 837m là ngọn núi cao thứ hai Nam Bộ, nổi tiếng với cảnh quan hùng vĩ và chùa Bửu Quang linh thiêng."
+            },
+            {
+                cat: "people",
+                topic: "Con người & Phi vật thể",
+                question: "Bảo vật Quốc gia nào tại Bảo tàng Đồng Nai gồm các thanh đá bazan cổ đại có niên đại khoảng 3.000 năm được tìm thấy ở TP. Biên Hòa?",
+                options: ["Trống đồng Phú Chánh", "Đàn đá Bình Đa", "Mộ Cự thạch Hàng Gòn", "Tượng Phật Đồng Dương"],
+                correct: 1,
+                explanation: "Chính xác! Đàn đá Bình Đa có niên đại khoảng 3.000 năm, được công nhận là Bảo vật Quốc gia năm 2013."
+            }
+        ];
+
+        let activeQuizList = [...allQuizQuestions];
+        let currentQuizIdx = 0;
+        let quizScore = 0;
+        let quizAnswered = false;
+
+        function selectQuizCategory(cat) {
+            document.querySelectorAll('.qcat-btn').forEach(btn => {
+                if (btn.dataset.qcat === cat) {
+                    btn.className = "qcat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-heritage-jade text-white shadow";
+                } else {
+                    btn.className = "qcat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-heritage-dark border border-stone-300 hover:bg-heritage-goldLight";
+                }
+            });
+
+            activeQuizList = cat === 'all' ? [...allQuizQuestions] : allQuizQuestions.filter(q => q.cat === cat);
+            restartQuiz();
+        }
+
+        function loadQuizQuestion() {
+            quizAnswered = false;
+            const q = activeQuizList[currentQuizIdx];
+            
+            document.getElementById('question-counter').textContent = `Câu ${currentQuizIdx + 1} / ${activeQuizList.length}`;
+            document.getElementById('quiz-progress-bar').style.width = `${((currentQuizIdx + 1) / activeQuizList.length) * 100}%`;
+            document.getElementById('quiz-score').textContent = quizScore;
+            document.getElementById('quiz-topic-tag').textContent = `Chủ đề: ${q.topic}`;
+            document.getElementById('quiz-question').textContent = q.question;
+
+            const feedbackEl = document.getElementById('quiz-feedback');
+            const nextBtn = document.getElementById('next-question-btn');
+            const optionsEl = document.getElementById('quiz-options');
+
+            feedbackEl.classList.add('hidden');
+            nextBtn.classList.add('hidden');
+            optionsEl.innerHTML = '';
+
+            const letters = ['A', 'B', 'C', 'D'];
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded-2xl bg-heritage-bg hover:bg-heritage-goldLight/60 border border-stone-300 hover:border-heritage-gold transition-all flex items-center space-x-3.5 group";
+                btn.innerHTML = `
+                    <span class="w-9 h-9 rounded-xl bg-white border border-stone-300 group-hover:bg-heritage-jade group-hover:text-white font-bold text-sm flex items-center justify-center shrink-0 transition-colors">
+                        ${letters[idx]}
+                    </span>
+                    <span class="text-sm sm:text-base text-heritage-dark font-medium">${opt}</span>
+                `;
+                btn.onclick = () => handleQuizSelect(idx);
+                optionsEl.appendChild(btn);
+            });
+        }
+
+        function handleQuizSelect(selectedIdx) {
+            if (quizAnswered) return;
+            quizAnswered = true;
+
+            const q = activeQuizList[currentQuizIdx];
+            const isCorrect = selectedIdx === q.correct;
+            if (isCorrect) {
+                quizScore++;
+                document.getElementById('quiz-score').textContent = quizScore;
+            }
+
+            const btns = document.getElementById('quiz-options').querySelectorAll('button');
+            btns.forEach((btn, idx) => {
+                btn.disabled = true;
+                if (idx === q.correct) {
+                    btn.className = "w-full text-left p-4 rounded-2xl bg-emerald-50 border-2 border-emerald-600 flex items-center space-x-3.5";
+                    btn.querySelector('span:first-child').className = "w-9 h-9 rounded-xl bg-emerald-600 text-white font-bold text-sm flex items-center justify-center shrink-0";
+                } else if (idx === selectedIdx && !isCorrect) {
+                    btn.className = "w-full text-left p-4 rounded-2xl bg-rose-50 border-2 border-rose-600 flex items-center space-x-3.5";
+                    btn.querySelector('span:first-child').className = "w-9 h-9 rounded-xl bg-rose-600 text-white font-bold text-sm flex items-center justify-center shrink-0";
+                } else {
+                    btn.classList.add('opacity-50');
+                }
+            });
+
+            const feedbackEl = document.getElementById('quiz-feedback');
+            feedbackEl.classList.remove('hidden');
+            if (isCorrect) {
+                feedbackEl.className = "mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 text-sm leading-relaxed";
+                feedbackEl.innerHTML = `<div class="font-bold text-emerald-700 mb-1"><i class="fa-solid fa-circle-check mr-1.5"></i>Chính xác!</div>${q.explanation}`;
+            } else {
+                feedbackEl.className = "mt-6 p-5 rounded-2xl bg-amber-50 border border-amber-300 text-amber-950 text-sm leading-relaxed";
+                feedbackEl.innerHTML = `<div class="font-bold text-amber-800 mb-1"><i class="fa-solid fa-lightbulb mr-1.5"></i>Chưa đúng rồi!</div>${q.explanation}`;
+            }
+
+            const nextBtn = document.getElementById('next-question-btn');
+            nextBtn.classList.remove('hidden');
+            nextBtn.innerHTML = currentQuizIdx === activeQuizList.length - 1
+                ? `<span>Xem kết quả tổng kết</span><i class="fa-solid fa-flag-checkered ml-2"></i>`
+                : `<span>Câu tiếp theo</span><i class="fa-solid fa-arrow-right ml-2"></i>`;
+        }
+
+        document.getElementById('next-question-btn').addEventListener('click', () => {
+            currentQuizIdx++;
+            if (currentQuizIdx < activeQuizList.length) {
+                loadQuizQuestion();
+            } else {
+                document.getElementById('quiz-header').classList.add('hidden');
+                document.getElementById('quiz-body').classList.add('hidden');
+                document.getElementById('quiz-result').classList.remove('hidden');
+
+                const total = activeQuizList.length;
+                document.getElementById('final-score').textContent = `${quizScore} / ${total}`;
+                const ratio = quizScore / total;
+                if (ratio >= 0.8) {
+                    document.getElementById('result-rank-badge').textContent = "Danh hiệu: Sứ Giả Di Sản Đồng Nai";
+                    document.getElementById('result-message').textContent = "Xuất sắc! Bạn am hiểu sâu sắc về lịch sử mở cõi, các vùng đất linh thiêng và văn hóa truyền thống Biên Hòa – Đồng Nai.";
+                } else if (ratio >= 0.5) {
+                    document.getElementById('result-rank-badge').textContent = "Danh hiệu: Người Yêu Văn Hóa Trấn Biên";
+                    document.getElementById('result-message').textContent = "Rất đáng khen! Bạn đã nắm vững nhiều cột mốc lịch sử và di sản đặc sắc của quê hương Đồng Nai.";
+                } else {
+                    document.getElementById('result-rank-badge').textContent = "Danh hiệu: Lữ Khách Khám Phá Đồng Nai";
+                    document.getElementById('result-message').textContent = "Hãy ghé thăm mục Hành Trình Di Sản và Street View 360° để khám phá thêm nhiều điều thú vị nhé!";
+                }
+            }
+        });
+
+        function restartQuiz() {
+            currentQuizIdx = 0;
+            quizScore = 0;
+            document.getElementById('quiz-header').classList.remove('hidden');
+            document.getElementById('quiz-body').classList.remove('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            loadQuizQuestion();
+        }
+        document.getElementById('restart-quiz-btn').addEventListener('click', restartQuiz);
+
+        // =========================================================================
+        // 7. KHỞI TẠO TOÀN BỘ ỨNG DỤNG
+        // =========================================================================
+        window.onload = function () {
+            renderSacredLands();
+            renderLiterature();
+            renderHeritageCards('all');
+            renderStreetViewRealSection();
+            setVRMode('streetview');
+            resizePanoramaCanvas();
+            renderPanoramaFrame();
+            loadQuizQuestion();
+        };
+    </script>
+</body>
+</html>
