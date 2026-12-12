@@ -1626,7 +1626,13 @@
                 <button onclick="setVRMode('tour')" class="w-full py-2.5 px-4 rounded-xl amber-metallic-btn text-dn-ink font-bold text-xs sm:text-sm flex items-center justify-center"><i class="fa-solid fa-route mr-2"></i>Mở Tour VR Văn Miếu Trấn Biên</button>
             `;
         }
-        function reload3DVistaTour() { document.getElementById('tdv-tour-iframe').src = "http://tranbien.baotangdongnai.com.vn/"; }
+        function reload3DVistaTour() {
+            const tdvIframe = document.getElementById('tdv-tour-iframe');
+            if (tdvIframe) {
+                tdvIframe.src = "https://tranbien.baotangdongnai.com.vn/";
+                tdvIframe.dataset.initialized = "1";
+            }
+        }
         function toggle3DVistaFullscreen() {
             const w = document.getElementById('tdv-tour-wrapper');
             if (!document.fullscreenElement) w.requestFullscreen?.(); else document.exitFullscreen?.();
@@ -1663,6 +1669,14 @@
             document.getElementById('vr-canvas-panel').classList.toggle('hidden', mode !== 'museum');
             document.getElementById('vr-tour-3dvista-panel').classList.toggle('hidden', mode !== 'tour');
             if (mode === 'museum') { updateVRHudAndOverlays(); setTimeout(resizePanoramaCanvas, 40); }
+            if (mode === 'tour') {
+                const tdvIframe = document.getElementById('tdv-tour-iframe');
+                if (tdvIframe && !tdvIframe.dataset.initialized) {
+                    tdvIframe.src = "https://tranbien.baotangdongnai.com.vn/";
+                    tdvIframe.dataset.initialized = "1";
+                }
+            }
+        }
         }
         function updateVRHudAndOverlays() {
             document.getElementById('vr-hud-desc').textContent = vrMuseumScene.desc;
