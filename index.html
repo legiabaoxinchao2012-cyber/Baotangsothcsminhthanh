@@ -52,7 +52,7 @@
         }
         .hero-river-bg {
             background:
-                radial-gradient(circle at 50% 34%, rgba(232, 168, 56, 0.2) 0%, transparent 52%),
+                radial-gradient(circle at 50% 34%, rgba(232, 168, 56, 0.22) 0%, transparent 52%),
                 radial-gradient(circle at 20% 20%, rgba(20, 116, 111, 0.36) 0%, transparent 48%),
                 radial-gradient(circle at 80% 75%, rgba(200, 67, 43, 0.26) 0%, transparent 48%),
                 linear-gradient(145deg, #092233 0%, #0D3B54 46%, #164863 72%, #2B1B24 100%);
@@ -112,13 +112,6 @@
         .reveal-block { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
         .reveal-block.is-visible { opacity: 1; transform: translateY(0); }
         .drum-glow { filter: drop-shadow(0 0 28px rgba(232, 168, 56, 0.36)); }
-        .cursor-grab-360 { cursor: grab; }
-        .cursor-grab-360:active { cursor: grabbing; }
-        @keyframes rippleRing { 0% { transform: scale(0.85); opacity: 0.9; } 100% { transform: scale(1.9); opacity: 0; } }
-        .hotspot-ripple::before {
-            content: ''; position: absolute; inset: -6px; border-radius: 9999px;
-            border: 2px solid #E8A838; animation: rippleRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
-        }
         ::-webkit-scrollbar { width: 8px; height: 8px; }
         ::-webkit-scrollbar-track { background: #FBF7F0; }
         ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #E8A838, #155E75); border-radius: 9999px; }
@@ -256,10 +249,13 @@
                     Từ ánh đuốc đạo học <strong>Văn Miếu Trấn Biên (1715)</strong> và bộ địa chí kinh điển <em>Gia Định Thành Thông Chí</em> của <strong>Trịnh Hoài Đức</strong>, đến ca dao sông nước, hào khí <strong>Chiến khu Đ</strong> cùng những trang văn bất hủ của <strong>Huỳnh Văn Nghệ, Lý Văn Sâm, Bình Nguyên Lộc, Hoàng Văn Bổn</strong>.
                 </p>
 
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
                     <a href="#hanh-trinh-5-chang" class="w-full sm:w-auto px-7 py-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
-                        <i class="fa-solid fa-route mr-2"></i><span>Khám phá 5 Chặng Văn Học 360°</span>
+                        <i class="fa-solid fa-route mr-2"></i><span>Khám phá 5 Chặng Văn Học</span>
                     </a>
+                    <button onclick="openMuseumPortalTab()" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-dn-amber/60 backdrop-blur-md text-white font-bold text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
+                        <i class="fa-solid fa-building-columns mr-2 text-dn-amber"></i><span>Bảo Tàng Văn Học 360°</span>
+                    </button>
                     <button onclick="switchMainTab('quiz')" class="w-full sm:w-auto px-7 py-4 rounded-2xl seal-btn border border-dn-amber/60 text-white font-bold text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
                         <i class="fa-solid fa-trophy mr-2 text-dn-amberLight"></i><span>Thử Thách Tri Thức (20 Câu)</span>
                     </button>
@@ -295,7 +291,7 @@
             </div>
         </section>
 
-        <!-- ==================== PHẦN 1: 5 CHẶNG HÀNH TRÌNH VĂN HỌC & VIEW 360° (ĐÃ HOÀN THIỆN, KHÔNG CÓ NÚT CHỈNH SỬA) ==================== -->
+        <!-- ==================== PHẦN 1: 5 CHẶNG HÀNH TRÌNH VĂN HỌC & VIEW 360° ==================== -->
         <section id="hanh-trinh-5-chang" class="reveal-block py-14 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-dn-amber/35">
             <div class="text-center max-w-3xl mx-auto mb-10">
                 <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-dn-riverLight border border-dn-riverMid/25 text-dn-river font-bold text-xs uppercase tracking-widest mb-3">
@@ -343,7 +339,7 @@
             </div>
         </section>
 
-        <!-- ==================== PHẦN 3: TUYỂN TẬP TÁC GIA & TÁC PHẨM (NGUYÊN VĂN & CHÂN DUNG RIÊNG) ==================== -->
+        <!-- ==================== PHẦN 3: TUYỂN TẬP TÁC GIA & TÁC PHẨM ==================== -->
         <section id="tuyen-tap-tac-gia" class="reveal-block py-16 md:py-24 literary-section-bg text-white relative overflow-hidden border-y-4 border-dn-amber/75">
             <div aria-hidden="true" class="absolute inset-0 cloud-motif-animated opacity-80 pointer-events-none"></div>
             <div aria-hidden="true" class="absolute inset-0 wave-motif-animated opacity-55 pointer-events-none"></div>
@@ -364,7 +360,7 @@
                 </div>
 
                 <!-- Khung Trích Thơ Nổi Bật -->
-                <div class="mb-10 p-6 sm:p-8 rounded-3xl bg-slate-950/45 border-2 border-dn-amber/50 backdrop-blur-md corner-ornament flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl">
+                <div class="mb-8 p-6 sm:p-8 rounded-3xl bg-slate-950/45 border-2 border-dn-amber/50 backdrop-blur-md corner-ornament flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl">
                     <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
                         <img id="spotlight-author-img" src="https://file3.qdnd.vn/data/images/13/2025/09/17/upload_2288/1%203.jpg?dpi=150&quality=100&w=870"
                              alt="Thi tướng Huỳnh Văn Nghệ" loading="lazy" referrerpolicy="no-referrer"
@@ -390,6 +386,28 @@
                         <button onclick="cycleSpotlightPoem()" class="px-5 py-2.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-semibold text-sky-100 transition-all">
                             <i class="fa-solid fa-shuffle mr-1.5 text-dn-amber"></i>Đổi vần thơ Đồng Nai
                         </button>
+                    </div>
+                </div>
+
+                <!-- Banner Khoa học kết nối Bảo Tàng 360° – Dấu Ấn Văn Học -->
+                <div class="mb-10 p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-[#0D3B54]/90 via-[#155E75]/80 to-[#14746F]/85 border border-dn-amber/55 flex flex-col md:flex-row items-center justify-between gap-5 shadow-xl">
+                    <div class="flex items-center gap-4 text-center md:text-left">
+                        <div class="w-12 h-12 rounded-2xl bg-dn-amber text-dn-ink flex items-center justify-center text-xl shadow-lg shrink-0 hidden sm:flex">
+                            <i class="fa-solid fa-vr-cardboard"></i>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-dn-amber block">Không Gian Triển Lãm Số Trực Tuyến</span>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-white">Bảo Tàng 360° – Dấu Ấn Văn Học Đồng Nai</h3>
+                            <p class="text-xs sm:text-sm text-sky-100/85 mt-0.5">Trải nghiệm phòng trưng bày không gian 360° chuyên đề tác gia, bút tích và tác phẩm kinh điển xứ Trấn Biên.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+                        <button onclick="openMuseumPortalTab()" class="px-5 py-2.5 rounded-xl amber-metallic-btn text-dn-ink font-bold text-xs sm:text-sm inline-flex items-center">
+                            <i class="fa-solid fa-building-columns mr-2"></i>Xem trong mục Bảo Tàng 360°
+                        </button>
+                        <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-semibold text-xs sm:text-sm inline-flex items-center">
+                            <i class="fa-solid fa-up-right-from-square mr-2 text-dn-amber"></i>Mở trang riêng
+                        </a>
                     </div>
                 </div>
 
@@ -542,20 +560,27 @@
          ======================================================================================== -->
     <section id="view-vr360" class="hidden relative z-10 min-h-[calc(100vh-5rem)] bg-[#081A26] text-white py-8 md:py-12 cloud-motif-animated">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-6">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-7">
                 <div>
                     <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-dn-amber/20 border border-dn-amber/50 text-dn-amberLight text-xs font-bold uppercase tracking-wider mb-2">
-                        <i class="fa-solid fa-street-view"></i><span>Street View Thực Tế & Bảo Tàng Văn Học 360° Đồng Nai</span>
+                        <i class="fa-solid fa-street-view"></i><span>Street View Thực Tế & Không Gian Bảo Tàng 360° Đồng Nai</span>
                     </div>
                     <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white">Tham Quan 360° Không Gian Văn Hiến & Di Tích Đồng Nai</h2>
                 </div>
                 <div class="flex flex-wrap items-center gap-1.5 bg-slate-900/90 p-1.5 rounded-2xl border border-slate-700 shrink-0">
-                    <button id="vr-mode-streetview" onclick="setVRMode('streetview')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-dn-amber text-dn-ink shadow"><i class="fa-solid fa-map-pin mr-1.5"></i>Street View 360° (13)</button>
-                    <button id="vr-mode-museum" onclick="setVRMode('museum')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-white/5"><i class="fa-solid fa-building-columns mr-1.5 text-dn-amber"></i>Bảo Tàng Văn Học 360°</button>
-                    <button id="vr-mode-tour" onclick="setVRMode('tour')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-white/5"><i class="fa-solid fa-route mr-1.5 text-dn-amber"></i>Tour VR Văn Miếu</button>
+                    <button id="vr-mode-streetview" onclick="setVRMode('streetview')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-dn-amber text-dn-ink shadow flex items-center">
+                        <i class="fa-solid fa-map-pin mr-1.5"></i><span>Street View 360° (13)</span>
+                    </button>
+                    <button id="vr-mode-museum" onclick="setVRMode('museum')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-white/5 flex items-center">
+                        <i class="fa-solid fa-building-columns mr-1.5 text-dn-amber"></i><span>Bảo Tàng Văn Học 360°</span>
+                    </button>
+                    <button id="vr-mode-tour" onclick="setVRMode('tour')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-white/5 flex items-center">
+                        <i class="fa-solid fa-location-crosshairs mr-1.5 text-dn-amber"></i><span>Tour VR Văn Miếu • Địa Điểm Nổi Bật</span>
+                    </button>
                 </div>
             </div>
 
+            <!-- MODE 1: GOOGLE STREET VIEW 360° (13 ĐỊA ĐIỂM) -->
             <div id="streetview-real-panel" class="space-y-6">
                 <div class="p-4 sm:p-5 rounded-3xl bg-[#0D2738]/95 border border-dn-amber/35 space-y-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
@@ -583,103 +608,150 @@
                 </div>
             </div>
 
-            <div id="vr-canvas-panel" class="hidden">
-                <div id="vr-viewport-wrapper" class="relative w-full h-[460px] sm:h-[540px] lg:h-[600px] rounded-3xl overflow-hidden border-2 border-dn-amber/55 shadow-2xl bg-[#0D2738] select-none">
-                    <canvas id="panorama-canvas" class="w-full h-full block cursor-grab-360"></canvas>
-                    <div id="vr-overlay-layer" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
-                    <div class="absolute top-4 left-4 right-4 flex flex-wrap items-start justify-between gap-3 pointer-events-none">
-                        <div class="bg-black/70 backdrop-blur-md border border-dn-amber/45 rounded-2xl px-4 py-3 max-w-md pointer-events-auto">
-                            <div class="flex items-center space-x-2 text-[11px] uppercase tracking-wider text-dn-amber font-bold">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                                <span id="vr-hud-subtitle">Bảo Tàng Số Văn Học & Di Sản Đồng Nai</span>
-                            </div>
-                            <h3 id="vr-hud-title" class="font-serif text-lg sm:text-xl font-bold text-white mt-0.5">Đại Sảnh Thư Tịch & Thi Ca Trấn Biên 360°</h3>
-                            <p id="vr-hud-desc" class="text-xs text-sky-100/85 mt-1 line-clamp-2"></p>
+            <!-- MODE 2: BẢO TÀNG VĂN HỌC 360° (https://baotang360-dau-an-vanhoc.vercel.app/) -->
+            <div id="baotang-portal-panel" class="hidden space-y-6">
+                <div class="p-5 sm:p-6 rounded-3xl bg-[#0D2738]/95 border border-dn-amber/45 flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-xl">
+                    <div class="space-y-1">
+                        <div class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-dn-amber">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span>Cổng Triển Lãm Số • Dấu Ấn Văn Học Đồng Nai</span>
                         </div>
-                        <div class="bg-black/75 backdrop-blur-md border border-dn-amber/45 rounded-2xl p-3 flex items-center space-x-3 pointer-events-auto">
-                            <div class="relative w-14 h-14 rounded-full bg-slate-900 border border-dn-amber/50 flex items-center justify-center">
-                                <svg id="vr-compass-cone" class="w-12 h-12 transition-transform duration-75" viewBox="0 0 60 60">
-                                    <path d="M30 30 L14 8 A26 26 0 0 1 46 8 Z" fill="rgba(232, 168, 56, 0.35)" stroke="#E8A838" stroke-width="1"/>
-                                    <circle cx="30" cy="30" r="4" fill="#E8A838"/>
-                                </svg>
-                                <span class="absolute top-0.5 text-[8px] font-bold text-dn-amber">B</span><span class="absolute bottom-0.5 text-[8px] font-bold text-slate-400">N</span>
-                                <span class="absolute left-1 text-[8px] font-bold text-slate-400">T</span><span class="absolute right-1 text-[8px] font-bold text-slate-400">Đ</span>
-                            </div>
-                            <div class="text-xs">
-                                <div class="text-slate-400">Góc xoay 360°</div>
-                                <div id="vr-yaw-readout" class="font-mono font-bold text-dn-amber text-sm">0° Bắc</div>
-                            </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Bảo Tàng 360° – Dấu Ấn Văn Học</h3>
+                        <p class="text-xs sm:text-sm text-sky-100/80">
+                            Không gian trưng bày số chuyên sâu về tác gia, tác phẩm và bút tích văn học xứ Trấn Biên – Đồng Nai.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 shrink-0">
+                        <button onclick="reloadBaoTang360()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200 inline-flex items-center">
+                            <i class="fa-solid fa-rotate-right mr-1.5 text-dn-amber"></i>Tải lại
+                        </button>
+                        <button onclick="toggleBaoTang360Fullscreen()" class="px-3.5 py-2.5 rounded-xl bg-dn-riverMid hover:bg-dn-river border border-dn-amber/50 text-xs font-bold text-white inline-flex items-center">
+                            <i class="fa-solid fa-expand mr-1.5 text-dn-amber"></i>Toàn màn hình
+                        </button>
+                        <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl amber-metallic-btn text-dn-ink text-xs font-extrabold inline-flex items-center">
+                            <i class="fa-solid fa-up-right-from-square mr-1.5"></i>Mở Bảo Tàng 360° (Tab mới)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <div class="lg:col-span-8 rounded-3xl overflow-hidden border-2 border-dn-amber/55 bg-[#091D2A] shadow-2xl">
+                        <div class="px-4 py-2.5 bg-[#091D2A] border-b border-slate-700 flex items-center justify-between gap-2 text-xs">
+                            <span class="text-dn-amber font-bold"><i class="fa-solid fa-vr-cardboard mr-1.5"></i>Không gian tương tác trực tiếp</span>
+                            <span class="text-slate-400 font-mono text-[11px] truncate">baotang360-dau-an-vanhoc.vercel.app</span>
+                        </div>
+                        <div id="baotang360-wrapper" class="relative w-full h-[460px] sm:h-[540px] lg:h-[580px] bg-slate-950">
+                            <iframe id="baotang360-iframe"
+                                src="about:blank"
+                                title="Bảo Tàng 360 - Dấu Ấn Văn Học Đồng Nai"
+                                class="w-full h-full border-0 block"
+                                allow="fullscreen; accelerometer; gyroscope; magnetometer; vr; xr-spatial-tracking; autoplay"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen></iframe>
                         </div>
                     </div>
-                    <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
-                        <div class="hidden sm:flex items-center space-x-2 bg-black/65 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15 text-xs text-slate-200 pointer-events-auto">
-                            <i class="fa-solid fa-hand-pointer text-dn-amber"></i><span>Nhấn vào <strong>điểm sáng vàng</strong> để xem hiện vật văn học</span>
+
+                    <div class="lg:col-span-4 bg-[#0D2738] rounded-3xl border border-dn-amber/40 p-6 shadow-xl corner-ornament space-y-4">
+                        <div class="flex items-center gap-3 pb-3 border-b border-slate-700">
+                            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-dn-amber to-dn-seal text-white flex items-center justify-center text-lg shadow">
+                                <i class="fa-solid fa-book-atlas"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-dn-amber font-bold block">Hồ sơ Triển lãm Số</span>
+                                <h4 class="font-serif text-lg font-bold text-white">Cấu Trúc Tham Quan Khoa Học</h4>
+                            </div>
                         </div>
-                        <div class="flex items-center space-x-1.5 bg-black/75 backdrop-blur-md p-1.5 rounded-2xl border border-dn-amber/40 pointer-events-auto mx-auto sm:mx-0">
-                            <button onclick="nudgeYaw(-35)" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-white flex items-center justify-center"><i class="fa-solid fa-rotate-left"></i></button>
-                            <button onclick="nudgeYaw(35)" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-white flex items-center justify-center"><i class="fa-solid fa-rotate-right"></i></button>
-                            <button onclick="adjustZoom(0.15)" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-white flex items-center justify-center"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
-                            <button onclick="adjustZoom(-0.15)" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-white flex items-center justify-center"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
-                            <button id="vr-autorotate-btn" onclick="toggleAutoRotate()" class="px-3 h-9 rounded-xl bg-dn-riverMid text-white text-xs font-semibold flex items-center space-x-1.5"><i class="fa-solid fa-pause"></i><span>Đang xoay</span></button>
-                            <button onclick="toggleVRFullscreen()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-white flex items-center justify-center"><i class="fa-solid fa-expand"></i></button>
+
+                        <div class="space-y-2.5 text-xs sm:text-sm text-slate-200">
+                            <div class="p-3 rounded-2xl bg-black/30 border border-slate-700/80 flex items-start gap-2.5">
+                                <i class="fa-solid fa-scroll text-dn-amber mt-1"></i>
+                                <div><strong class="text-white block">Khu 1 • Cổ văn Trấn Biên:</strong> Tư liệu Văn Miếu 1715 & Gia Định Tam Gia.</div>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-black/30 border border-slate-700/80 flex items-start gap-2.5">
+                                <i class="fa-solid fa-shield-halved text-emerald-400 mt-1"></i>
+                                <div><strong class="text-white block">Khu 2 • Thi ca Chiến khu Đ:</strong> Huỳnh Văn Nghệ và ngọn lửa văn nghệ kháng chiến.</div>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-black/30 border border-slate-700/80 flex items-start gap-2.5">
+                                <i class="fa-solid fa-feather-pointed text-sky-300 mt-1"></i>
+                                <div><strong class="text-white block">Khu 3 • Văn xuôi Thế kỷ XX:</strong> Lý Văn Sâm, Bình Nguyên Lộc, Hoàng Văn Bổn.</div>
+                            </div>
                         </div>
-                    </div>
-                    <div id="vr-hotspot-card" class="hidden absolute bottom-20 left-4 right-4 sm:left-auto sm:right-6 sm:w-96 bg-dn-paper text-dn-ink rounded-2xl p-5 border-2 border-dn-amber shadow-2xl z-30">
-                        <div class="flex items-start justify-between gap-2 mb-2">
-                            <span id="vr-card-tag" class="px-2.5 py-0.5 rounded-full bg-dn-riverLight text-dn-river text-[11px] font-bold uppercase">Hiện vật</span>
-                            <button onclick="closeVRHotspotCard()" class="w-7 h-7 rounded-full bg-slate-200 hover:bg-dn-seal hover:text-white flex items-center justify-center text-xs"><i class="fa-solid fa-xmark"></i></button>
+
+                        <div class="p-3.5 rounded-2xl bg-dn-amber/10 border border-dn-amber/35 text-xs text-amber-100 leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-dn-amber mr-1.5"></i>
+                            Mẹo: Khi chuyển sang mục khác, hệ thống sẽ tự động tạm dừng khung 360° để tiết kiệm tài nguyên và tắt âm nền.
                         </div>
-                        <h4 id="vr-card-title" class="font-serif text-xl font-bold text-dn-ink mb-1.5"></h4>
-                        <p id="vr-card-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed mb-3"></p>
-                        <div id="vr-card-extra" class="text-[11px] font-semibold text-dn-seal bg-dn-amberLight px-3 py-2 rounded-xl"></div>
+
+                        <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3 px-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm flex items-center justify-center transition-all hover:-translate-y-0.5">
+                            <i class="fa-solid fa-arrow-up-right-from-square mr-2"></i>Truy Cập Bảo Tàng 360° Ngay
+                        </a>
                     </div>
                 </div>
             </div>
 
-            <div id="vr-tour-3dvista-panel" class="hidden space-y-5">
-                <div class="p-4 sm:p-5 rounded-3xl bg-[#0D2738]/95 border border-dn-amber/40 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <!-- MODE 3: TOUR VR VĂN MIẾU • ĐÁNH DẤU ĐỊA ĐIỂM NỔI BẬT -->
+            <div id="vr-tour-3dvista-panel" class="hidden space-y-6">
+                <div class="p-4 sm:p-5 rounded-3xl bg-[#0D2738]/95 border border-dn-amber/40 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
                     <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-dn-amber">Không Gian Thực Tế Ảo Toàn Khu • Văn Miếu Trấn Biên</span>
-                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1">Văn Miếu Môn – Nhà Bia – Khuê Văn Các – Bái Đường</h3>
+                        <span class="text-xs font-bold uppercase tracking-wider text-dn-amber">
+                            <i class="fa-solid fa-location-crosshairs mr-1.5"></i>Tour VR Văn Miếu – Đánh Dấu Địa Điểm Nổi Bật
+                        </span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1">
+                            Văn Miếu Trấn Biên: Văn Miếu Môn • Nhà Bia • Khuê Văn Các • Bái Đường
+                        </h3>
                     </div>
                     <div class="flex flex-wrap gap-2 shrink-0">
-                        <a href="https://tranbien.baotangdongnai.com.vn/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200 inline-flex items-center">
-                            <i class="fa-solid fa-up-right-from-square mr-1.5 text-dn-amber"></i>Mở tab mới
-                        </a>
-                        <button onclick="reload3DVistaTour()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200">
+                        <button onclick="stopTourVRIframe(true)" class="px-3.5 py-2 rounded-xl bg-rose-950/80 hover:bg-rose-900 border border-rose-500/50 text-xs font-semibold text-rose-100 inline-flex items-center">
+                            <i class="fa-solid fa-volume-xmark mr-1.5 text-rose-300"></i>Tắt âm / Dừng Tour
+                        </button>
+                        <button onclick="reload3DVistaTour()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200 inline-flex items-center">
                             <i class="fa-solid fa-rotate-right mr-1.5 text-dn-amber"></i>Tải lại Tour
                         </button>
-                        <button onclick="toggle3DVistaFullscreen()" class="px-3.5 py-2 rounded-xl bg-dn-riverMid hover:bg-dn-river border border-dn-amber/50 text-xs font-bold text-white">
+                        <button onclick="toggle3DVistaFullscreen()" class="px-3.5 py-2 rounded-xl bg-dn-riverMid hover:bg-dn-river border border-dn-amber/50 text-xs font-bold text-white inline-flex items-center">
                             <i class="fa-solid fa-expand mr-1.5 text-dn-amber"></i>Toàn màn hình
+                        </button>
+                        <a href="https://tranbien.baotangdongnai.com.vn/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl amber-metallic-btn text-dn-ink text-xs font-bold inline-flex items-center">
+                            <i class="fa-solid fa-up-right-from-square mr-1.5"></i>Mở tab mới
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ĐÁNH DẤU CÁC ĐỊA ĐIỂM NỔI BẬT TRONG TOUR VR VĂN MIẾU -->
+                <div class="p-4 sm:p-5 rounded-3xl bg-[#0D2738]/90 border border-dn-amber/35 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-dn-amber">
+                            <i class="fa-solid fa-map-pin mr-1.5"></i>Đánh dấu 5 Địa điểm Nổi bật trong không gian Văn Miếu Trấn Biên
+                        </span>
+                        <span class="text-xs text-sky-200/80">Chọn địa điểm để xem thuyết minh di tích</span>
+                    </div>
+                    <div id="vanmieu-landmarks-bar" class="flex flex-wrap gap-2"></div>
+                    <div id="vanmieu-landmark-note" class="p-3.5 rounded-2xl bg-black/35 border border-dn-amber/30 text-xs sm:text-sm text-sky-100 leading-relaxed"></div>
+                </div>
+
+                <div id="tdv-tour-wrapper" class="relative w-full h-[500px] sm:h-[580px] lg:h-[640px] rounded-3xl overflow-hidden border-2 border-dn-amber/60 bg-black shadow-2xl">
+                    <iframe id="tdv-tour-iframe"
+                        src="about:blank"
+                        title="Tour Thực Tế Ảo 360 Văn Miếu Trấn Biên"
+                        class="w-full h-full border-0 block"
+                        allow="fullscreen; accelerometer; gyroscope; magnetometer; vr; xr-spatial-tracking; autoplay"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen></iframe>
+                    <div id="tdv-stopped-overlay" class="hidden absolute inset-0 bg-[#091D2A]/95 flex flex-col items-center justify-center p-6 text-center space-y-4">
+                        <div class="w-16 h-16 rounded-full bg-dn-amber/20 border border-dn-amber text-dn-amber flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-volume-xmark"></i>
+                        </div>
+                        <h4 class="font-serif text-xl font-bold text-white">Đã Tạm Dừng Tour VR Văn Miếu & Ngắt Âm Thanh</h4>
+                        <p class="text-xs sm:text-sm text-slate-300 max-w-md">Nhấn nút bên dưới bất cứ lúc nào để tiếp tục tham quan toàn khu Văn Miếu Trấn Biên.</p>
+                        <button onclick="startTourVRIframe()" class="px-6 py-3 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm">
+                            <i class="fa-solid fa-play mr-2"></i>Mở Lại Tour VR Văn Miếu
                         </button>
                     </div>
                 </div>
-                <div id="tdv-tour-wrapper" class="relative w-full h-[500px] sm:h-[580px] lg:h-[660px] rounded-3xl overflow-hidden border-2 border-dn-amber/60 bg-black shadow-2xl">
-                    <iframe id="tdv-tour-iframe"
-                        src="https://tranbien.baotangdongnai.com.vn/"
-                        title="Tour Thực Tế Ảo 360 Văn Miếu Trấn Biên"
-                        class="w-full h-full border-0 block"
-                        allow="fullscreen; accelerometer; gyroscope; magnetometer; vr; xr-spatial-tracking"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        allowfullscreen
-                        loading="lazy"></iframe>
-                </div>
+
                 <p class="text-xs text-slate-300 text-center">
-                    <i class="fa-solid fa-circle-info mr-1.5 text-dn-amber"></i>Nếu khung nhúng tải chậm hoặc bị trình duyệt chặn hiển thị, hãy nhấn <strong>"Mở tab mới"</strong> để trải nghiệm trực tiếp tại <a href="https://tranbien.baotangdongnai.com.vn/" target="_blank" rel="noopener noreferrer" class="text-dn-amber underline hover:text-amber-300">tranbien.baotangdongnai.com.vn</a>.
+                    <i class="fa-solid fa-circle-info mr-1.5 text-dn-amber"></i>Khi bạn rời khỏi mục này hoặc chuyển sang tab khác, âm thanh Tour VR sẽ tự động tắt. Nếu trình duyệt chặn khung nhúng, hãy nhấn <strong>"Mở tab mới"</strong> để xem trực tiếp tại <a href="https://tranbien.baotangdongnai.com.vn/" target="_blank" rel="noopener noreferrer" class="text-dn-amber underline hover:text-amber-300">tranbien.baotangdongnai.com.vn</a>.
                 </p>
-            </div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-dn-amber">Không Gian Thực Tế Ảo Toàn Khu • Văn Miếu Trấn Biên</span>
-                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1">Văn Miếu Môn – Nhà Bia – Khuê Văn Các – Bái Đường</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2 shrink-0">
-                        <a href="http://tranbien.baotangdongnai.com.vn/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200 inline-flex items-center"><i class="fa-solid fa-up-right-from-square mr-1.5 text-dn-amber"></i>Mở tab mới</a>
-                        <button onclick="reload3DVistaTour()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200"><i class="fa-solid fa-rotate-right mr-1.5 text-dn-amber"></i>Tải lại Tour</button>
-                        <button onclick="toggle3DVistaFullscreen()" class="px-3.5 py-2 rounded-xl bg-dn-riverMid hover:bg-dn-river border border-dn-amber/50 text-xs font-bold text-white"><i class="fa-solid fa-expand mr-1.5 text-dn-amber"></i>Toàn màn hình</button>
-                    </div>
-                </div>
-                <div id="tdv-tour-wrapper" class="relative w-full h-[500px] sm:h-[580px] lg:h-[660px] rounded-3xl overflow-hidden border-2 border-dn-amber/60 bg-black shadow-2xl">
-                    <iframe id="tdv-tour-iframe" src="http://tranbien.baotangdongnai.com.vn/" title="Tour Thực Tế Ảo 360 Văn Miếu Trấn Biên" class="w-full h-full border-0 block" allowfullscreen loading="lazy"></iframe>
-                </div>
             </div>
         </div>
     </section>
@@ -795,6 +867,12 @@
         </div>
     </section>
 
+    <!-- NÚT CUỘN LÊN ĐẦU TRANG -->
+    <button id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Lên đầu trang"
+        class="hidden fixed bottom-6 right-6 z-40 w-12 h-12 rounded-2xl amber-metallic-btn text-dn-ink shadow-2xl border border-white/50 flex items-center justify-center hover:-translate-y-1 transition-all">
+        <i class="fa-solid fa-arrow-up text-lg"></i>
+    </button>
+
     <!-- FOOTER -->
     <footer class="relative z-10 bg-[#081A26] text-slate-400 border-t-4 border-dn-amber/55 cloud-motif-animated">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
@@ -803,7 +881,9 @@
                 <span class="font-serif font-bold text-base text-white">Văn Học & Di Sản Đồng Nai</span>
             </div>
             <p class="text-slate-400 text-center">&copy; 2026 Hành Trình 5 Chặng Văn Học Đồng Nai • Trấn Biên – Biên Hòa.</p>
-            <p class="text-dn-amber font-medium">Hào khí phương Nam • Ngàn năm vang vọng trang thơ.</p>
+            <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-dn-amber hover:text-amber-200 font-semibold transition-colors">
+                <i class="fa-solid fa-vr-cardboard mr-1"></i>Bảo Tàng 360° Dấu Ấn Văn Học
+            </a>
         </div>
     </footer>
 
@@ -835,6 +915,9 @@
     </div>
 
     <script>
+        const BAOTANG_360_URL = 'https://baotang360-dau-an-vanhoc.vercel.app/';
+        const TDV_TOUR_URL = 'https://tranbien.baotangdongnai.com.vn/';
+
         function escapeHtml(s) {
             return s == null ? '' : String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
         }
@@ -881,7 +964,12 @@
             blocks.forEach(b => obs.observe(b));
         }
 
-        // ==================== 5 CHẶNG HÀNH TRÌNH VĂN HỌC (HOÀN THIỆN 100%, KHÔNG NÚT CHỈNH SỬA) ====================
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('back-to-top-btn');
+            if (btn) btn.classList.toggle('hidden', window.scrollY < 450);
+        });
+
+        // ==================== 5 CHẶNG HÀNH TRÌNH VĂN HỌC ====================
         const stagesData = [
             {
                 id: 'chang1',
@@ -1009,7 +1097,7 @@
                 box2Title: '2. Bài học nghệ thuật từ các bậc tiền nhân',
                 box2Content: 'Đọc Trịnh Hoài Đức để học sự quan sát tỉ mỉ, khoa học; đọc Lý Văn Sâm để cảm nhận bút pháp miêu tả thiên nhiên đại ngàn kỳ vĩ; đọc Bình Nguyên Lộc để trân trọng lời ăn tiếng nói dân dã Nam Bộ; đọc Hoàng Văn Bổn để thêm yêu khí chất kiên cường của vùng đất ven sông.',
                 box3Title: '3. Thực hành trải nghiệm Ngữ văn Địa phương',
-                box3Content: 'Qua hành trình 5 chặng kết hợp không gian Street View 360°, học sinh có thể: (1) Kể lại truyền thuyết “Sự tích thác Trị An” và tìm hiểu ý nghĩa tên gọi Tri Ân; (2) Phân tích vẻ đẹp nguyên tác bài thơ “Nhớ Bắc” và “Tân Triều đãi độ”; (3) Giới thiệu chân dung, sự nghiệp 4 nhà văn lớn Lý Văn Sâm, Bình Nguyên Lộc, Huỳnh Văn Nghệ, Hoàng Văn Bổn.',
+                box3Content: 'Qua hành trình 5 chặng kết hợp không gian Street View 360° và Bảo tàng Văn học 360°, học sinh có thể: (1) Kể lại truyền thuyết “Sự tích thác Trị An” và tìm hiểu ý nghĩa tên gọi Tri Ân; (2) Phân tích vẻ đẹp nguyên tác bài thơ “Nhớ Bắc” và “Tân Triều đãi độ”; (3) Giới thiệu chân dung, sự nghiệp 4 nhà văn lớn Lý Văn Sâm, Bình Nguyên Lộc, Huỳnh Văn Nghệ, Hoàng Văn Bổn.',
                 box4Title: '4. Thông điệp giữ gìn Văn hiến Trấn Biên',
                 box4Content: '“Trân trọng từng trang văn của cha ông để hiểu sâu hơn cội nguồn Đồng Nai — giữ gìn tiếng nói quê hương chính là giữ lấy hồn cốt dân tộc.”'
             }
@@ -1114,7 +1202,7 @@
                                 <p class="text-sm text-slate-700 leading-relaxed whitespace-pre-line">${escapeHtml(current.box3Content)}</p>
                             </div>
                             <div class="p-4 sm:p-5 rounded-2xl bg-white/90 border border-dn-lotus/30 shadow-sm">
-                                <h4 class="font-serif text-base font-bold text-dn-lotus mb-1.5 flex items-center"><i class="fa-solid fa-sparkles mr-2 text-dn-river"></i>${escapeHtml(current.box4Title)}</h4>
+                                <h4 class="font-serif text-base font-bold text-dn-lotus mb-1.5 flex items-center"><i class="fa-solid fa-wand-magic-sparkles mr-2 text-dn-river"></i>${escapeHtml(current.box4Title)}</h4>
                                 <p class="text-sm text-slate-700 leading-relaxed whitespace-pre-line">${escapeHtml(current.box4Content)}</p>
                             </div>
                         </div>
@@ -1123,8 +1211,40 @@
             `;
         }
 
-        // ==================== ĐIỀU HƯỚNG TAB ====================
+        // ==================== ĐIỀU HƯỚNG TAB & NGẮT ÂM THANH VR KHI RỜI MỤC ====================
+        let currentMainTab = 'heritage';
+
+        function stopAllVRIframes(showStoppedOverlay = false) {
+            const tdvIframe = document.getElementById('tdv-tour-iframe');
+            const tdvOverlay = document.getElementById('tdv-stopped-overlay');
+            if (tdvIframe && tdvIframe.getAttribute('src') !== 'about:blank') {
+                tdvIframe.src = 'about:blank';
+            }
+            if (tdvOverlay) {
+                tdvOverlay.classList.toggle('hidden', !showStoppedOverlay);
+            }
+            const btIframe = document.getElementById('baotang360-iframe');
+            if (btIframe && btIframe.getAttribute('src') !== 'about:blank') {
+                btIframe.src = 'about:blank';
+            }
+        }
+
+        function startTourVRIframe() {
+            const tdvIframe = document.getElementById('tdv-tour-iframe');
+            const tdvOverlay = document.getElementById('tdv-stopped-overlay');
+            if (tdvOverlay) tdvOverlay.classList.add('hidden');
+            if (tdvIframe) tdvIframe.src = TDV_TOUR_URL;
+        }
+
+        function stopTourVRIframe(showOverlay = true) {
+            const tdvIframe = document.getElementById('tdv-tour-iframe');
+            const tdvOverlay = document.getElementById('tdv-stopped-overlay');
+            if (tdvIframe) tdvIframe.src = 'about:blank';
+            if (tdvOverlay) tdvOverlay.classList.toggle('hidden', !showOverlay);
+        }
+
         function switchMainTab(tabName) {
+            currentMainTab = tabName;
             const views = { heritage: document.getElementById('view-heritage'), vr360: document.getElementById('view-vr360'), quiz: document.getElementById('view-quiz') };
             const navBtns = { heritage: document.getElementById('nav-tab-heritage'), vr360: document.getElementById('nav-tab-vr360'), quiz: document.getElementById('nav-tab-quiz') };
             Object.keys(views).forEach(k => {
@@ -1133,14 +1253,32 @@
                     ? "main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 bg-gradient-to-r from-dn-riverMid to-dn-lotus text-white shadow-md"
                     : "main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-slate-300 hover:text-white hover:bg-white/10";
             });
+
+            if (tabName !== 'vr360') {
+                // Thoát khỏi tab VR -> ngắt ngay âm thanh & tài nguyên của Tour VR và Bảo Tàng 360°
+                stopAllVRIframes(false);
+            } else {
+                // Nếu quay lại tab VR và đang ở chế độ cần iframe thì nạp lại
+                if (vrState.mode === 'tour') startTourVRIframe();
+                if (vrState.mode === 'museum') {
+                    const btIframe = document.getElementById('baotang360-iframe');
+                    if (btIframe && btIframe.getAttribute('src') === 'about:blank') btIframe.src = BAOTANG_360_URL;
+                }
+            }
             window.scrollTo({ top: 0, behavior: 'smooth' });
-            if (tabName === 'vr360') setTimeout(resizePanoramaCanvas, 50);
         }
+
+        function openMuseumPortalTab() {
+            switchMainTab('vr360');
+            setVRMode('museum');
+        }
+
         function toggleMobileMenu(forceState) {
             const menu = document.getElementById('mobile-menu');
             menu.classList.toggle('hidden', typeof forceState === 'boolean' ? !forceState : undefined);
         }
         document.getElementById('mobile-menu-btn').addEventListener('click', () => toggleMobileMenu());
+
         function launchVRTourForSite(siteId) {
             switchMainTab('vr360');
             if (realStreetViewPlaces.some(p => p.id === siteId)) { setVRMode('streetview'); selectStreetViewPlace(siteId); }
@@ -1271,7 +1409,7 @@
             `;
         }
 
-        // ==================== TUYỂN TẬP TÁC GIA & TÁC PHẨM (MỖI ÔNG MỘT THẺ, HÌNH RIÊNG, TRÍCH NGUYÊN VĂN) ====================
+        // ==================== TUYỂN TẬP TÁC GIA & TÁC PHẨM ====================
         const literatureItems = [
             {
                 id: 1, litGroup: "folk",
@@ -1315,7 +1453,7 @@
                 work: "Hoa Nguyên Thi Thảo & Hoàng Việt Nhất Thống Dư Địa Chí",
                 period: "Trung đại • Gia Định Tam Gia",
                 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/T%C6%B0%E1%BB%A3ng_Th%C6%B0%E1%BB%A3ng_th%C6%B0_L%C3%AA_Quang_%C4%90%E1%BB%8Bnh_t%E1%BA%A1i_V%C6%B0%E1%BB%9Dn_t%C6%B0%E1%BB%A3ng_Danh_nh%C3%A2n_Tr%E1%BA%A5n_Bi%C3%AAn%2C_TP_Bi%C3%AAn_H%C3%B2a%2C_%C4%90%E1%BB%93ng_Nai%2C_Vi%E1%BB%87t_Nam_Oct_2020.jpg/960px-T%C6%B0%E1%BB%A3ng_Th%C6%B0%E1%BB%A3ng_th%C6%B0_L%C3%AA_Quang_%C4%90%E1%BB%8Bnh_t%E1%BA%A1i_V%C6%B0%E1%BB%9Dn_t%C6%B0%E1%BB%A3ng_Danh_nh%C3%A2n_Tr%E1%BA%A5n_Bi%C3%AAn%2C_TP_Bi%C3%AAn_H%C3%B2a%2C_%C4%90%E1%BB%93ng_Nai%2C_Vi%E1%BB%87t_Nam_Oct_2020.jpg",
-                fallbackImage: "http://media.baobinhphuoc.com.vn/Content/UploadFiles/EditorFiles/images/2016/Quy4/baoin101020164.jpg",
+                fallbackImage: "https://media.baobinhphuoc.com.vn/Content/UploadFiles/EditorFiles/images/2016/Quy4/baoin101020164.jpg",
                 imageCaption: "Tượng Thượng thư Lê Quang Định tại Vườn tượng Danh nhân Trấn Biên",
                 excerpt: "“Dáng vẻ Hoàng lâu rộng rãi bày, / Hán Dương thành quách sáng trong đầy. / Say xong Tiên Lữ tăm chẳng thấy, / Thôi Hiệu thơ đề họa khó thay.” (Đăng Hoàng Hạc lâu tác – Đào Nghi dịch)",
                 summary: "Cùng với Trịnh Hoài Đức và Ngô Nhân Tịnh hợp thành 'Gia Định Tam Gia', Thượng thư Lê Quang Định là tác giả bộ địa chí đầu tiên của nước Việt Nam thống nhất – 'Hoàng Việt nhất thống dư địa chí' (1806) và tập thơ chữ Hán 'Hoa Nguyên thi thảo'.",
@@ -1564,8 +1702,9 @@
         document.getElementById('close-modal-btn').addEventListener('click', closeDetailModal);
         document.getElementById('modal-close-footer-btn').addEventListener('click', closeDetailModal);
         document.getElementById('modal-backdrop').addEventListener('click', closeDetailModal);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDetailModal(); });
 
-        // ==================== TAB 2: STREET VIEW 360° & BẢO TÀNG VĂN HỌC 360° ====================
+        // ==================== TAB 2: STREET VIEW 360°, BẢO TÀNG 360° & TOUR VR VĂN MIẾU ====================
         const realStreetViewPlaces = [
             { id: "vanmieu", name: "Văn Miếu Trấn Biên", location: "Bửu Long, Biên Hòa", tag: "Đạo học 1715", coords: "10.9645° N, 106.8017° E", thumb: "https://upload.wikimedia.org/wikipedia/commons/2/21/V%C4%83n_Mi%E1%BA%BFu_M%C3%B4n.jpg", embedSrc: "https://www.google.com/maps/embed?pb=!4v1796133973596!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREVsTUxya3dF!2m2!1d10.96447936106239!2d106.8017261289868!3f25.784154317773243!4f-15.9273309102053!5f0.7820865974627469", description: "Ngôi văn miếu đầu tiên của Đàng Trong – cái nôi văn hiến xứ Đồng Nai.", highlights: ["Tôn vinh Chu Văn An, Nguyễn Trãi, Võ Trường Toản & Trịnh Hoài Đức", "Gắn liền danh thắng Bửu Long"] },
             { id: "culaopho", name: "Cù Lao Phố", location: "Hiệp Hòa, Biên Hòa", tag: "Đất mở cõi 1698", coords: "10.8858° N, 106.8295° E", thumb: "https://upload.wikimedia.org/wikipedia/commons/0/0e/%C4%90%E1%BB%81n_th%E1%BB%9D_Nguy%E1%BB%85n_H%E1%BB%AFu_C%E1%BA%A3nh_t%E1%BA%A1i_C%C3%B9_lao_Ph%E1%BB%91.jpg", embedSrc: "https://www.google.com/maps/embed?pb=!4v1796134220134!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ2t5TkxTZnc.!2m2!1d10.88579917804351!2d106.8295077267201!3f260.67854301971187!4f-28.593330799427704!5f0.7820865974627469", description: "Vùng đất phát tích đi vào Gia Định Thành Thông Chí và ca dao sông Đồng Nai.", highlights: ["Đền thờ Lễ Thành Hầu Nguyễn Hữu Cảnh", "Thương cảng cổ Nông Nại Đại Phố"] },
@@ -1582,6 +1721,34 @@
             { id: "rungmada", name: "Rừng Mã Đà", location: "Vĩnh Cửu, Đồng Nai", tag: "Rừng thiêng Chiến khu Đ", coords: "11.1417° N, 107.0297° E", thumb: "https://upload.wikimedia.org/wikipedia/commons/3/33/Cat_Tien_Park%2C_Vietnam%2C_tropical_forest.jpg", embedSrc: "https://www.google.com/maps/embed?pb=!4v1796187569808!6m8!1m7!1sYeOtCv0skUtlJRWjXBs0CQ!2m2!1d11.141720026307!2d107.0297224558324!3f313.8589765740263!4f4.234020042734386!5f0.7820865974627469", description: "Rừng nguyên sinh Mã Đà bên hồ Trị An đi vào thơ ca Chiến khu Đ.", highlights: ["Sinh quyển Thế giới Đồng Nai", "Ký ức kháng chiến"] }
         ];
         let activeStreetViewId = "vanmieu";
+
+        const vanMieuLandmarks = [
+            { id: 'vm-mon', name: '1. Văn Miếu Môn', icon: 'fa-torii-gate', note: 'Cổng tam quan bề thế lợp ngói lưu ly xanh, mở ra trục thần đạo trang nghiêm hướng thẳng về hồ Tịnh Quang và Khuê Văn Các.' },
+            { id: 'vm-nhabia', name: '2. Nhà Bia Truyền Thống', icon: 'fa-scroll', note: 'Lưu giữ bia ký lịch sử xây dựng Văn Miếu Trấn Biên năm 1715 dưới thời Chúa Nguyễn Phúc Chu cùng các lần trùng tu và phục dựng.' },
+            { id: 'vm-khuevan', name: '3. Khuê Văn Các & Hồ Tịnh Quang', icon: 'fa-water', note: 'Kiến trúc hai tầng tám mái soi bóng xuống hồ Tịnh Quang, biểu tượng cho tinh thần hiếu học và tao đàn thi ca đất Trấn Biên.' },
+            { id: 'vm-baiduong', name: '4. Nhà Bái Đường & Điện Thờ Chính', icon: 'fa-landmark', note: 'Không gian tôn nghiêm thờ Chủ tịch Hồ Chí Minh, Khổng Tử cùng các bậc danh nhân văn hóa: Chu Văn An, Nguyễn Trãi, Lê Quý Đôn, Võ Trường Toản, Trịnh Hoài Đức.' },
+            { id: 'vm-vuontuong', name: '5. Vườn Tượng Danh Nhân', icon: 'fa-monument', note: 'Quần thể tượng đài tôn vinh các bậc hiền tài mở đất và Gia Định Tam Gia (Trịnh Hoài Đức, Lê Quang Định, Ngô Nhân Tịnh).' }
+        ];
+        let activeVanMieuLandmark = 'vm-mon';
+
+        function renderVanMieuLandmarks() {
+            const bar = document.getElementById('vanmieu-landmarks-bar');
+            const noteEl = document.getElementById('vanmieu-landmark-note');
+            if (!bar || !noteEl) return;
+            bar.innerHTML = '';
+            vanMieuLandmarks.forEach(lm => {
+                const isActive = lm.id === activeVanMieuLandmark;
+                const btn = document.createElement('button');
+                btn.className = isActive
+                    ? "px-3.5 py-2 rounded-xl text-xs font-bold bg-dn-amber text-dn-ink shadow flex items-center"
+                    : "px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 flex items-center";
+                btn.innerHTML = `<i class="fa-solid ${lm.icon} mr-1.5 ${isActive ? 'text-dn-ink' : 'text-dn-amber'}"></i><span>${escapeHtml(lm.name)}</span>`;
+                btn.onclick = () => { activeVanMieuLandmark = lm.id; renderVanMieuLandmarks(); };
+                bar.appendChild(btn);
+            });
+            const curr = vanMieuLandmarks.find(l => l.id === activeVanMieuLandmark) || vanMieuLandmarks[0];
+            noteEl.innerHTML = `<strong class="text-dn-amber">${escapeHtml(curr.name)}:</strong> ${escapeHtml(curr.note)}`;
+        }
 
         function renderStreetViewRealSection() {
             const tabsEl = document.getElementById('sv-real-tabs');
@@ -1623,125 +1790,67 @@
                 <div class="pt-3 border-t border-slate-700 space-y-2">
                     ${place.highlights.map(h => `<div class="text-xs text-slate-200 bg-black/30 px-3 py-2 rounded-xl border border-slate-700 flex items-start space-x-2"><i class="fa-solid fa-star text-dn-amber mt-0.5"></i><span>${h}</span></div>`).join('')}
                 </div>
-                <button onclick="setVRMode('tour')" class="w-full py-2.5 px-4 rounded-xl amber-metallic-btn text-dn-ink font-bold text-xs sm:text-sm flex items-center justify-center"><i class="fa-solid fa-route mr-2"></i>Mở Tour VR Văn Miếu Trấn Biên</button>
+                <button onclick="setVRMode('tour')" class="w-full py-2.5 px-4 rounded-xl amber-metallic-btn text-dn-ink font-bold text-xs sm:text-sm flex items-center justify-center"><i class="fa-solid fa-location-crosshairs mr-2"></i>Mở Tour VR Văn Miếu • Địa Điểm Nổi Bật</button>
             `;
         }
-        function reload3DVistaTour() { document.getElementById('tdv-tour-iframe').src = "http://tranbien.baotangdongnai.com.vn/"; }
+
+        function reload3DVistaTour() { startTourVRIframe(); }
         function toggle3DVistaFullscreen() {
             const w = document.getElementById('tdv-tour-wrapper');
             if (!document.fullscreenElement) w.requestFullscreen?.(); else document.exitFullscreen?.();
         }
+        function reloadBaoTang360() {
+            const bt = document.getElementById('baotang360-iframe');
+            if (bt) bt.src = BAOTANG_360_URL;
+        }
+        function toggleBaoTang360Fullscreen() {
+            const w = document.getElementById('baotang360-wrapper');
+            if (!document.fullscreenElement) w.requestFullscreen?.(); else document.exitFullscreen?.();
+        }
 
-        const vrMuseumScene = {
-            subtitle: "Bảo Tàng Số Văn Học & Di Sản Đồng Nai",
-            title: "Đại Sảnh Thư Tịch & Thi Ca Trấn Biên 360°",
-            desc: "Xoay 360° để chiêm ngưỡng cổ thư Gia Định Thành Thông Chí, nguyên tác Nhớ Bắc, Kòn Trô, Rừng mắm, Miền đất ven sông và Đàn đá Bình Đa.",
-            skyTop: "#081C29", skyBottom: "#14425B", groundColor: "#0E2738",
-            hotspots: [
-                { yaw: 0, pitch: 2, tag: "Thư tịch Cổ", title: "Gia Định Thành Thông Chí (Trịnh Hoài Đức)", body: "“Núi đẹp sông trong, phong tục thuần hậu, công việc giản dị, kẻ sĩ chuộng thi thư, dân siêng năng cày cấy, dệt cửi, họ đều có sản nghiệp.”", extra: "Chủ súy Bình Dương Thi Xã • Gia Định Tam Gia" },
-                { yaw: 60, pitch: 0, tag: "Thơ Kháng chiến", title: "Nguyên tác 'Nhớ Bắc' – Huỳnh Văn Nghệ", body: "“Ai về xứ Bắc ta đi với / Thăm lại non sông giống Lạc Hồng / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.”", extra: "Thi tướng Chiến khu Đ • Giải thưởng Nhà nước 2007" },
-                { yaw: 120, pitch: 3, tag: "Truyện Đường rừng", title: "Kòn Trô (1941) – Lý Văn Sâm", body: "“Phụng dừng ngựa lại dưới chân một trái đồi nhỏ để tìm phương hướng. Nàng nhìn quanh mình, chỉ thấy rừng cây trùng điệp chìm trong bóng tối mênh mang...”", extra: "Nhà văn quê Vĩnh Cửu • Giải thưởng Nhà nước 2007" },
-                { yaw: 180, pitch: 1, tag: "Bảo vật QG", title: "Bộ Đàn Đá Bình Đa (~3.000 năm)", body: "Bộ nhạc khí đá bazan cổ đại tìm thấy tại phường Bình Đa (TP. Biên Hòa) năm 1979.", extra: "Bảo vật Quốc gia (2013)" },
-                { yaw: 240, pitch: 2, tag: "Văn học Dân gian", title: "Sự Tích Thác Trị An & Hát Tăm Pớt", body: "Chuyện tình Sora Đina (Châu Mạ) – Điểu Du (Châu Ro) hóa giải hận thù và làn điệu đối đáp Tăm pớt của đồng bào Mạ tại Tà Lài, Tân Phú.", extra: "Di sản truyền miệng Đồng Nai" },
-                { yaw: 300, pitch: 4, tag: "Văn xuôi Thế kỷ XX", title: "Rừng Mắm (Bình Nguyên Lộc) & Miền Đất Ven Sông (Hoàng Văn Bổn)", body: "“Đời mắm tuy vô ích nhưng không uổng, như lính ngoài mặt trận vậy mà. Họ đã ngã gục cho con cháu họ hưởng…” — Bình Nguyên Lộc.", extra: "Những đại thụ văn xuôi đất Đồng Nai" }
-            ]
-        };
-
-        let vrState = { mode: 'streetview', yaw: 0, pitch: 0, zoom: 1.0, autoRotate: true, isDragging: false, lastX: 0, lastY: 0 };
-        const panoCanvas = document.getElementById('panorama-canvas');
-        const panoCtx = panoCanvas.getContext('2d');
-        const vrOverlayLayer = document.getElementById('vr-overlay-layer');
+        let vrState = { mode: 'streetview' };
 
         function setVRMode(mode) {
-            vrState.mode = mode; vrState.yaw = 0; vrState.pitch = 0; closeVRHotspotCard();
-            const act = "px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-dn-amber text-dn-ink shadow";
-            const idl = "px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-white/5";
-            document.getElementById('vr-mode-streetview').className = mode === 'streetview' ? act : idl;
-            document.getElementById('vr-mode-museum').className = mode === 'museum' ? act : idl;
-            document.getElementById('vr-mode-tour').className = mode === 'tour' ? act : idl;
-            document.getElementById('streetview-real-panel').classList.toggle('hidden', mode !== 'streetview');
-            document.getElementById('vr-canvas-panel').classList.toggle('hidden', mode !== 'museum');
-            document.getElementById('vr-tour-3dvista-panel').classList.toggle('hidden', mode !== 'tour');
-            if (mode === 'museum') { updateVRHudAndOverlays(); setTimeout(resizePanoramaCanvas, 40); }
-        }
-        function updateVRHudAndOverlays() {
-            document.getElementById('vr-hud-desc').textContent = vrMuseumScene.desc;
-            vrOverlayLayer.innerHTML = '';
-            vrMuseumScene.hotspots.forEach((hs, idx) => {
-                const el = document.createElement('button');
-                el.id = `vr-hs-${idx}`;
-                el.className = "pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 group flex flex-col items-center";
-                el.innerHTML = `<div class="relative w-10 h-10 rounded-full bg-dn-amber text-dn-ink flex items-center justify-center shadow-xl border-2 border-white hotspot-ripple"><i class="fa-solid fa-eye text-sm"></i></div><span class="mt-2 px-2.5 py-1 rounded-lg bg-black/80 text-white text-[11px] font-semibold whitespace-nowrap border border-dn-amber/55">${hs.title}</span>`;
-                el.onclick = (e) => { e.stopPropagation(); vrState.autoRotate = false; updateAutoRotateBtn(); openVRHotspotCard(hs); };
-                vrOverlayLayer.appendChild(el);
+            vrState.mode = mode;
+
+            // Sửa lỗi mất icon khi nút sáng vàng (icon đổi sang text-dn-ink khi active, text-dn-amber khi inactive)
+            const modes = [
+                { id: 'streetview', btnId: 'vr-mode-streetview', icon: 'fa-map-pin', label: 'Street View 360° (13)' },
+                { id: 'museum', btnId: 'vr-mode-museum', icon: 'fa-building-columns', label: 'Bảo Tàng Văn Học 360°' },
+                { id: 'tour', btnId: 'vr-mode-tour', icon: 'fa-location-crosshairs', label: 'Tour VR Văn Miếu • Địa Điểm Nổi Bật' }
+            ];
+            modes.forEach(m => {
+                const btn = document.getElementById(m.btnId);
+                if (!btn) return;
+                const isAct = m.id === mode;
+                btn.className = isAct
+                    ? "px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-dn-amber text-dn-ink shadow flex items-center"
+                    : "px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-white/5 flex items-center";
+                btn.innerHTML = `<i class="fa-solid ${m.icon} mr-1.5 ${isAct ? 'text-dn-ink' : 'text-dn-amber'}"></i><span>${m.label}</span>`;
             });
-        }
-        function openVRHotspotCard(hs) {
-            document.getElementById('vr-card-tag').textContent = hs.tag;
-            document.getElementById('vr-card-title').textContent = hs.title;
-            document.getElementById('vr-card-body').textContent = hs.body;
-            document.getElementById('vr-card-extra').innerHTML = `<i class="fa-solid fa-award mr-1.5"></i>${hs.extra}`;
-            document.getElementById('vr-hotspot-card').classList.remove('hidden');
-        }
-        function closeVRHotspotCard() { document.getElementById('vr-hotspot-card').classList.add('hidden'); }
-        function resizePanoramaCanvas() {
-            const w = document.getElementById('vr-viewport-wrapper');
-            if (w) { panoCanvas.width = w.clientWidth; panoCanvas.height = w.clientHeight; }
-        }
-        window.addEventListener('resize', resizePanoramaCanvas);
-        const normAng = d => ((d % 360) + 360) % 360;
-        const shortDiff = (a, b) => { let d = normAng(a) - normAng(b); return d > 180 ? d - 360 : (d < -180 ? d + 360 : d); };
-        function renderPanoramaFrame() {
-            if (!document.getElementById('view-vr360').classList.contains('hidden') && !document.getElementById('vr-canvas-panel').classList.contains('hidden')) {
-                if (vrState.autoRotate && !vrState.isDragging) vrState.yaw = normAng(vrState.yaw + 0.14);
-                const w = panoCanvas.width, h = panoCanvas.height;
-                if (w > 0 && h > 0) {
-                    const hy = h * 0.56 + vrState.pitch * 4;
-                    const sg = panoCtx.createLinearGradient(0, 0, 0, hy); sg.addColorStop(0, vrMuseumScene.skyTop); sg.addColorStop(1, vrMuseumScene.skyBottom);
-                    panoCtx.fillStyle = sg; panoCtx.fillRect(0, 0, w, hy);
-                    const gg = panoCtx.createLinearGradient(0, hy, 0, h); gg.addColorStop(0, vrMuseumScene.groundColor); gg.addColorStop(1, "#06111A");
-                    panoCtx.fillStyle = gg; panoCtx.fillRect(0, hy, w, h - hy);
-                    const fov = 95 / vrState.zoom, ppd = w / fov;
-                    for (let deg = 0; deg < 360; deg += 60) {
-                        const rel = shortDiff(deg, vrState.yaw);
-                        if (Math.abs(rel) <= fov * 0.85) {
-                            panoCtx.save(); panoCtx.translate(w / 2 + rel * ppd, hy); panoCtx.scale(vrState.zoom, vrState.zoom);
-                            panoCtx.fillStyle = "#0F2F42"; panoCtx.fillRect(-130, -230, 26, 230); panoCtx.fillRect(104, -230, 26, 230);
-                            panoCtx.fillStyle = "#091E2B"; panoCtx.strokeStyle = "#E8A838"; panoCtx.lineWidth = 2;
-                            panoCtx.fillRect(-48, -55, 96, 55); panoCtx.strokeRect(-48, -55, 96, 55);
-                            panoCtx.fillStyle = "#E8A838"; panoCtx.beginPath(); panoCtx.arc(0, -82, 18, 0, 6.28); panoCtx.fill();
-                            panoCtx.restore();
-                        }
-                    }
-                    vrMuseumScene.hotspots.forEach((hs, idx) => {
-                        const el = document.getElementById(`vr-hs-${idx}`);
-                        if (!el) return;
-                        const rel = shortDiff(hs.yaw, vrState.yaw);
-                        if (Math.abs(rel) < fov * 0.52) { el.style.display = 'flex'; el.style.left = `${w / 2 + rel * ppd}px`; el.style.top = `${hy - 45 - hs.pitch * 4}px`; }
-                        else { el.style.display = 'none'; }
-                    });
-                    document.getElementById('vr-compass-cone').style.transform = `rotate(${vrState.yaw}deg)`;
-                    const degInt = Math.round(vrState.yaw);
-                    const dirs = ["Bắc", "Đông Bắc", "Đông", "Đông Nam", "Nam", "Tây Nam", "Tây", "Tây Bắc"];
-                    document.getElementById('vr-yaw-readout').textContent = `${degInt}° ${dirs[Math.round(degInt / 45) % 8]}`;
+
+            document.getElementById('streetview-real-panel').classList.toggle('hidden', mode !== 'streetview');
+            document.getElementById('baotang-portal-panel').classList.toggle('hidden', mode !== 'museum');
+            document.getElementById('vr-tour-3dvista-panel').classList.toggle('hidden', mode !== 'tour');
+
+            // Quản lý vòng đời iframe để NGẮT ÂM THANH NGAY KHI THOÁT
+            if (currentMainTab === 'vr360') {
+                if (mode === 'tour') {
+                    startTourVRIframe();
+                } else {
+                    stopTourVRIframe(false);
+                }
+
+                const btIframe = document.getElementById('baotang360-iframe');
+                if (mode === 'museum') {
+                    if (btIframe && btIframe.getAttribute('src') === 'about:blank') btIframe.src = BAOTANG_360_URL;
+                } else {
+                    if (btIframe && btIframe.getAttribute('src') !== 'about:blank') btIframe.src = 'about:blank';
                 }
             }
-            requestAnimationFrame(renderPanoramaFrame);
         }
-        panoCanvas.addEventListener('mousedown', e => { vrState.isDragging = true; vrState.lastX = e.clientX; vrState.lastY = e.clientY; });
-        window.addEventListener('mousemove', e => { if (!vrState.isDragging) return; vrState.yaw = normAng(vrState.yaw - (e.clientX - vrState.lastX) * 0.28); vrState.pitch = Math.max(-18, Math.min(18, vrState.pitch + (e.clientY - vrState.lastY) * 0.15)); vrState.lastX = e.clientX; vrState.lastY = e.clientY; });
-        window.addEventListener('mouseup', () => vrState.isDragging = false);
-        panoCanvas.addEventListener('wheel', e => { e.preventDefault(); adjustZoom(e.deltaY < 0 ? 0.1 : -0.1); }, { passive: false });
-        function nudgeYaw(d) { vrState.yaw = normAng(vrState.yaw + d); }
-        function adjustZoom(d) { vrState.zoom = Math.max(0.8, Math.min(1.6, +(vrState.zoom + d).toFixed(2))); }
-        function toggleAutoRotate() { vrState.autoRotate = !vrState.autoRotate; updateAutoRotateBtn(); }
-        function updateAutoRotateBtn() {
-            const btn = document.getElementById('vr-autorotate-btn');
-            btn.innerHTML = vrState.autoRotate ? `<i class="fa-solid fa-pause"></i><span>Đang xoay</span>` : `<i class="fa-solid fa-play"></i><span>Tự xoay</span>`;
-        }
-        function toggleVRFullscreen() { const w = document.getElementById('vr-viewport-wrapper'); if (!document.fullscreenElement) w.requestFullscreen?.(); else document.exitFullscreen?.(); }
 
-        // ==================== THỬ THÁCH TRI THỨC (20 CÂU CHUẨN XÁC) ====================
+        // ==================== THỬ THÁCH TRI THỨC (20 CÂU) ====================
         const allQuizQuestions = [
             { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Hai câu ca dao: 'Đồng Nai gạo trắng nước trong / Ai đi đến đó thời không muốn về' chủ yếu ca ngợi điều gì?", options: ["Sự hiểm trở của núi non", "Thiên nhiên trù phú, đất lành ấm no và tình người hào sảng", "Nghề đúc đồng cổ Biên Hòa", "Hệ thống thành lũy thời Nguyễn"], correct: 1, hint: "Chú ý hình ảnh 'gạo trắng', 'nước trong' và tâm trạng 'không muốn về'.", explanation: "Câu ca dao ca ngợi sự trù phú, phì nhiêu của vùng đất Đồng Nai và lòng mến khách khiến ai đến cũng quyến luyến." },
             { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Trong truyền thuyết 'Sự tích thác Trị An', mối tình và lòng vị tha hóa giải hận thù gắn với đôi trai gái nào?", options: ["Sora Đina (Châu Mạ) và Điểu Du (Châu Ro)", "Đam San và H'Nhị", "Chàng Út và Nàng Sen", "Sơn Tinh và Mỵ Nương"], correct: 0, hint: "Chàng trai là con tù trưởng Sora Đin, cô gái là con tù trưởng Điểu Lôi.", explanation: "Truyền thuyết kể về chàng Sora Đina và nàng Điểu Du lấy lòng tri ân hóa giải mối thù hai buôn làng nên thác mang tên Tri Ân (Trị An)." },
@@ -1751,8 +1860,7 @@
 
             { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Văn Miếu Trấn Biên – ngôi văn miếu đầu tiên tại xứ Đàng Trong – được xây dựng vào năm nào?", options: ["1698", "1715", "1775", "1802"], correct: 1, hint: "Sau cột mốc lập dinh Trấn Biên (1698) đúng 17 năm.", explanation: "Văn Miếu Trấn Biên xây dựng năm Ất Mùi (1715) dưới thời Chúa Nguyễn Phúc Chu, do Trấn thủ Nguyễn Phan Long và Ký lục Phạm Khánh Đức thực hiện." },
             { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Trịnh Hoài Đức là tác giả của bộ sách địa chí – sử học kinh điển nào mô tả toàn diện đất Trấn Biên – Gia Định xưa?", options: ["Phủ Biên Tạp Lục", "Gia Định Thành Thông Chí", "Vũ Trung Tùy Bút", "Đại Việt Sử Ký Toàn Thư"], correct: 1, hint: "Tên bộ sách gắn với thành Gia Định và ba chữ cuối 'Thành Thông Chí'.", explanation: "'Gia Định Thành Thông Chí' của Trịnh Hoài Đức là bộ bách khoa vô giá về lịch sử, địa lý, phong tục Đồng Nai – Gia Định." },
-            { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Ba danh sĩ lừng danh Trịnh Hoài Đức, Lê Quang Định và Ngô Nhân Tịnh (cùng sáng lập Bình Dương Thi Xã) được tôn xưng là gì?", options: ["Trấn Biên Tứ Trụ", "Gia Định Tam Gia", "Đồng Nai Tam Kiệt", "Bình Than Tứ Hữu"], correct: 1, hint: "Nghĩa là 'Ba bậc danh gia đất Gia Định'.", explanation: "'Gia Định Tam Gia' là ba học trò xuất sắc của thầy Võ Trường Toản, đặt nền móng cho văn học viết phương Nam." },
-            { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Bài thơ chữ Hán 'Tân Triều đãi độ' trong 'Cấn Trai thi tập' của Trịnh Hoài Đức viết về khung cảnh ở đâu?", options: ["Bến đò Tân Triều (Vĩnh Cửu)", "Thác Giang Điền", "Núi Chứa Chan", "Hồ Trị An"], correct: 0, hint: "Vùng đất nổi tiếng với bưởi Tân Triều bên sông Đồng Nai.", explanation: "'Tân Triều đãi độ' (Đợi đò Tân Triều) tái hiện vẻ đẹp thanh bình của bến đò Tân Triều xưa." },
+            { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Ba danh sĩ lừng danh Trịnh Hoài Đức, Lê Quang Định và Ngô Nhân Tịnh (cùng sáng lập Bình Dương Thi Xã) được tôn xưng là gì?", options: ["Trấn Biên Tứ Trụ", "Gia Định Tam Gia", "Đồng Nai Tam Kiệt", "Bình Than Tứ Hữu"], correct: 1, hint: "Nghĩa là 'Ba bậc danh gia đất Gia Định'.", explanation: "'Gia Định Tam Gia' là ba học trò xuất sắc của thầy Võ Trường Toản, đặt nền móng cho văn học viết phương Nam." },{ cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Bài thơ chữ Hán 'Tân Triều đãi độ' trong 'Cấn Trai thi tập' của Trịnh Hoài Đức viết về khung cảnh ở đâu?", options: ["Bến đò Tân Triều (Vĩnh Cửu)", "Thác Giang Điền", "Núi Chứa Chan", "Hồ Trị An"], correct: 0, hint: "Vùng đất nổi tiếng với bưởi Tân Triều bên sông Đồng Nai.", explanation: "'Tân Triều đãi độ' (Đợi đò Tân Triều) tái hiện vẻ đẹp thanh bình của bến đò Tân Triều xưa." },
             { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Thượng thư Lê Quang Định (một trong Gia Định Tam Gia) là tác giả bộ địa chí đầu tiên của nước Việt Nam thống nhất năm 1806 có tên là gì?", options: ["Hoàng Việt nhất thống dư địa chí", "Lịch triều hiến chương loại chí", "Tang thương ngẫu lục", "Kiến văn tiểu lục"], correct: 0, hint: "Nhan đề có cụm từ 'Hoàng Việt nhất thống...'.", explanation: "Năm 1806, Lê Quang Định hoàn thành 'Hoàng Việt nhất thống dư địa chí' (và được Ngô Nhân Tịnh tham gia nhuận chính)." },
 
             { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Hai câu thơ nguyên tác của Huỳnh Văn Nghệ trong bài 'Nhớ Bắc' là câu nào?", options: ["'Từ thuở mang gươm đi mở cõi / Nghìn năm thương nhớ đất Thăng Long'", "'Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long'", "'Từ thuở theo cha đi mở cõi / Đêm ngày thương nhớ đất Thăng Long'", "'Từ lúc ra đi xây chiến khu / Lòng vẫn hướng về đất Thăng Long'"], correct: 1, hint: "Nguyên tác dùng chữ 'Từ độ' và 'Trời Nam'.", explanation: "Theo bản gốc của Thi tướng Huỳnh Văn Nghệ: 'Ai về xứ Bắc ta đi với / Thăm lại non sông giống Lạc Hồng / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.'" },
@@ -1906,7 +2014,7 @@
                 }
             });
 
-           const feedbackEl = document.getElementById('quiz-feedback');
+            const feedbackEl = document.getElementById('quiz-feedback');
             feedbackEl.classList.remove('hidden');
             if (isCorrect) {
                 feedbackEl.className = "mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 text-sm leading-relaxed";
@@ -2058,23 +2166,6 @@
         }
         document.getElementById('restart-quiz-btn').addEventListener('click', restartQuiz);
 
-        // HỖ TRỢ CẢM ỨNG XOAY 360° TRÊN ĐIỆN THOẠI CHO BẢO TÀNG 360°
-        panoCanvas.addEventListener('touchstart', e => {
-            if (e.touches.length === 1) {
-                vrState.isDragging = true;
-                vrState.lastX = e.touches[0].clientX;
-                vrState.lastY = e.touches[0].clientY;
-            }
-        }, { passive: true });
-        panoCanvas.addEventListener('touchmove', e => {
-            if (!vrState.isDragging || e.touches.length !== 1) return;
-            vrState.yaw = normAng(vrState.yaw - (e.touches[0].clientX - vrState.lastX) * 0.35);
-            vrState.pitch = Math.max(-18, Math.min(18, vrState.pitch + (e.touches[0].clientY - vrState.lastY) * 0.18));
-            vrState.lastX = e.touches[0].clientX;
-            vrState.lastY = e.touches[0].clientY;
-        }, { passive: true });
-        panoCanvas.addEventListener('touchend', () => { vrState.isDragging = false; });
-
         // KHỞI TẠO TOÀN BỘ ỨNG DỤNG
         window.onload = function () {
             initHeroParticles();
@@ -2084,9 +2175,8 @@
             renderLiterature('all');
             renderHeritageCards('all');
             renderStreetViewRealSection();
+            renderVanMieuLandmarks();
             setVRMode('streetview');
-            resizePanoramaCanvas();
-            renderPanoramaFrame();
             loadBestScore();
             loadQuizQuestion();
         };
