@@ -51,26 +51,17 @@
             color: #17202A;
         }
         .hero-river-bg {
-            background-color: #092233;
-            background-image:
+            background:
                 radial-gradient(circle at 50% 34%, rgba(232, 168, 56, 0.22) 0%, transparent 52%),
                 radial-gradient(circle at 20% 20%, rgba(20, 116, 111, 0.36) 0%, transparent 48%),
                 radial-gradient(circle at 80% 75%, rgba(200, 67, 43, 0.26) 0%, transparent 48%),
                 linear-gradient(145deg, #092233 0%, #0D3B54 46%, #164863 72%, #2B1B24 100%);
         }
         .literary-section-bg {
-            background-color: #0A2536;
-            background-image:
-                radial-gradient(circle at 15% 20%, rgba(232, 168, 56, 0.16) 0%, transparent 45%),
+            background:
+                radial-gradient(circle at 15% 20%, rgba(232, 168, 56, 0.15) 0%, transparent 45%),
                 radial-gradient(circle at 85% 80%, rgba(200, 67, 43, 0.18) 0%, transparent 45%),
                 linear-gradient(160deg, #0A2536 0%, #0F374C 52%, #1D2432 100%);
-        }
-        .community-section-bg {
-            background-color: #0C2E33;
-            background-image:
-                radial-gradient(circle at 18% 22%, rgba(20, 116, 111, 0.34) 0%, transparent 48%),
-                radial-gradient(circle at 84% 78%, rgba(232, 168, 56, 0.20) 0%, transparent 48%),
-                linear-gradient(155deg, #0A242D 0%, #0F3D46 52%, #172B3A 100%);
         }
         @keyframes bgDriftSlow { 0% { background-position: 0px 0px; } 100% { background-position: 240px 0px; } }
         @keyframes bgWaveDrift { 0% { background-position: 0px 0px; } 100% { background-position: -160px 0px; } }
@@ -95,10 +86,6 @@
         .seal-btn {
             background: linear-gradient(135deg, #DC563C 0%, #C8432B 55%, #A3301C 100%);
             box-shadow: 0 10px 24px -6px rgba(200, 67, 43, 0.5);
-        }
-        .lotus-btn {
-            background: linear-gradient(135deg, #1E948D 0%, #14746F 55%, #0D5753 100%);
-            box-shadow: 0 10px 24px -6px rgba(20, 116, 111, 0.45);
         }
         .text-amber-gradient {
             background: linear-gradient(90deg, #FFF2CC 0%, #F6CA65 35%, #FF9F68 70%, #FFF2CC 100%);
@@ -155,49 +142,43 @@
     <header class="sticky top-0 z-40 bg-[#0A2232]/95 backdrop-blur-md border-b-2 border-dn-amber/50 text-white shadow-2xl">
         <div class="h-1 w-full bg-gradient-to-r from-dn-seal via-dn-amber to-dn-lotus bg-[length:200%_auto] animate-shimmer-move"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16 md:h-20 gap-3">
-                <button onclick="switchMainTab('heritage')" class="flex items-center space-x-3 text-left group focus:outline-none shrink-0">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <button onclick="switchMainTab('heritage')" class="flex items-center space-x-3 text-left group focus:outline-none">
                     <div class="w-10 h-10 md:w-11 md:h-11 rounded-2xl bg-gradient-to-br from-dn-amber via-orange-400 to-dn-seal flex items-center justify-center shadow-lg ring-2 ring-dn-amberLight/50 group-hover:scale-105 transition-transform">
                         <i class="fa-solid fa-feather-pointed text-white text-lg animate-float-gentle"></i>
                     </div>
                     <div>
-                        <span class="font-serif font-extrabold text-base sm:text-lg md:text-xl tracking-wide text-dn-amber block leading-none">VĂN HỌC ĐỒNG NAI</span>
-                        <span class="text-[10px] md:text-[11px] uppercase tracking-[0.18em] text-sky-200/85 mt-0.5 block">Hành Trình 5 Chặng Đất Trấn Biên</span>
+                        <span class="font-serif font-extrabold text-lg md:text-xl tracking-wide text-dn-amber block leading-none">VĂN HỌC ĐỒNG NAI</span>
+                        <span class="text-[10px] md:text-[11px] uppercase tracking-[0.2em] text-sky-200/85 mt-0.5 block">Hành Trình 5 Chặng Đất Trấn Biên</span>
                     </div>
                 </button>
 
-                <nav class="hidden lg:flex items-center bg-slate-950/65 p-1.5 rounded-2xl border border-dn-amber/35 space-x-1">
-                    <button id="nav-tab-heritage" onclick="switchMainTab('heritage')" class="main-tab-btn px-3.5 py-2.5 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center space-x-2 whitespace-nowrap bg-gradient-to-r from-dn-riverMid to-dn-lotus text-white shadow-md">
+                <nav class="hidden md:flex items-center bg-slate-950/65 p-1.5 rounded-2xl border border-dn-amber/35 space-x-1">
+                    <button id="nav-tab-heritage" onclick="switchMainTab('heritage')" class="main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 bg-gradient-to-r from-dn-riverMid to-dn-lotus text-white shadow-md">
                         <i class="fa-solid fa-book-open-reader text-dn-amber"></i><span>Hành Trình 5 Chặng</span>
                     </button>
-                    <button id="nav-tab-vr360" onclick="switchMainTab('vr360')" class="main-tab-btn px-3.5 py-2.5 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center space-x-2 whitespace-nowrap text-slate-300 hover:text-white hover:bg-white/10">
+                    <button id="nav-tab-vr360" onclick="switchMainTab('vr360')" class="main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-slate-300 hover:text-white hover:bg-white/10">
                         <i class="fa-solid fa-vr-cardboard text-dn-amber"></i><span>Bảo Tàng 360° & Street View</span>
                     </button>
-                    <button id="nav-tab-nhipsong" onclick="switchMainTab('nhipsong')" class="main-tab-btn px-3.5 py-2.5 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center space-x-2 whitespace-nowrap text-slate-300 hover:text-white hover:bg-white/10">
-                        <i class="fa-solid fa-comments text-dn-amber"></i><span>Nhịp Sống Đồng Nai</span>
-                    </button>
-                    <button id="nav-tab-quiz" onclick="switchMainTab('quiz')" class="main-tab-btn px-3.5 py-2.5 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center space-x-2 whitespace-nowrap text-slate-300 hover:text-white hover:bg-white/10">
+                    <button id="nav-tab-quiz" onclick="switchMainTab('quiz')" class="main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-slate-300 hover:text-white hover:bg-white/10">
                         <i class="fa-solid fa-trophy text-dn-amber"></i><span>Thử Thách Tri Thức</span>
                     </button>
                 </nav>
 
-                <button id="mobile-menu-btn" aria-label="Mở menu" class="lg:hidden p-2.5 rounded-xl bg-white/10 text-dn-amber hover:bg-white/20">
+                <button id="mobile-menu-btn" aria-label="Mở menu" class="md:hidden p-2.5 rounded-xl bg-white/10 text-dn-amber hover:bg-white/20">
                     <i class="fa-solid fa-bars text-xl"></i>
                 </button>
             </div>
         </div>
-        <div id="mobile-menu" class="hidden lg:hidden bg-[#0A2232] border-t border-dn-amber/25 px-4 py-3 space-y-2">
-            <button data-mobile-tab="heritage" onclick="switchMainTab('heritage'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-dn-riverMid text-white flex items-center space-x-3">
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0A2232] border-t border-dn-amber/25 px-4 py-3 space-y-2">
+            <button onclick="switchMainTab('heritage'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-dn-riverMid text-white flex items-center space-x-3">
                 <i class="fa-solid fa-book-open-reader text-dn-amber w-5"></i><span>1. Hành Trình 5 Chặng Văn Học</span>
             </button>
-            <button data-mobile-tab="vr360" onclick="switchMainTab('vr360'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/10 flex items-center space-x-3">
+            <button onclick="switchMainTab('vr360'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/10 flex items-center space-x-3">
                 <i class="fa-solid fa-vr-cardboard text-dn-amber w-5"></i><span>2. Bảo Tàng 360° & Street View</span>
             </button>
-            <button data-mobile-tab="nhipsong" onclick="switchMainTab('nhipsong'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/10 flex items-center space-x-3">
-                <i class="fa-solid fa-comments text-dn-amber w-5"></i><span>3. Nhịp Sống Đồng Nai (Kết nối Du khách)</span>
-            </button>
-            <button data-mobile-tab="quiz" onclick="switchMainTab('quiz'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/10 flex items-center space-x-3">
-                <i class="fa-solid fa-trophy text-dn-amber w-5"></i><span>4. Thử Thách Tri Thức (20 Câu)</span>
+            <button onclick="switchMainTab('quiz'); toggleMobileMenu(false)" class="mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/10 flex items-center space-x-3">
+                <i class="fa-solid fa-trophy text-dn-amber w-5"></i><span>3. Thử Thách Tri Thức (20 Câu)</span>
             </button>
         </div>
     </header>
@@ -268,18 +249,15 @@
                     Từ ánh đuốc đạo học <strong>Văn Miếu Trấn Biên (1715)</strong> và bộ địa chí kinh điển <em>Gia Định Thành Thông Chí</em> của <strong>Trịnh Hoài Đức</strong>, đến ca dao sông nước, hào khí <strong>Chiến khu Đ</strong> cùng những trang văn bất hủ của <strong>Huỳnh Văn Nghệ, Lý Văn Sâm, Bình Nguyên Lộc, Hoàng Văn Bổn</strong>.
                 </p>
 
-                <div class="flex flex-wrap items-center justify-center gap-3.5">
-                    <a href="#hanh-trinh-5-chang" class="w-full sm:w-auto px-6 py-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm sm:text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <a href="#hanh-trinh-5-chang" class="w-full sm:w-auto px-7 py-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
                         <i class="fa-solid fa-route mr-2"></i><span>Khám phá 5 Chặng Văn Học</span>
                     </a>
-                    <button onclick="openMuseumPortalTab()" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-dn-amber/60 backdrop-blur-md text-white font-bold text-sm sm:text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
-                        <i class="fa-solid fa-building-columns mr-2 text-dn-amber"></i><span>Bảo Tàng 360°</span>
+                    <button onclick="openMuseumPortalTab()" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-dn-amber/60 backdrop-blur-md text-white font-bold text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
+                        <i class="fa-solid fa-building-columns mr-2 text-dn-amber"></i><span>Bảo Tàng Văn Học 360°</span>
                     </button>
-                    <button onclick="openNhipSongPortalTab()" class="w-full sm:w-auto px-6 py-4 rounded-2xl lotus-btn border border-dn-amber/60 text-white font-bold text-sm sm:text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
-                        <i class="fa-solid fa-comments mr-2 text-dn-amberLight"></i><span>Nhịp Sống Đồng Nai</span>
-                    </button>
-                    <button onclick="switchMainTab('quiz')" class="w-full sm:w-auto px-6 py-4 rounded-2xl seal-btn border border-dn-amber/60 text-white font-bold text-sm sm:text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
-                        <i class="fa-solid fa-trophy mr-2 text-dn-amberLight"></i><span>Thử Thách (20 Câu)</span>
+                    <button onclick="switchMainTab('quiz')" class="w-full sm:w-auto px-7 py-4 rounded-2xl seal-btn border border-dn-amber/60 text-white font-bold text-base transition-all hover:-translate-y-0.5 flex items-center justify-center">
+                        <i class="fa-solid fa-trophy mr-2 text-dn-amberLight"></i><span>Thử Thách Tri Thức (20 Câu)</span>
                     </button>
                 </div>
 
@@ -292,9 +270,6 @@
                     </a>
                     <a href="#tuyen-tap-tac-gia" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-xs sm:text-sm font-medium transition-all">
                         <i class="fa-solid fa-feather-pointed mr-1.5"></i>Tác Gia & Nguyên Văn
-                    </a>
-                    <a href="#he-sinh-thai-so" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-xs sm:text-sm font-medium transition-all">
-                        <i class="fa-solid fa-vr-cardboard mr-1.5"></i>Hệ Sinh Thái Số 360°
                     </a>
                     <a href="#thi-phap-ban-sac" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-dn-amber hover:text-dn-ink text-xs sm:text-sm font-medium transition-all">
                         <i class="fa-solid fa-people-group mr-1.5"></i>Thi Pháp & Hồn Văn
@@ -313,28 +288,6 @@
                     <path d="M0 54 C 200 22, 400 78, 600 50 C 800 22, 1000 78, 1200 50 C 1320 34, 1400 56, 1440 46 L1440 80 L0 80 Z" fill="#FBF7F0"/>
                     <path d="M0 54 C 200 22, 400 78, 600 50 C 800 22, 1000 78, 1200 50 C 1320 34, 1400 56, 1440 46" stroke="#E8A838" stroke-width="2.5"/>
                 </svg>
-            </div>
-        </section>
-
-        <!-- DẢI CHỈ SỐ VĂN HIẾN NHANH -->
-        <section aria-label="Dấu ấn tổng quan" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-4 relative z-20">
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-                <div class="p-4 rounded-2xl bg-dn-paper border border-dn-amber/45 lacquer-card flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-dn-sealLight text-dn-seal flex items-center justify-center shrink-0"><i class="fa-solid fa-landmark"></i></div>
-                    <div><span class="font-serif font-extrabold text-lg text-dn-ink block leading-none">1715</span><span class="text-xs text-slate-600">Văn Miếu Trấn Biên</span></div>
-                </div>
-                <div class="p-4 rounded-2xl bg-dn-paper border border-dn-amber/45 lacquer-card flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-dn-riverLight text-dn-river flex items-center justify-center shrink-0"><i class="fa-solid fa-route"></i></div>
-                    <div><span class="font-serif font-extrabold text-lg text-dn-ink block leading-none">5 Chặng</span><span class="text-xs text-slate-600">Hành Trình & View 360°</span></div>
-                </div>
-                <div class="p-4 rounded-2xl bg-dn-paper border border-dn-amber/45 lacquer-card flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-dn-amberLight text-amber-900 flex items-center justify-center shrink-0"><i class="fa-solid fa-feather-pointed"></i></div>
-                    <div><span class="font-serif font-extrabold text-lg text-dn-ink block leading-none">9 Tuyển Tập</span><span class="text-xs text-slate-600">Tác Gia & Nguyên Văn</span></div>
-                </div>
-                <div class="p-4 rounded-2xl bg-dn-paper border border-dn-amber/45 lacquer-card flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-dn-lotusLight text-dn-lotus flex items-center justify-center shrink-0"><i class="fa-solid fa-globe"></i></div>
-                    <div><span class="font-serif font-extrabold text-lg text-dn-ink block leading-none">2 Cổng Số</span><span class="text-xs text-slate-600">Bảo Tàng 360° & Nhịp Sống</span></div>
-                </div>
             </div>
         </section>
 
@@ -407,7 +360,7 @@
                 </div>
 
                 <!-- Khung Trích Thơ Nổi Bật -->
-                <div class="mb-8 p-6 sm:p-8 rounded-3xl bg-slate-950/55 border-2 border-dn-amber/50 backdrop-blur-md corner-ornament flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl">
+                <div class="mb-8 p-6 sm:p-8 rounded-3xl bg-slate-950/45 border-2 border-dn-amber/50 backdrop-blur-md corner-ornament flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl">
                     <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
                         <img id="spotlight-author-img" src="https://file3.qdnd.vn/data/images/13/2025/09/17/upload_2288/1%203.jpg?dpi=150&quality=100&w=870"
                              alt="Thi tướng Huỳnh Văn Nghệ" loading="lazy" referrerpolicy="no-referrer"
@@ -422,7 +375,7 @@
                                 Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.”
                             </blockquote>
                             <p id="spotlight-credit" class="text-xs text-sky-200 pt-1">
-                                — <strong>Huỳnh Văn Nghệ</strong> (Bài thơ <em>Nhớ Bắc</em>, nguyên tác 1946)
+                                — <strong>Huỳnh Văn Nghệ</strong> (Bài thơ <em>Nhớ Bắc</em>, nguyên tác)
                             </p>
                         </div>
                     </div>
@@ -433,6 +386,28 @@
                         <button onclick="cycleSpotlightPoem()" class="px-5 py-2.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-semibold text-sky-100 transition-all">
                             <i class="fa-solid fa-shuffle mr-1.5 text-dn-amber"></i>Đổi vần thơ Đồng Nai
                         </button>
+                    </div>
+                </div>
+
+                <!-- Banner Khoa học kết nối Bảo Tàng 360° – Dấu Ấn Văn Học -->
+                <div class="mb-10 p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-[#0D3B54]/90 via-[#155E75]/80 to-[#14746F]/85 border border-dn-amber/55 flex flex-col md:flex-row items-center justify-between gap-5 shadow-xl">
+                    <div class="flex items-center gap-4 text-center md:text-left">
+                        <div class="w-12 h-12 rounded-2xl bg-dn-amber text-dn-ink flex items-center justify-center text-xl shadow-lg shrink-0 hidden sm:flex">
+                            <i class="fa-solid fa-vr-cardboard"></i>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-dn-amber block">Không Gian Triển Lãm Số Trực Tuyến</span>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-white">Bảo Tàng 360° – Dấu Ấn Văn Học Đồng Nai</h3>
+                            <p class="text-xs sm:text-sm text-sky-100/85 mt-0.5">Trải nghiệm phòng trưng bày không gian 360° chuyên đề tác gia, bút tích và tác phẩm kinh điển xứ Trấn Biên.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+                        <button onclick="openMuseumPortalTab()" class="px-5 py-2.5 rounded-xl amber-metallic-btn text-dn-ink font-bold text-xs sm:text-sm inline-flex items-center">
+                            <i class="fa-solid fa-building-columns mr-2"></i>Xem trong mục Bảo Tàng 360°
+                        </button>
+                        <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-semibold text-xs sm:text-sm inline-flex items-center">
+                            <i class="fa-solid fa-up-right-from-square mr-2 text-dn-amber"></i>Mở trang riêng
+                        </a>
                     </div>
                 </div>
 
@@ -456,97 +431,6 @@
                 </div>
 
                 <div id="literature-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-            </div>
-        </section>
-
-        <!-- ==================== PHẦN 3B: HỆ SINH THÁI SỐ 2 TRỤ CỘT (NHÚNG KHOA HỌC) ==================== -->
-        <section id="he-sinh-thai-so" class="reveal-block py-14 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-dn-amber/35">
-            <div class="text-center max-w-3xl mx-auto mb-10">
-                <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-dn-amberLight border border-dn-amber/50 text-dn-ink font-bold text-xs uppercase tracking-widest mb-3">
-                    <i class="fa-solid fa-diagram-project mr-1.5 text-dn-seal"></i>Kết Nối Trực Tuyến • Bảo Tàng Số & Cộng Đồng
-                </span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-dn-ink mb-3">
-                    Hệ Sinh Thái Không Gian Số Đồng Nai
-                </h2>
-                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                    Hai cổng trải nghiệm trực tuyến được tích hợp đồng bộ ngay trong hệ thống: một bên lưu giữ <strong>dấu ấn văn chương 360°</strong>, một bên lan tỏa <strong>nhịp sống văn hóa – kết nối du khách</strong>.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                <!-- CỔNG 1: BẢO TÀNG 360° -->
-                <div class="card-sheen rounded-3xl literary-section-bg text-white border-2 border-dn-amber/60 lacquer-card corner-ornament p-6 sm:p-8 relative overflow-hidden flex flex-col justify-between">
-                    <div aria-hidden="true" class="absolute inset-0 cloud-motif-animated opacity-65 pointer-events-none"></div>
-                    <div class="relative z-10 space-y-4">
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="px-3.5 py-1 rounded-full bg-dn-amber text-dn-ink text-[11px] font-extrabold uppercase tracking-wider">
-                                <i class="fa-solid fa-vr-cardboard mr-1.5"></i>Trụ cột 01 • Triển Lãm Số
-                            </span>
-                            <span class="text-[11px] font-mono text-sky-200/80">baotang360-dau-an-vanhoc.vercel.app</span>
-                        </div>
-                        <div class="flex items-start gap-4">
-                            <div class="w-14 h-14 rounded-2xl bg-dn-amber/20 border border-dn-amber/60 text-dn-amber flex items-center justify-center text-2xl shrink-0">
-                                <i class="fa-solid fa-building-columns"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-serif text-2xl font-bold text-white leading-snug">Bảo Tàng 360° – Dấu Ấn Văn Học</h3>
-                                <p class="text-sm text-sky-100/85 mt-1.5 leading-relaxed">
-                                    Không gian trưng bày 360° tái hiện các khu vực tư liệu từ Văn Miếu Trấn Biên 1715, Gia Định Tam Gia đến Huỳnh Văn Nghệ, Lý Văn Sâm, Bình Nguyên Lộc, Hoàng Văn Bổn.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-3 gap-2 pt-2 text-[11px]">
-                            <div class="p-2.5 rounded-xl bg-black/30 border border-white/15 text-center"><strong class="text-dn-amber block">Khu 1</strong>Cổ văn Trấn Biên</div>
-                            <div class="p-2.5 rounded-xl bg-black/30 border border-white/15 text-center"><strong class="text-dn-amber block">Khu 2</strong>Thơ Chiến khu Đ</div>
-                            <div class="p-2.5 rounded-xl bg-black/30 border border-white/15 text-center"><strong class="text-dn-amber block">Khu 3</strong>Văn xuôi TK XX</div>
-                        </div>
-                    </div>
-                    <div class="relative z-10 pt-6 mt-5 border-t border-white/15 flex flex-wrap gap-2.5">
-                        <button onclick="openMuseumPortalTab()" class="flex-1 min-w-[180px] py-3 px-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm flex items-center justify-center">
-                            <i class="fa-solid fa-vr-cardboard mr-2"></i>Mở Không Gian Nhúng 360°
-                        </button>
-                        <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-sm flex items-center justify-center">
-                            <i class="fa-solid fa-up-right-from-square mr-1.5 text-dn-amber"></i>Tab mới
-                        </a>
-                    </div>
-                </div>
-
-                <!-- CỔNG 2: NHỊP SỐNG ĐỒNG NAI -->
-                <div class="card-sheen rounded-3xl community-section-bg text-white border-2 border-dn-amber/60 lacquer-card corner-ornament p-6 sm:p-8 relative overflow-hidden flex flex-col justify-between">
-                    <div aria-hidden="true" class="absolute inset-0 wave-motif-animated opacity-65 pointer-events-none"></div>
-                    <div class="relative z-10 space-y-4">
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="px-3.5 py-1 rounded-full bg-emerald-400 text-dn-ink text-[11px] font-extrabold uppercase tracking-wider">
-                                <i class="fa-solid fa-comments mr-1.5"></i>Trụ cột 02 • Cộng Đồng & Kết Nối
-                            </span>
-                            <span class="text-[11px] font-mono text-teal-100/80 truncate max-w-[200px]">nhip-song-dong-nai-cf...</span>
-                        </div>
-                        <div class="flex items-start gap-4">
-                            <div class="w-14 h-14 rounded-2xl bg-emerald-400/20 border border-emerald-300/50 text-emerald-300 flex items-center justify-center text-2xl shrink-0">
-                                <i class="fa-solid fa-people-roof"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-serif text-2xl font-bold text-white leading-snug">Nhịp Sống Đồng Nai – Góc Kết Nối Du Khách</h3>
-                                <p class="text-sm text-teal-50/90 mt-1.5 leading-relaxed">
-                                    Không gian tương tác cộng đồng dành cho học sinh và du khách tham quan bảo tàng: chia sẻ cảm nhận, góc nhìn đời sống, văn hóa và hành trình khám phá Đồng Nai hôm nay.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="grid grid-cols-3 gap-2 pt-2 text-[11px]">
-                            <div class="p-2.5 rounded-xl bg-black/30 border border-white/15 text-center"><strong class="text-emerald-300 block">Góc 1</strong>Nhịp sống địa phương</div>
-                            <div class="p-2.5 rounded-xl bg-black/30 border border-white/15 text-center"><strong class="text-emerald-300 block">Góc 2</strong>Lưu bút du khách</div>
-                            <div class="p-2.5 rounded-xl bg-black/30 border border-white/15 text-center"><strong class="text-emerald-300 block">Góc 3</strong>Lan tỏa di sản</div>
-                        </div>
-                    </div>
-                    <div class="relative z-10 pt-6 mt-5 border-t border-white/15 flex flex-wrap gap-2.5">
-                        <button onclick="openNhipSongPortalTab()" class="flex-1 min-w-[180px] py-3 px-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm flex items-center justify-center">
-                            <i class="fa-solid fa-comments mr-2"></i>Truy Cập Nhịp Sống Nhúng
-                        </button>
-                        <a href="https://nhip-song-dong-nai-cf.maytinhgd001.workers.dev/" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-sm flex items-center justify-center">
-                            <i class="fa-solid fa-up-right-from-square mr-1.5 text-dn-amber"></i>Tab mới
-                        </a>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -608,7 +492,7 @@
                     <div class="p-6 sm:p-7">
                         <h3 class="font-serif text-2xl font-bold text-dn-ink mb-2">Truyện Cổ, Dân Ca Chơ Ro, Châu Mạ & S'tiêng</h3>
                         <p class="text-sm text-slate-700 leading-relaxed mb-4">
-                            Đồng bào bản địa tại Xuân Lộc, Định Quán, Tân Phú, Vĩnh Cửu lưu giữ kho tàng truyền miệng phong phú: <strong>Sự tích thác Trị An</strong> (chàng trai Châu Mạ Sora Đina, cô gái Châu Ro Điểu Du cùng tấm lòng vị tha của già làng Sora Đin hóa giải thù hận), <strong>Sự tích sông Ray</strong>, cùng lối hát kể đối đáp <strong>Tăm pớt</strong> giữa tiếng cồng chiêng lễ hội Sayangva.
+                            Đồng bào bản địa tại Xuân Lộc, Định Quán, Tân Phú, Vĩnh Cửu lưu giữ kho tàng truyền miệng phong phú: <strong>Sự tích thác Trị An</strong> (chàng trai Châu Mạ Sora Đina và cô gái Châu Ro Điểu Du cùng lòng tri ân hóa giải thù hận), <strong>Sự tích sông Ray</strong>, cùng lối hát kể đối đáp <strong>Tăm pớt</strong> giữa tiếng cồng chiêng lễ hội Sayangva.
                         </p>
                         <div class="flex flex-wrap gap-2">
                             <span class="px-2.5 py-1 rounded-lg bg-white text-xs font-semibold text-dn-ink border border-dn-amber/35">Sự tích thác Trị An</span>
@@ -757,11 +641,6 @@
                             <span class="text-slate-400 font-mono text-[11px] truncate">baotang360-dau-an-vanhoc.vercel.app</span>
                         </div>
                         <div id="baotang360-wrapper" class="relative w-full h-[460px] sm:h-[540px] lg:h-[580px] bg-slate-950">
-                            <div id="baotang360-loader" class="hidden absolute inset-0 bg-[#091D2A]/95 flex flex-col items-center justify-center gap-3 z-10 p-6 text-center">
-                                <div class="w-12 h-12 rounded-full border-4 border-dn-amber/30 border-t-dn-amber animate-spin"></div>
-                                <p class="text-sm font-semibold text-dn-amberLight">Đang kết nối Không gian Bảo Tàng 360°...</p>
-                                <p class="text-xs text-slate-400 max-w-sm">Nếu mạng chậm hoặc trình duyệt hạn chế nhúng, bạn có thể mở trực tiếp ở nút "Mở Bảo Tàng 360° (Tab mới)".</p>
-                            </div>
                             <iframe id="baotang360-iframe"
                                 src="about:blank"
                                 title="Bảo Tàng 360 - Dấu Ấn Văn Học Đồng Nai"
@@ -802,10 +681,6 @@
                             <i class="fa-solid fa-circle-info text-dn-amber mr-1.5"></i>
                             Mẹo: Khi chuyển sang mục khác, hệ thống sẽ tự động tạm dừng khung 360° để tiết kiệm tài nguyên và tắt âm nền.
                         </div>
-
-                        <button onclick="openNhipSongPortalTab()" class="w-full py-2.5 px-4 rounded-2xl bg-emerald-900/60 hover:bg-emerald-800/80 border border-emerald-400/40 text-emerald-100 font-bold text-xs flex items-center justify-center transition-all">
-                            <i class="fa-solid fa-comments mr-2 text-emerald-300"></i>Chuyển sang Nhịp Sống Đồng Nai
-                        </button>
 
                         <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer"
                            class="w-full py-3 px-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm flex items-center justify-center transition-all hover:-translate-y-0.5">
@@ -882,112 +757,7 @@
     </section>
 
     <!-- ========================================================================================
-         TAB 3 (MỚI): NHỊP SỐNG ĐỒNG NAI (https://nhip-song-dong-nai-cf.maytinhgd001.workers.dev/)
-         ======================================================================================== -->
-    <section id="view-nhipsong" class="hidden relative z-10 min-h-[calc(100vh-5rem)] community-section-bg text-white py-8 md:py-12 overflow-hidden">
-        <div aria-hidden="true" class="absolute inset-0 wave-motif-animated opacity-55 pointer-events-none"></div>
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-
-            <div class="p-5 sm:p-6 rounded-3xl bg-[#092028]/90 border-2 border-dn-amber/50 flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-2xl">
-                <div class="space-y-1.5">
-                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-400/20 border border-emerald-400/50 text-emerald-300 text-xs font-bold uppercase tracking-wider">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                        <span>Không Gian Cộng Đồng & Kết Nối Du Khách</span>
-                    </div>
-                    <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white">Nhịp Sống Đồng Nai</h2>
-                    <p class="text-xs sm:text-sm text-teal-100/85 max-w-2xl">
-                        Cổng giao lưu, chia sẻ cảm nhận văn hóa – lịch sử và cập nhật nhịp sống quê hương Đồng Nai dành cho du khách và bạn đọc.
-                    </p>
-                </div>
-                <div class="flex flex-wrap items-center gap-2 shrink-0">
-                    <button onclick="openMuseumPortalTab()" class="px-3.5 py-2.5 rounded-xl bg-dn-river hover:bg-dn-riverMid border border-dn-amber/40 text-xs font-bold text-white inline-flex items-center">
-                        <i class="fa-solid fa-vr-cardboard mr-1.5 text-dn-amber"></i>Bảo Tàng 360°
-                    </button>
-                    <button onclick="reloadNhipSong()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-xs font-semibold text-slate-200 inline-flex items-center">
-                        <i class="fa-solid fa-rotate-right mr-1.5 text-dn-amber"></i>Tải lại
-                    </button>
-                    <button onclick="toggleNhipSongFullscreen()" class="px-3.5 py-2.5 rounded-xl bg-dn-lotus hover:bg-teal-700 border border-dn-amber/50 text-xs font-bold text-white inline-flex items-center">
-                        <i class="fa-solid fa-expand mr-1.5 text-dn-amber"></i>Toàn màn hình
-                    </button>
-                    <a href="https://nhip-song-dong-nai-cf.maytinhgd001.workers.dev/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl amber-metallic-btn text-dn-ink text-xs font-extrabold inline-flex items-center">
-                        <i class="fa-solid fa-up-right-from-square mr-1.5"></i>Mở Trang Riêng
-                    </a>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-                <!-- Khung nhúng Nhịp sống Đồng Nai -->
-                <div class="lg:col-span-8 rounded-3xl overflow-hidden border-2 border-dn-amber/55 bg-[#071920] shadow-2xl">
-                    <div class="px-4 py-2.5 bg-[#071920] border-b border-slate-700 flex items-center justify-between gap-2 text-xs">
-                        <span class="text-emerald-300 font-bold flex items-center">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2 animate-pulse"></span>Cổng Tương Tác Trực Tuyến • Nhịp Sống Đồng Nai
-                        </span>
-                        <span class="text-slate-400 font-mono text-[11px] truncate">nhip-song-dong-nai-cf.maytinhgd001.workers.dev</span>
-                    </div>
-                    <div id="nhipsong-wrapper" class="relative w-full h-[520px] sm:h-[600px] lg:h-[640px] bg-slate-950">
-                        <div id="nhipsong-loader" class="hidden absolute inset-0 bg-[#081F26]/95 flex flex-col items-center justify-center gap-3 z-10 p-6 text-center">
-                            <div class="w-12 h-12 rounded-full border-4 border-emerald-400/30 border-t-emerald-400 animate-spin"></div>
-                            <p class="text-sm font-semibold text-emerald-200">Đang kết nối cổng Nhịp Sống Đồng Nai...</p>
-                            <p class="text-xs text-slate-400 max-w-sm">Trang sẽ tự động hiển thị ngay khi tải xong. Bạn cũng có thể nhấn "Mở Trang Riêng" ở góc trên phải.</p>
-                        </div>
-                        <iframe id="nhipsong-iframe"
-                            src="about:blank"
-                            title="Nhịp Sống Đồng Nai - Góc kết nối cho du khách tham quan bảo tàng"
-                            class="w-full h-full border-0 block"
-                            allow="fullscreen; clipboard-write"
-                            referrerpolicy="no-referrer-when-downgrade"
-                            allowfullscreen></iframe>
-                    </div>
-                </div>
-
-                <!-- Bảng hướng dẫn khoa học -->
-                <div class="lg:col-span-4 bg-[#092028]/95 rounded-3xl border border-dn-amber/40 p-6 shadow-xl corner-ornament space-y-4">
-                    <div class="flex items-center gap-3 pb-3 border-b border-slate-700">
-                        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-dn-lotus text-white flex items-center justify-center text-lg shadow">
-                            <i class="fa-solid fa-compass"></i>
-                        </div>
-                        <div>
-                            <span class="text-[11px] uppercase tracking-wider text-emerald-300 font-bold block">Hướng dẫn trải nghiệm</span>
-                            <h3 class="font-serif text-lg font-bold text-white">Kết Nối Văn Hóa & Đời Sống</h3>
-                        </div>
-                    </div>
-
-                    <div class="space-y-2.5 text-xs sm:text-sm text-slate-200">
-                        <div class="p-3.5 rounded-2xl bg-black/30 border border-slate-700/80 flex items-start gap-2.5">
-                            <i class="fa-solid fa-pen-to-square text-dn-amber mt-1"></i>
-                            <div><strong class="text-white block">1. Lưu bút & Cảm nhận:</strong> Ghi lại suy nghĩ sau khi tham quan 5 chặng văn học và Văn Miếu Trấn Biên.</div>
-                        </div>
-                        <div class="p-3.5 rounded-2xl bg-black/30 border border-slate-700/80 flex items-start gap-2.5">
-                            <i class="fa-solid fa-camera-retro text-emerald-300 mt-1"></i>
-                            <div><strong class="text-white block">2. Khám phá nhịp sống mới:</strong> Tìm hiểu đời sống văn hóa – du lịch – ẩm thực đất Biên Hòa – Đồng Nai.</div>
-                        </div>
-                        <div class="p-3.5 rounded-2xl bg-black/30 border border-slate-700/80 flex items-start gap-2.5">
-                            <i class="fa-solid fa-link text-sky-300 mt-1"></i>
-                            <div><strong class="text-white block">3. Liên kết 2 chiều:</strong> Dễ dàng quay lại Bảo Tàng 360° hoặc thử sức với 20 câu hỏi tri thức bất cứ lúc nào.</div>
-                        </div>
-                    </div>
-
-                    <div class="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-400/35 text-xs text-emerald-100 leading-relaxed">
-                        <i class="fa-solid fa-shield-halved text-emerald-300 mr-1.5"></i>
-                        Tối ưu hiệu năng: Hệ thống tự ngắt tải khung nhúng khi bạn rời sang tab khác và nạp lại tức thì khi quay trở lại.
-                    </div>
-
-                    <div class="space-y-2 pt-1">
-                        <a href="https://nhip-song-dong-nai-cf.maytinhgd001.workers.dev/" target="_blank" rel="noopener noreferrer"
-                           class="w-full py-3 px-4 rounded-2xl amber-metallic-btn text-dn-ink font-extrabold text-sm flex items-center justify-center transition-all hover:-translate-y-0.5">
-                            <i class="fa-solid fa-arrow-up-right-from-square mr-2"></i>Mở Nhịp Sống Đồng Nai (Tab mới)
-                        </a>
-                        <button onclick="switchMainTab('quiz')" class="w-full py-2.5 px-4 rounded-2xl seal-btn text-white font-bold text-xs flex items-center justify-center">
-                            <i class="fa-solid fa-trophy mr-2 text-dn-amberLight"></i>Làm Thử Thách Tri Thức (20 Câu)
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================================================================
-         TAB 4: THỬ THÁCH TRI THỨC VĂN HỌC ĐỒNG NAI (20 CÂU)
+         TAB 3: THỬ THÁCH TRI THỨC VĂN HỌC ĐỒNG NAI (20 CÂU)
          ======================================================================================== -->
     <section id="view-quiz" class="hidden relative z-10 min-h-[calc(100vh-5rem)] py-12 md:py-16">
         <canvas id="quiz-confetti-canvas" class="fixed inset-0 pointer-events-none z-50 hidden"></canvas>
@@ -1099,26 +869,21 @@
 
     <!-- NÚT CUỘN LÊN ĐẦU TRANG -->
     <button id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Lên đầu trang"
-        class="hidden fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-40 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl amber-metallic-btn text-dn-ink shadow-2xl border border-white/50 flex items-center justify-center hover:-translate-y-1 transition-all">
+        class="hidden fixed bottom-6 right-6 z-40 w-12 h-12 rounded-2xl amber-metallic-btn text-dn-ink shadow-2xl border border-white/50 flex items-center justify-center hover:-translate-y-1 transition-all">
         <i class="fa-solid fa-arrow-up text-lg"></i>
     </button>
 
     <!-- FOOTER -->
-    <footer class="relative z-10 bg-[#081A26] text-slate-400 border-t-4 border-dn-amber/55 cloud-motif-animated pb-20 sm:pb-14">
+    <footer class="relative z-10 bg-[#081A26] text-slate-400 border-t-4 border-dn-amber/55 cloud-motif-animated">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
             <div class="flex items-center space-x-3">
                 <div class="w-8 h-8 rounded-xl bg-dn-amber flex items-center justify-center text-dn-ink"><i class="fa-solid fa-feather-pointed"></i></div>
                 <span class="font-serif font-bold text-base text-white">Văn Học & Di Sản Đồng Nai</span>
             </div>
             <p class="text-slate-400 text-center">&copy; 2026 Hành Trình 5 Chặng Văn Học Đồng Nai • Trấn Biên – Biên Hòa.</p>
-            <div class="flex flex-wrap items-center justify-center gap-4">
-                <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-dn-amber hover:text-amber-200 font-semibold transition-colors">
-                    <i class="fa-solid fa-vr-cardboard mr-1"></i>Bảo Tàng 360°
-                </a>
-                <a href="https://nhip-song-dong-nai-cf.maytinhgd001.workers.dev/" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-emerald-200 font-semibold transition-colors">
-                    <i class="fa-solid fa-comments mr-1"></i>Nhịp Sống Đồng Nai
-                </a>
-            </div>
+            <a href="https://baotang360-dau-an-vanhoc.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-dn-amber hover:text-amber-200 font-semibold transition-colors">
+                <i class="fa-solid fa-vr-cardboard mr-1"></i>Bảo Tàng 360° Dấu Ấn Văn Học
+            </a>
         </div>
     </footer>
 
@@ -1127,7 +892,7 @@
         <div id="modal-backdrop" class="fixed inset-0 bg-black/80 backdrop-blur-sm"></div>
         <div class="flex min-h-full items-center justify-center p-4 sm:p-6">
             <div class="relative w-full max-w-2xl rounded-3xl bg-dn-paper border-2 border-dn-amber/65 shadow-2xl corner-ornament overflow-hidden">
-                <button id="close-modal-btn" aria-label="Đóng" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/65 hover:bg-dn-seal text-white flex items-center justify-center shadow-lg"><i class="fa-solid fa-xmark text-lg"></i></button>
+                <button id="close-modal-btn" aria-label="Đóng" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-dn-seal text-white flex items-center justify-center"><i class="fa-solid fa-xmark text-lg"></i></button>
                 <div id="modal-banner" class="w-full h-56 sm:h-64 relative flex items-center justify-center overflow-hidden"></div>
                 <div class="p-6 sm:p-8">
                     <div class="flex flex-wrap items-center gap-2 mb-3">
@@ -1137,8 +902,8 @@
                     <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-dn-ink mb-2"></h3>
                     <p id="modal-subtitle" class="text-sm font-semibold text-dn-seal mb-5"></p>
                     <div class="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed border-t border-slate-200 pt-5">
-                        <div><h4 id="modal-sec1-title" class="font-bold text-dn-ink mb-1"></h4><p id="modal-sec1-body" class="whitespace-pre-line"></p></div>
-                        <div><h4 id="modal-sec2-title" class="font-bold text-dn-ink mb-1"></h4><p id="modal-sec2-body" class="whitespace-pre-line"></p></div>
+                        <div><h4 id="modal-sec1-title" class="font-bold text-dn-ink mb-1"></h4><p id="modal-sec1-body"></p></div>
+                        <div><h4 id="modal-sec2-title" class="font-bold text-dn-ink mb-1"></h4><p id="modal-sec2-body"></p></div>
                     </div>
                     <div class="mt-7 pt-4 border-t border-slate-200 flex flex-wrap justify-between items-center gap-3">
                         <button id="modal-vr-jump-btn" class="hidden px-5 py-2.5 rounded-xl amber-metallic-btn text-dn-ink font-bold text-sm"><i class="fa-solid fa-street-view mr-1.5"></i>Xem Street View / 360°</button>
@@ -1151,7 +916,6 @@
 
     <script>
         const BAOTANG_360_URL = 'https://baotang360-dau-an-vanhoc.vercel.app/';
-        const NHIPSONG_URL = 'https://nhip-song-dong-nai-cf.maytinhgd001.workers.dev/';
         const TDV_TOUR_URL = 'https://tranbien.baotangdongnai.com.vn/';
 
         function escapeHtml(s) {
@@ -1253,7 +1017,7 @@
                 box1Title: '1. Sông Đồng Nai trong Ca dao & Hò vè mở cõi',
                 box1Content: 'Dòng sông hiền hòa và đất lành Cù Lao Phố đã kết tinh thành những câu ca dao truyền đời:\n• “Đồng Nai gạo trắng nước trong / Ai đi đến đó thời không muốn về.”\n• “Rồng chầu ngoài Huế, ngựa tế Đồng Nai / Nước sông trong chảy lộn sông ngoài / Thương người quân tử lạc loài tới đây.”\n• “Bao giờ cạn rạch Đồng Nai / Nát chùa Thiên Mụ mới sai lời nguyền.”',
                 box2Title: '2. Truyền thuyết “Sự tích thác Trị An”',
-                box2Content: 'Kho tàng truyện cổ dân gian bản địa lưu giữ câu chuyện cảm động về chàng trai Châu Mạ Sora Đina (con tù trưởng Sora Đin) và nàng gái Châu Ro Điểu Du (con tù trưởng Điểu Lôi). Sau biến cố trước âm mưu chia rẽ của thầy mo Sang My, nhờ lòng dũng cảm và tấm lòng vị tha của già làng Sora Đin biết lấy tri ân hóa giải hận thù không để lại oán cừu, dòng thác lớn được gọi là thác Tri Ân (sau đọc trại thành Trị An).',
+                box2Content: 'Kho tàng truyện cổ dân gian bản địa lưu giữ câu chuyện cảm động về chàng trai Châu Mạ Sora Đina (con tù trưởng Sora Đin) và nàng gái Châu Ro Điểu Du (con tù trưởng Điểu Lôi). Sau bao biến cố trước âm mưu chia rẽ của thầy mo Sang Mô, nhờ tấm lòng vị tha, biết tri ân hóa giải hận thù không để lại oán cừu, dòng thác lớn được gọi là thác Tri Ân (sau đọc trại thành Trị An).',
                 box3Title: '3. Nguyên văn Làn điệu Hát Tăm pớt (Dân tộc Mạ)',
                 box3Content: 'Trong không gian sinh hoạt văn hóa cộng đồng của đồng bào Mạ tại Tà Lài (Tân Phú), nghệ nhân Ka Rỉn cất lên làn điệu Hát Tăm pớt đối đáp mộc mạc:\n“Kỷ niệm ngày ấy, chúng mình lúc mới gặp nhau, kỷ niệm còn đó, những ngày ta là một đôi. Đẹp như đôi cánh diều, trâm cài trên làn tóc dài. Tình mình đẹp lắm như cây rừng mãi mãi còn xanh…”',
                 box4Title: '4. Khí chất con người miền Đông trong Văn học dân gian',
@@ -1277,11 +1041,11 @@
                 view360Url: 'https://www.google.com/maps/embed?pb=!4v1796134348841!6m8!1m7!1sCAoSHENJQUJJaEFHYnlmUXpoenVUV2ZTem44QUE2WnY.!2m2!1d11.12626671952104!2d106.8653490787495!3f290.15812781193387!4f-17.048701384521422!5f0.7820865974627469',
                 view360Note: 'Khung cảnh 360° Khu di tích Chiến khu Đ (huyện Vĩnh Cửu) – căn cứ địa cách mạng kiên trung được hình thành từ đầu năm 1946.',
                 box1Title: '1. Thi tướng Huỳnh Văn Nghệ & Nguyên tác “Nhớ Bắc”',
-                box1Content: 'Sinh ngày 2/2/1914 tại làng Tân Tịch, huyện Tân Uyên (Biên Hòa xưa), Huỳnh Văn Nghệ vừa là vị chỉ huy quân sự lừng danh của Chiến khu Đ vừa là nhà thơ được truy tặng Giải thưởng Nhà nước về VHNT (2007). Bốn câu thơ trong bài “Nhớ Bắc” (1946) với nguyên tác “Ai về xứ Bắc ta đi với... / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long” là tiếng lòng thiêng liêng nối liền Nam – Bắc.',
+                box1Content: 'Sinh ngày 2/4/1914 tại làng Tân Tịch, huyện Tân Uyên (Biên Hòa xưa), Huỳnh Văn Nghệ vừa là vị chỉ huy quân sự lừng danh của Chiến khu Đ vừa là nhà thơ được truy tặng Giải thưởng Nhà nước về VHNT (2007). Bốn câu thơ trong bài “Nhớ Bắc” (1946) với nguyên tác “Ai về xứ Bắc ta đi với... / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long” là tiếng lòng thiêng liêng nối liền Nam – Bắc.',
                 box2Title: '2. Vẻ đẹp tình mẫu tử trong bài thơ “Bà bán cau”',
-                box2Content: 'Không chỉ hào sảng trong thơ chiến khu, Huỳnh Văn Nghệ còn khắc họa sâu sắc hình ảnh người mẹ miền Đông tảo tần qua bài thơ “Bà bán cau” sáng tác năm 1935:\n“Động lòng, bóng cây thầm nhắc nhủ.\n‘Bà má ơi! Ghé gánh nghỉ chân già!’\nNhưng không nghe, bà cứ đi, đi mãi,\nNhớ chiều nay, trước ngõ, đám con chờ.”',
-                box3Title: '3. Ký ức “Bên bờ sông xanh” & Văn xuôi Chiến khu Đ',
-                box3Content: 'Bên cạnh các tập thơ “Chiến khu xanh”, “Bên dòng sông xanh” (còn in với tên “Bên bờ sông xanh”) của Huỳnh Văn Nghệ, vùng đất Chiến khu Đ còn đi vào trang viết chân thực của nhà văn chiến sĩ Hoàng Văn Bổn (quê Bình Lợi, Vĩnh Cửu) qua “Vỡ đất” (1952), “Trên mảnh đất này” (1962) và Thiếu tướng – nhà văn Bùi Cát Vũ (1924–2002) với tập ký “Trong rừng sâu Chiến khu Đ”.',
+                box2Content: 'Không chỉ hào sảng trong thơ chiến khu, Huỳnh Văn Nghệ còn khắc họa sâu sắc hình ảnh người mẹ miền Đông tảo tần qua bài thơ “Bà bán cau” sáng tác thời trẻ:\n“Động lòng, bóng cây thầm nhắc nhủ.\n‘Bà má ơi! Ghé gánh nghỉ chân già!’\nNhưng không nghe, bà cứ đi, đi mãi,\nNhớ chiều nay, trước ngõ, đám con chờ.”',
+                box3Title: '3. Ký ức “Bên dòng sông xanh” & Văn xuôi Chiến khu Đ',
+                box3Content: 'Bên cạnh các tập thơ “Chiến khu xanh”, “Bên dòng sông xanh” của Huỳnh Văn Nghệ, vùng đất Chiến khu Đ còn đi vào trang viết chân thực của nhà văn chiến sĩ Hoàng Văn Bổn (quê Bình Lợi, Vĩnh Cửu) qua “Vỡ đất” (1952), “Trên mảnh đất này” (1962) và Thiếu tướng – nhà văn Bùi Cát Vũ (1924–2002) với tập ký “Trong rừng sâu Chiến khu Đ”.',
                 box4Title: '4. Khí phách “Miền Đông gian lao mà anh dũng”',
                 box4Content: 'Văn học Chiến khu Đ kết hợp hài hòa giữa chất thép chiến đấu và chất trữ tình đằm sâu. Từng bến đò, cánh rừng Mã Đà, dòng sông Bé trong trang sách đều tỏa sáng tinh thần bất khuất và tình quân dân keo sơn.'
             },
@@ -1303,9 +1067,9 @@
                 view360Url: 'https://www.google.com/maps/embed?pb=!3m2!1svi!2s!4v1796134561958!5m2!1svi!2s!6m8!1m7!1sCAoSFkNJSE0wb2dJRHFoZEdmT0E.!2m2!1d10.95855561484309!2d106.8297896867432!3f240.21573869049533!4f-39.11486961427047!5f0.7820865974627469',
                 view360Note: 'Khung cảnh 360° Bảo tàng Đồng Nai – nơi lưu giữ nhiều tư liệu quý về lịch sử, văn hóa và văn học đất Biên Hòa.',
                 box1Title: '1. Lý Văn Sâm (1921–2000) & Dòng Truyện Đường Rừng',
-                box1Content: 'Sinh ngày 17/2/1921 (quê nội làng Bình Long, nay thuộc xã Bình Lợi, Vĩnh Cửu), nhiều năm là Chủ tịch Hội Văn nghệ Đồng Nai, Lý Văn Sâm nổi danh với dòng truyện đường rừng “Kòn Trô” (sáng tác 1941, đăng 1942, in 1949), “Sương gió biên thùy” (1948), “Nắng bên kia làng” (1948).\nTrích nguyên văn “Kòn Trô”: “Phụng dừng ngựa lại dưới chân một trái đồi nhỏ để tìm phương hướng. Nàng nhìn quanh mình, chỉ thấy rừng cây trùng điệp chìm trong bóng tối mênh mang và ngửa mặt lên cao cũng vẫn một vòm trời chót vót tối om như địa ngục.”',
+                box1Content: 'Sinh ngày 17/2/1921 (quê nội làng Bình Long, nay thuộc xã Bình Lợi, Vĩnh Cửu), nhiều năm là Chủ tịch Hội Văn nghệ Đồng Nai, Lý Văn Sâm nổi danh với dòng truyện đường rừng “Kòn Trô” (1941), “Sương gió biên thùy” (1948), “Nắng bên kia làng” (1948).\nTrích nguyên văn “Kòn Trô”: “Phụng dừng ngựa lại dưới chân một trái đồi nhỏ để tìm phương hướng. Nàng nhìn quanh mình, chỉ thấy rừng cây trùng điệp chìm trong bóng tối mênh mang và ngửa mặt lên cao cũng vẫn một vòm trời chót vót tối om như địa ngục.”',
                 box2Title: '2. Bình Nguyên Lộc (1914–1987) – Hồn Đất Mở Phương Nam',
-                box2Content: 'Tên thật Tô Văn Tuấn, sinh ngày 7/3/1914 tại làng Tân Uyên (Biên Hòa xưa). Ông ghi dấu ấn sâu đậm với tiểu thuyết “Đò dọc” (Giải thưởng Văn chương toàn quốc 1959–1960), tập truyện “Ký thác” (với truyện ngắn “Rừng mắm”) và “Nhốt gió”. Văn ông đặc biệt am tường phong tục, khẩu ngữ và tấm lòng bao dung của người Nam Bộ.',
+                box2Content: 'Tên thật Tô Văn Tuấn, sinh ngày 7/3/1914 tại làng Tân Uyên (Biên Hòa xưa). Ông ghi dấu ấn sâu đậm với tiểu thuyết “Đò dọc” (Giải thưởng Văn chương toàn quốc 1959), tập truyện “Ký thác” (với truyện ngắn “Rừng mắm”) và “Nhốt gió”. Văn ông đặc biệt am tường phong tục, khẩu ngữ và tấm lòng bao dung của người Nam Bộ.',
                 box3Title: '3. Hoàng Văn Bổn (1930–2006) – Sử Thi “Miền Đất Ven Sông”',
                 box3Content: 'Sinh ngày 7/5/1930 tại làng Bình Long (nay thuộc xã Bình Lợi, Vĩnh Cửu), nhà văn Hoàng Văn Bổn (Giải thưởng Nhà nước về VHNT 2007) gắn bó cả đời với dòng sông Đồng Nai qua “Vỡ đất” (1952), “Mùa mưa” (1960), “Trên mảnh đất này” (1962), “Lũ chúng tôi” (1981) và bộ tiểu thuyết sử thi 3 tập “Miền đất ven sông” (1983–1986).',
                 box4Title: '4. Dòng chảy ngôn từ: Chân thực, Hào hiệp & Nhân văn',
@@ -1320,7 +1084,7 @@
                 headerGradient: 'from-[#0E4D59] via-[#177876] to-[#1F4A5C]',
                 bodyBgClass: 'bg-gradient-to-br from-[#EFFAF8] via-[#FFFDF9] to-[#FFF7E8]',
                 navActiveClass: 'from-[#14746F] to-[#1D8A84]',
-                quote: '“Khúc sông Đồng Nai, trước chợ Biên Hoà, rộng như một cái hồ to, thế mà ghe bơi năm đó thả lềnh bềnh gắn chật sông.” — Bình Nguyên Lộc (Truyện ngắn “Đồng đội”, tập “Ký thác”)',
+                quote: '“Khúc sông Đồng Nai, trước chợ Biên Hoà, rộng như một cái hồ to, thế mà ghe bơi năm đó thả lềnh bềnh gắn chật sông.” — Bình Nguyên Lộc',
                 gallery: [
                     { src: 'https://upload.wikimedia.org/wikipedia/commons/3/32/Ch%C3%B9a_%C4%90%E1%BA%A1i_Gi%C3%A1c_%28Bi%C3%AAn_H%C3%B2a%29.jpg', label: 'Không gian cổ kính đất Trấn Biên' },
                     { src: 'https://cdn2.tuoitre.vn/nld/291774122806476800/2025/4/22/z65302083427450eeef4b219f7b107842fa58379142bfa-17453072083371683270127-0-0-1596-2554-crop-17453072139331366363052.jpg', label: 'Gốm Biên Hòa – Nét đẹp thủ công truyền thống' },
@@ -1333,7 +1097,7 @@
                 box2Title: '2. Bài học nghệ thuật từ các bậc tiền nhân',
                 box2Content: 'Đọc Trịnh Hoài Đức để học sự quan sát tỉ mỉ, khoa học; đọc Lý Văn Sâm để cảm nhận bút pháp miêu tả thiên nhiên đại ngàn kỳ vĩ; đọc Bình Nguyên Lộc để trân trọng lời ăn tiếng nói dân dã Nam Bộ; đọc Hoàng Văn Bổn để thêm yêu khí chất kiên cường của vùng đất ven sông.',
                 box3Title: '3. Thực hành trải nghiệm Ngữ văn Địa phương',
-                box3Content: 'Qua hành trình 5 chặng kết hợp Bảo Tàng 360° và cổng Nhịp Sống Đồng Nai, học sinh có thể: (1) Kể lại truyền thuyết “Sự tích thác Trị An” và tìm hiểu ý nghĩa tên gọi Tri Ân; (2) Phân tích vẻ đẹp nguyên tác bài thơ “Nhớ Bắc” và “Tân Triều đãi độ”; (3) Giới thiệu chân dung, sự nghiệp 4 nhà văn lớn Lý Văn Sâm, Bình Nguyên Lộc, Huỳnh Văn Nghệ, Hoàng Văn Bổn và chia sẻ cảm nhận tại góc Nhịp Sống Đồng Nai.',
+                box3Content: 'Qua hành trình 5 chặng kết hợp không gian Street View 360° và Bảo tàng Văn học 360°, học sinh có thể: (1) Kể lại truyền thuyết “Sự tích thác Trị An” và tìm hiểu ý nghĩa tên gọi Tri Ân; (2) Phân tích vẻ đẹp nguyên tác bài thơ “Nhớ Bắc” và “Tân Triều đãi độ”; (3) Giới thiệu chân dung, sự nghiệp 4 nhà văn lớn Lý Văn Sâm, Bình Nguyên Lộc, Huỳnh Văn Nghệ, Hoàng Văn Bổn.',
                 box4Title: '4. Thông điệp giữ gìn Văn hiến Trấn Biên',
                 box4Content: '“Trân trọng từng trang văn của cha ông để hiểu sâu hơn cội nguồn Đồng Nai — giữ gìn tiếng nói quê hương chính là giữ lấy hồn cốt dân tộc.”'
             }
@@ -1447,7 +1211,7 @@
             `;
         }
 
-        // ==================== ĐIỀU HƯỚNG TAB & QUẢN LÝ TÀI NGUYÊN IFRAME ====================
+        // ==================== ĐIỀU HƯỚNG TAB & NGẮT ÂM THANH VR KHI RỜI MỤC ====================
         let currentMainTab = 'heritage';
 
         function stopAllVRIframes(showStoppedOverlay = false) {
@@ -1463,30 +1227,6 @@
             if (btIframe && btIframe.getAttribute('src') !== 'about:blank') {
                 btIframe.src = 'about:blank';
             }
-        }
-
-        function stopNhipSongIframe() {
-            const nsIframe = document.getElementById('nhipsong-iframe');
-            if (nsIframe && nsIframe.getAttribute('src') !== 'about:blank') {
-                nsIframe.src = 'about:blank';
-            }
-        }
-
-        function loadIframeWithLoader(iframeId, loaderId, url) {
-            const iframe = document.getElementById(iframeId);
-            const loader = document.getElementById(loaderId);
-            if (!iframe) return;
-            if (loader) loader.classList.remove('hidden');
-            let done = false;
-            const hideLoader = () => {
-                if (!done) {
-                    done = true;
-                    if (loader) loader.classList.add('hidden');
-                }
-            };
-            iframe.onload = hideLoader;
-            iframe.src = url;
-            setTimeout(hideLoader, 4500);
         }
 
         function startTourVRIframe() {
@@ -1505,75 +1245,32 @@
 
         function switchMainTab(tabName) {
             currentMainTab = tabName;
-            const views = {
-                heritage: document.getElementById('view-heritage'),
-                vr360: document.getElementById('view-vr360'),
-                nhipsong: document.getElementById('view-nhipsong'),
-                quiz: document.getElementById('view-quiz')
-            };
-            const navBtns = {
-                heritage: document.getElementById('nav-tab-heritage'),
-                vr360: document.getElementById('nav-tab-vr360'),
-                nhipsong: document.getElementById('nav-tab-nhipsong'),
-                quiz: document.getElementById('nav-tab-quiz')
-            };
-
+            const views = { heritage: document.getElementById('view-heritage'), vr360: document.getElementById('view-vr360'), quiz: document.getElementById('view-quiz') };
+            const navBtns = { heritage: document.getElementById('nav-tab-heritage'), vr360: document.getElementById('nav-tab-vr360'), quiz: document.getElementById('nav-tab-quiz') };
             Object.keys(views).forEach(k => {
-                if (views[k]) views[k].classList.toggle('hidden', k !== tabName);
-                if (navBtns[k]) {
-                    navBtns[k].className = k === tabName
-                        ? "main-tab-btn px-3.5 py-2.5 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center space-x-2 whitespace-nowrap bg-gradient-to-r from-dn-riverMid to-dn-lotus text-white shadow-md"
-                        : "main-tab-btn px-3.5 py-2.5 rounded-xl text-xs xl:text-sm font-semibold transition-all flex items-center space-x-2 whitespace-nowrap text-slate-300 hover:text-white hover:bg-white/10";
-                }
-            });
-
-            document.querySelectorAll('.mobile-tab-btn').forEach(btn => {
-                const isAct = btn.dataset.mobileTab === tabName;
-                btn.className = isAct
-                    ? "mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-dn-riverMid text-white flex items-center space-x-3"
-                    : "mobile-tab-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/10 flex items-center space-x-3";
+                views[k].classList.toggle('hidden', k !== tabName);
+                navBtns[k].className = k === tabName
+                    ? "main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 bg-gradient-to-r from-dn-riverMid to-dn-lotus text-white shadow-md"
+                    : "main-tab-btn px-4 lg:px-5 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center space-x-2 text-slate-300 hover:text-white hover:bg-white/10";
             });
 
             if (tabName !== 'vr360') {
+                // Thoát khỏi tab VR -> ngắt ngay âm thanh & tài nguyên của Tour VR và Bảo Tàng 360°
                 stopAllVRIframes(false);
             } else {
+                // Nếu quay lại tab VR và đang ở chế độ cần iframe thì nạp lại
                 if (vrState.mode === 'tour') startTourVRIframe();
                 if (vrState.mode === 'museum') {
                     const btIframe = document.getElementById('baotang360-iframe');
-                    if (btIframe && btIframe.getAttribute('src') === 'about:blank') {
-                        loadIframeWithLoader('baotang360-iframe', 'baotang360-loader', BAOTANG_360_URL);
-                    }
+                    if (btIframe && btIframe.getAttribute('src') === 'about:blank') btIframe.src = BAOTANG_360_URL;
                 }
             }
-
-            if (tabName !== 'nhipsong') {
-                stopNhipSongIframe();
-            } else {
-                const nsIframe = document.getElementById('nhipsong-iframe');
-                if (nsIframe && nsIframe.getAttribute('src') === 'about:blank') {
-                    loadIframeWithLoader('nhipsong-iframe', 'nhipsong-loader', NHIPSONG_URL);
-                }
-            }
-
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function openMuseumPortalTab() {
             switchMainTab('vr360');
             setVRMode('museum');
-        }
-
-        function openNhipSongPortalTab() {
-            switchMainTab('nhipsong');
-        }
-
-        function reloadNhipSong() {
-            loadIframeWithLoader('nhipsong-iframe', 'nhipsong-loader', NHIPSONG_URL);
-        }
-
-        function toggleNhipSongFullscreen() {
-            const w = document.getElementById('nhipsong-wrapper');
-            if (!document.fullscreenElement) w.requestFullscreen?.(); else document.exitFullscreen?.();
         }
 
         function toggleMobileMenu(forceState) {
@@ -1636,7 +1333,7 @@
                 image: 'https://upload.wikimedia.org/wikipedia/commons/0/0f/Chua_Chan_mount..JPG',
                 caption: 'Núi Chứa Chan (Xuân Lộc) sừng sững giữa đồng bằng',
                 summary: 'Núi Chứa Chan và thác Trị An gắn liền với những thiên truyện cổ nhân văn của đồng bào bản địa Chơ Ro, Châu Mạ, S’tiêng.',
-                sacredValue: 'Nổi bật với “Sự tích thác Trị An” (Sora Đina – Điểu Du cùng lòng vị tha của già làng Sora Đin hóa giải hận thù hai buôn làng) và làn điệu hát kể đối đáp Tăm pớt mộc mạc của người Mạ.',
+                sacredValue: 'Nổi bật với “Sự tích thác Trị An” (Sora Đina – Điểu Du hóa giải hận thù hai buôn làng) cùng làn điệu hát kể đối đáp Tăm pớt mộc mạc của người Mạ.',
                 spiritualSites: ['Sự tích thác Trị An', 'Sự tích sông Ray', 'Hát đối đáp Tăm pớt'],
                 gradient: 'from-cyan-950 via-dn-riverMid to-slate-900'
             },
@@ -1735,7 +1432,7 @@
                 fallbackImage: "https://upload.wikimedia.org/wikipedia/commons/1/18/Cat_Tien_National_Park%2C_Vietnam.jpg",
                 imageCaption: "Không gian diễn xướng dân gian núi rừng Đồng Nai",
                 excerpt: "“Kỷ niệm ngày ấy, chúng mình lúc mới gặp nhau, kỷ niệm còn đó, những ngày ta là một đôi. Đẹp như đôi cánh diều, trâm cài trên làn tóc dài. Tình mình đẹp lắm như cây rừng mãi mãi còn xanh…” (Lời hát Tăm pớt – nghệ nhân Ka Rỉn)",
-                summary: "Cùng với làn điệu hát kể đối đáp Tăm pớt của người Mạ ở Tà Lài (Tân Phú), truyện cổ 'Sự tích thác Trị An' kể về chàng Sora Đina (Châu Mạ), nàng Điểu Du (Châu Ro) và tấm lòng vị tha của già làng Sora Đin biết lấy tri ân hóa giải hận thù giữa hai buôn làng nên dòng thác mang tên Tri Ân (Trị An).",
+                summary: "Cùng với làn điệu hát kể đối đáp Tăm pớt của người Mạ ở Tà Lài (Tân Phú), truyện cổ 'Sự tích thác Trị An' kể về chàng Sora Đina (Châu Mạ) và nàng Điểu Du (Châu Ro) lấy lòng tri ân hóa giải hận thù giữa hai buôn làng nên dòng thác mang tên Tri Ân (Trị An).",
                 value: "Báu vật văn học truyền miệng ca ngợi hòa hợp dân tộc, tình yêu thiên nhiên và lòng thủy chung của cư dân bản địa Đồng Nai."
             },
             {
@@ -1782,8 +1479,8 @@
                 image: "https://file3.qdnd.vn/data/images/13/2025/09/17/upload_2288/1%203.jpg?dpi=150&quality=100&w=870",
                 fallbackImage: "https://media.baodongnai.com.vn/upload/image/202402/medium/315172_34_20240203095433.jpg",
                 imageCaption: "Thi tướng Huỳnh Văn Nghệ (1914 – 1977)",
-                excerpt: "“Ai về xứ Bắc ta đi với / Thăm lại non sông giống Lạc Hồng / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.” (Nhớ Bắc – nguyên tác 1946)",
-                summary: "Vị chỉ huy quân sự lừng danh của Chiến khu Đ được truy tặng Giải thưởng Nhà nước về VHNT (2007). Ngoài kiệt tác 'Nhớ Bắc' (1946), ông còn sáng tác bài thơ xúc động 'Bà bán cau' (1935), tập thơ 'Chiến khu xanh', 'Bên dòng sông xanh' (Bên bờ sông xanh).",
+                excerpt: "“Ai về xứ Bắc ta đi với / Thăm lại non sông giống Lạc Hồng / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.” (Nhớ Bắc – nguyên tác)",
+                summary: "Vị chỉ huy quân sự lừng danh của Chiến khu Đ được truy tặng Giải thưởng Nhà nước về VHNT (2007). Ngoài kiệt tác 'Nhớ Bắc' (1946), ông còn sáng tác bài thơ xúc động 'Bà bán cau', tập thơ 'Chiến khu xanh', 'Bên dòng sông xanh'.",
                 value: "Tạo nên tượng đài 'Thi tướng' độc nhất vô nhị: hào sảng khí phách anh hùng mà vẫn dạt dào tình cảm cội nguồn dân tộc."
             },
             {
@@ -1795,7 +1492,7 @@
                 fallbackImage: "https://baotangvanhoc.vn/wp-content/uploads/2022/02/Nha-van-Ly-Van-Sam-1-373x500.jpg",
                 imageCaption: "Nhà văn Lý Văn Sâm (1921 – 2000)",
                 excerpt: "“Phụng dừng ngựa lại dưới chân một trái đồi nhỏ để tìm phương hướng. Nàng nhìn quanh mình, chỉ thấy rừng cây trùng điệp chìm trong bóng tối mênh mang và ngửa mặt lên cao cũng vẫn một vòm trời chót vót tối om như địa ngục.” (Kòn Trô)",
-                summary: "Sinh ngày 17/2/1921 (quê nội làng Bình Long, Vĩnh Cửu), từng là Chủ tịch Hội Văn nghệ Đồng Nai, Lý Văn Sâm (Giải thưởng Nhà nước về VHNT 2007) khởi đầu văn nghiệp với kiệt tác đường rừng 'Kòn Trô' (sáng tác 1941, đăng 1942, in 1949), sau tiếp nối với 'Nắng bên kia làng', 'Sương gió biên thùy' (1948), 'Sau dãy Trường Sơn' (1949).",
+                summary: "Sinh năm 1921 (quê nội làng Bình Long, Vĩnh Cửu), từng là Chủ tịch Hội Văn nghệ Đồng Nai, Lý Văn Sâm (Giải thưởng Nhà nước về VHNT 2007) khởi đầu văn nghiệp với kiệt tác đường rừng 'Kòn Trô' (1941), sau tiếp nối với 'Nắng bên kia làng', 'Sương gió biên thùy' (1948), 'Sau dãy Trường Sơn' (1949).",
                 value: "Mở ra không gian truyện đường rừng kỳ bí, giàu tinh thần nghĩa hiệp và tấm lòng yêu nước của văn xuôi Đồng Nai thế kỷ XX."
             },
             {
@@ -1807,7 +1504,7 @@
                 fallbackImage: "https://hopamviet.vn/assets/images/composers/BinhNguyenLoc.JPG",
                 imageCaption: "Nhà văn Bình Nguyên Lộc (1914 – 1987)",
                 excerpt: "“Một khi mắm kia ngã rạp, giống tràm lại nối ngôi nó. Rồi sau mấy đời tràm, đất thuần, cây ăn trái mới mọc được. Đời mắm tuy vô ích nhưng không uổng, như lính ngoài mặt trận vậy mà. Họ đã ngã gục cho con cháu họ hưởng…” (Rừng mắm)",
-                summary: "Tên thật là Tô Văn Tuấn, sinh trưởng ở vùng trung lưu sông Đồng Nai (Tân Uyên). Ông nổi danh với tiểu thuyết 'Đò dọc' (Giải thưởng Văn chương toàn quốc 1959–1960), tập truyện 'Ký thác' (với 'Rừng mắm', 'Đồng đội'), 'Nhốt gió', cùng những trang viết sống động về khúc sông Đồng Nai trước chợ Biên Hòa.",
+                summary: "Tên thật là Tô Văn Tuấn, sinh trưởng ở vùng trung lưu sông Đồng Nai (Tân Uyên). Ông nổi danh với tiểu thuyết 'Đò dọc' (Giải thưởng Văn chương toàn quốc 1959), tập truyện 'Ký thác' (với 'Rừng mắm'), 'Nhốt gió', cùng những trang viết sống động về khúc sông Đồng Nai trước chợ Biên Hòa.",
                 value: "Gìn giữ trọn vẹn hồn cốt văn hóa, phong tục khẩn hoang, ngôn ngữ bình dị và lòng bao dung của người miền Đông – Nam Bộ."
             },
             {
@@ -1872,18 +1569,18 @@
             items.forEach(item => {
                 const card = document.createElement('div');
                 card.className = "card-sheen bg-white/10 backdrop-blur-md border border-dn-amber/40 rounded-3xl p-6 flex flex-col justify-between hover:bg-white/15 hover:border-dn-amber transition-all group corner-ornament";
-                const thumbHtml = `<img src="${item.image}" alt="${escapeHtml(item.author)}" loading="lazy" referrerpolicy="no-referrer" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='${item.fallbackImage}';}else{this.style.display='none';}" class="w-16 h-20 rounded-2xl object-cover object-top border-2 border-dn-amber/85 shadow-md shrink-0 group-hover:scale-105 transition-transform">`;
+                const thumbHtml = `<img src="${item.image}" alt="${item.author}" loading="lazy" referrerpolicy="no-referrer" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='${item.fallbackImage}';}else{this.style.display='none';}" class="w-16 h-20 rounded-2xl object-cover object-top border-2 border-dn-amber/85 shadow-md shrink-0 group-hover:scale-105 transition-transform">`;
                 card.innerHTML = `
                     <div>
                         <div class="flex items-start gap-4 mb-3.5">${thumbHtml}
                             <div class="min-w-0">
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-dn-amber block mb-1">${escapeHtml(item.period)}</span>
-                                <h3 class="font-serif text-lg sm:text-xl font-bold text-white leading-snug mb-1">${escapeHtml(item.author)}</h3>
-                                <p class="text-xs font-semibold text-sky-300 leading-snug"><i class="fa-solid fa-book mr-1.5"></i>${escapeHtml(item.work)}</p>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-dn-amber block mb-1">${item.period}</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-white leading-snug mb-1">${item.author}</h3>
+                                <p class="text-xs font-semibold text-sky-300 leading-snug"><i class="fa-solid fa-book mr-1.5"></i>${item.work}</p>
                             </div>
                         </div>
-                        <blockquote class="italic font-serif text-sm text-dn-amberLight bg-slate-950/45 p-3.5 rounded-2xl border-l-2 border-dn-amber mb-3">${escapeHtml(item.excerpt)}</blockquote>
-                        <p class="text-xs sm:text-sm text-sky-100/80 leading-relaxed line-clamp-3">${escapeHtml(item.summary)}</p>
+                        <blockquote class="italic font-serif text-sm text-dn-amberLight bg-slate-950/35 p-3.5 rounded-2xl border-l-2 border-dn-amber mb-3">${item.excerpt}</blockquote>
+                        <p class="text-xs sm:text-sm text-sky-100/80 leading-relaxed line-clamp-3">${item.summary}</p>
                     </div>
                     <div class="pt-4 mt-4 border-t border-white/10">
                         <button onclick="openLiteratureModal(${item.id})" class="text-xs font-bold text-dn-amber hover:text-amber-200 flex items-center">
@@ -1906,51 +1603,22 @@
             });
         });
 
-        // SỬA TRIỆT ĐỂ LỖI NỀN TRẮNG / CHỮ MỜ TRONG MODAL TÁC PHẨM VĂN THƠ
         function openLiteratureModal(id) {
             const item = literatureItems.find(l => l.id === id);
             if (!item) return;
             const modalBanner = document.getElementById('modal-banner');
-            modalBanner.className = "w-full min-h-[14.5rem] sm:min-h-[16rem] relative overflow-hidden literary-section-bg p-6 sm:p-8 flex items-center justify-center text-white";
-            modalBanner.style.backgroundColor = '#0A2536';
-
-            const portraitsHtml = `
-                <div class="relative w-28 h-36 rounded-2xl overflow-hidden border-2 border-dn-amber shadow-2xl shrink-0 bg-[#0D3B54] flex items-center justify-center">
-                    <i class="fa-solid fa-feather-pointed text-dn-amber/60 text-3xl"></i>
-                    <img src="${item.image}" alt="${escapeHtml(item.author)}" referrerpolicy="no-referrer"
-                         onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='${item.fallbackImage}';}else{this.style.display='none';}"
-                         class="absolute inset-0 w-full h-full object-cover object-top">
-                </div>`;
-
-            modalBanner.innerHTML = `
-                <div aria-hidden="true" class="absolute inset-0 cloud-motif-animated opacity-75 pointer-events-none"></div>
-                <div class="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-5 w-full">
-                    ${portraitsHtml}
-                    <div class="text-center sm:text-left space-y-2.5 max-w-lg flex-1">
-                        <span class="inline-flex items-center px-3 py-1 rounded-full bg-black/50 border border-dn-amber/55 text-dn-amber text-[11px] font-semibold">
-                            <i class="fa-solid fa-feather-pointed mr-1.5"></i>${escapeHtml(item.imageCaption)}
-                        </span>
-                        <blockquote class="font-serif italic text-sm sm:text-base text-[#FFF4D6] leading-relaxed bg-[#061824]/85 border border-dn-amber/45 rounded-2xl px-4 py-3 shadow-lg">
-                            ${escapeHtml(item.excerpt)}
-                        </blockquote>
-                    </div>
-                </div>
-            `;
-
+            modalBanner.className = "w-full min-h-[13.5rem] sm:min-h-[15rem] literary-section-bg p-6 sm:p-7 flex flex-col sm:flex-row items-center justify-center gap-5 text-white cloud-motif-animated";
+            const portraitsHtml = `<img src="${item.image}" alt="${item.author}" referrerpolicy="no-referrer" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='${item.fallbackImage}';}else{this.style.display='none';}" class="w-28 h-36 rounded-2xl object-cover object-top border-2 border-dn-amber shadow-2xl shrink-0">`;
+            modalBanner.innerHTML = `${portraitsHtml}<div class="text-center sm:text-left space-y-2.5 max-w-md"><span class="inline-flex items-center px-3 py-1 rounded-full bg-black/40 border border-dn-amber/45 text-dn-amber text-[11px] font-semibold"><i class="fa-solid fa-feather-pointed mr-1.5"></i>${item.imageCaption}</span><p class="font-serif italic text-base sm:text-lg text-dn-amberLight leading-relaxed">${item.excerpt}</p></div>`;
             document.getElementById('modal-badge-1').textContent = "Văn học Đồng Nai";
             document.getElementById('modal-badge-2').textContent = item.period;
             document.getElementById('modal-title').textContent = item.author;
-            document.getElementById('modal-subtitle').innerHTML = `<i class="fa-solid fa-book-open mr-1.5"></i>${escapeHtml(item.work)}`;
+            document.getElementById('modal-subtitle').innerHTML = `<i class="fa-solid fa-book-open mr-1.5"></i>${item.work}`;
             document.getElementById('modal-sec1-title').textContent = "Tổng quan Tác giả & Tác phẩm";
             document.getElementById('modal-sec1-body').textContent = item.summary;
             document.getElementById('modal-sec2-title').textContent = "Giá trị Tư tưởng & Nghệ thuật";
             document.getElementById('modal-sec2-body').textContent = item.value;
-
-            const vrJumpBtn = document.getElementById('modal-vr-jump-btn');
-            vrJumpBtn.classList.remove('hidden');
-            vrJumpBtn.innerHTML = `<i class="fa-solid fa-vr-cardboard mr-1.5"></i>Xem tại Bảo Tàng 360°`;
-            vrJumpBtn.onclick = () => { closeDetailModal(); openMuseumPortalTab(); };
-
+            document.getElementById('modal-vr-jump-btn').classList.add('hidden');
             document.getElementById('detail-modal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
         }
@@ -1958,7 +1626,7 @@
         // ==================== DI TÍCH & BÁU VẬT ====================
         const heritageData = [
             { id: 1, title: "Văn Miếu Trấn Biên", category: "architecture", categoryLabel: "Di tích Lịch sử - Văn hiến", location: "Phường Bửu Long, TP. Biên Hòa", year: "1715 • Di tích Quốc gia", vrSiteId: "vanmieu", image: "https://upload.wikimedia.org/wikipedia/commons/2/21/V%C4%83n_Mi%E1%BA%BFu_M%C3%B4n.jpg", summary: "Văn miếu đầu tiên tại Đàng Trong – nơi ươm mầm mạch nguồn văn chương Trấn Biên.", history: "Xây dựng năm 1715 dưới thời Chúa Nguyễn Phúc Chu (Trấn thủ Nguyễn Phan Long, Ký lục Phạm Khánh Đức), phục dựng 1998–2002, thờ Chủ tịch Hồ Chí Minh, Khổng Tử cùng các danh nhân văn hóa.", value: "Biểu tượng hiếu học và đạo học phương Nam.", gradient: "from-red-950 via-dn-seal to-slate-900" },
-            { id: 2, title: "Đàn Đá Bình Đa", category: "treasure", categoryLabel: "Bảo vật Quốc gia", location: "Bảo tàng Đồng Nai", year: "~3.000 năm • Bảo vật QG (2023)", vrSiteId: "baotangdn", image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Binh_Da_Lithophone.jpg", summary: "Bộ nhạc khí đá cổ đại 3.000 năm tuổi – âm thanh khởi thủy của vùng sông Đồng Nai.", history: "Phát hiện tại Bình Đa năm 1979, gồm các thanh đá bazan ghè đẽo tinh xảo; được công nhận Bảo vật Quốc gia theo Quyết định số 41/QĐ-TTg ngày 30/01/2023.", value: "Minh chứng thẩm âm bậc thầy của cư dân cổ Đồng Nai.", gradient: "from-amber-950 via-amber-800 to-slate-900" },
+            { id: 2, title: "Đàn Đá Bình Đa", category: "treasure", categoryLabel: "Bảo vật Quốc gia", location: "Bảo tàng Đồng Nai", year: "~3.000 năm • Bảo vật QG", vrSiteId: "baotangdn", image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Binh_Da_Lithophone.jpg", summary: "Bộ nhạc khí đá cổ đại 3.000 năm tuổi – âm thanh khởi thủy của vùng sông Đồng Nai.", history: "Phát hiện tại Bình Đa năm 1979, gồm các thanh đá bazan ghè đẽo tinh xảo.", value: "Minh chứng thẩm âm bậc thầy của cư dân cổ Đồng Nai.", gradient: "from-amber-950 via-amber-800 to-slate-900" },
             { id: 3, title: "Mộ Cự Thạch Hàng Gòn", category: "architecture", categoryLabel: "Di tích QG Đặc biệt", location: "TP. Long Khánh", year: "~2.000 năm", vrSiteId: "hanggon", image: "https://baotanglichsu.vn/DataFiles/2019/05/News/Thumb/20190520-144511-1gTqbnSw.jpg", summary: "Mộ đá hoa cương khổng lồ kỳ bí, gắn liền nhiều giai thoại khảo cứu văn hóa miền Đông.", history: "Phát hiện năm 1927, ghép từ 6 tấm đá hoa cương nặng hàng chục tấn.", value: "Di sản khảo cổ độc nhất vô nhị ở Đông Nam Á.", gradient: "from-slate-800 via-dn-river to-slate-900" },
             { id: 4, title: "Khu Di Tích Chiến Khu Đ", category: "architecture", categoryLabel: "Di tích Lịch sử QG", location: "Huyện Vĩnh Cửu", year: "1946 • Cái nôi Thơ Chiến Khu", vrSiteId: "chienkhud", image: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Chi%E1%BA%BFn_Khu_%C4%90_n%C4%83m_2019_%28bi%E1%BB%83u_t%C6%B0%E1%BB%A3ng%29_%281%29.jpg", summary: "Không gian lịch sử gắn với Thi tướng Huỳnh Văn Nghệ và văn học kháng chiến miền Đông.", history: "Căn cứ địa cách mạng hình thành từ đầu năm 1946 giữa đại ngàn Vĩnh Cửu – Tân Uyên.", value: "Nuôi dưỡng chất thép và chất thơ cách mạng Đồng Nai.", gradient: "from-teal-950 via-dn-lotus to-slate-900" },
             { id: 5, title: "Vườn Quốc Gia Cát Tiên", category: "landscape", categoryLabel: "Thắng cảnh Thi ca", location: "Huyện Tân Phú", year: "UNESCO 2001", vrSiteId: "cattien", image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Cat_Tien_Park%2C_Vietnam%2C_tropical_forest.jpg", summary: "Đại ngàn bên thượng nguồn sông Đồng Nai – nguồn cảm hứng cho truyện đường rừng.", history: "Khu Dự trữ Sinh quyển Thế giới với Bàu Sấu và cây Tung cổ thụ.", value: "Bối cảnh kỳ vĩ trong tác phẩm Lý Văn Sâm, Bình Nguyên Lộc.", gradient: "from-emerald-950 via-teal-900 to-slate-900" },
@@ -2014,27 +1682,19 @@
             const item = heritageData.find(d => d.id === id);
             if (!item) return;
             const modalBanner = document.getElementById('modal-banner');
-            modalBanner.style.backgroundColor = '';
             modalBanner.className = `w-full h-56 sm:h-64 relative flex items-center justify-center overflow-hidden bg-gradient-to-br ${item.gradient}`;
-            modalBanner.innerHTML = `
-                <i class="fa-solid fa-landmark text-dn-amber/35 text-5xl"></i>
-                <img src="${item.image}" alt="${escapeHtml(item.title)}" referrerpolicy="no-referrer" onerror="this.style.display='none'" class="absolute inset-0 w-full h-full object-cover">`;
+            modalBanner.innerHTML = `<img src="${item.image}" alt="${item.title}" referrerpolicy="no-referrer" onerror="this.style.display='none'" class="w-full h-full object-cover">`;
             document.getElementById('modal-badge-1').textContent = item.categoryLabel;
             document.getElementById('modal-badge-2').textContent = item.year;
             document.getElementById('modal-title').textContent = item.title;
-            document.getElementById('modal-subtitle').innerHTML = `<i class="fa-solid fa-location-dot mr-1.5"></i>${escapeHtml(item.location)}`;
+            document.getElementById('modal-subtitle').innerHTML = `<i class="fa-solid fa-location-dot mr-1.5"></i>${item.location}`;
             document.getElementById('modal-sec1-title').textContent = "Lịch sử hình thành & Kiến trúc";
             document.getElementById('modal-sec1-body').textContent = item.history;
             document.getElementById('modal-sec2-title').textContent = "Giá trị Văn hóa – Văn học";
             document.getElementById('modal-sec2-body').textContent = item.value;
             const vrJumpBtn = document.getElementById('modal-vr-jump-btn');
-            if (item.vrSiteId) {
-                vrJumpBtn.classList.remove('hidden');
-                vrJumpBtn.innerHTML = `<i class="fa-solid fa-street-view mr-1.5"></i>Xem Street View / 360°`;
-                vrJumpBtn.onclick = () => { closeDetailModal(); launchVRTourForSite(item.vrSiteId); };
-            } else {
-                vrJumpBtn.classList.add('hidden');
-            }
+            if (item.vrSiteId) { vrJumpBtn.classList.remove('hidden'); vrJumpBtn.onclick = () => { closeDetailModal(); launchVRTourForSite(item.vrSiteId); }; }
+            else { vrJumpBtn.classList.add('hidden'); }
             document.getElementById('detail-modal').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
         }
@@ -2098,7 +1758,7 @@
                 btn.className = place.id === activeStreetViewId
                     ? "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-dn-riverMid text-white border border-dn-amber shadow-md"
                     : "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700";
-                btn.innerHTML = `<i class="fa-solid fa-location-dot mr-1.5 text-dn-amber"></i>${idx + 1}. ${escapeHtml(place.name)}`;
+                btn.innerHTML = `<i class="fa-solid fa-location-dot mr-1.5 text-dn-amber"></i>${idx + 1}. ${place.name}`;
                 btn.onclick = () => selectStreetViewPlace(place.id);
                 tabsEl.appendChild(btn);
             });
@@ -2115,20 +1775,20 @@
                     : "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700";
             });
             document.getElementById('sv-current-badge').textContent = `Google Street View 360° • ${place.name}`;
-            document.getElementById('sv-current-location').innerHTML = `<i class="fa-solid fa-map-pin mr-1 text-dn-amber"></i>${escapeHtml(place.location)}`;
+            document.getElementById('sv-current-location').innerHTML = `<i class="fa-solid fa-map-pin mr-1 text-dn-amber"></i>${place.location}`;
             document.getElementById('sv-coord-text').textContent = place.coords;
-            document.getElementById('sv-iframe-container').innerHTML = `<iframe src="${place.embedSrc}" title="Street View ${escapeHtml(place.name)}" class="w-full h-full border-0 block" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+            document.getElementById('sv-iframe-container').innerHTML = `<iframe src="${place.embedSrc}" class="w-full h-full border-0 block" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
             document.getElementById('sv-info-card').innerHTML = `
                 <div class="relative h-36 rounded-2xl overflow-hidden border border-dn-amber/35 mb-1">
-                    <img src="${place.thumb}" alt="${escapeHtml(place.name)}" referrerpolicy="no-referrer" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover">
+                    <img src="${place.thumb}" alt="${place.name}" referrerpolicy="no-referrer" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
-                    <span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full bg-dn-amber text-dn-ink text-[10px] font-bold uppercase">${escapeHtml(place.tag)}</span>
+                    <span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full bg-dn-amber text-dn-ink text-[10px] font-bold uppercase">${place.tag}</span>
                 </div>
-                <h3 class="font-serif text-2xl font-bold text-white">${escapeHtml(place.name)}</h3>
-                <p class="text-xs text-sky-300 font-semibold"><i class="fa-solid fa-location-dot mr-1.5 text-dn-amber"></i>${escapeHtml(place.location)}</p>
-                <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(place.description)}</p>
+                <h3 class="font-serif text-2xl font-bold text-white">${place.name}</h3>
+                <p class="text-xs text-sky-300 font-semibold"><i class="fa-solid fa-location-dot mr-1.5 text-dn-amber"></i>${place.location}</p>
+                <p class="text-sm text-slate-300 leading-relaxed">${place.description}</p>
                 <div class="pt-3 border-t border-slate-700 space-y-2">
-                    ${place.highlights.map(h => `<div class="text-xs text-slate-200 bg-black/30 px-3 py-2 rounded-xl border border-slate-700 flex items-start space-x-2"><i class="fa-solid fa-star text-dn-amber mt-0.5"></i><span>${escapeHtml(h)}</span></div>`).join('')}
+                    ${place.highlights.map(h => `<div class="text-xs text-slate-200 bg-black/30 px-3 py-2 rounded-xl border border-slate-700 flex items-start space-x-2"><i class="fa-solid fa-star text-dn-amber mt-0.5"></i><span>${h}</span></div>`).join('')}
                 </div>
                 <button onclick="setVRMode('tour')" class="w-full py-2.5 px-4 rounded-xl amber-metallic-btn text-dn-ink font-bold text-xs sm:text-sm flex items-center justify-center"><i class="fa-solid fa-location-crosshairs mr-2"></i>Mở Tour VR Văn Miếu • Địa Điểm Nổi Bật</button>
             `;
@@ -2140,7 +1800,8 @@
             if (!document.fullscreenElement) w.requestFullscreen?.(); else document.exitFullscreen?.();
         }
         function reloadBaoTang360() {
-            loadIframeWithLoader('baotang360-iframe', 'baotang360-loader', BAOTANG_360_URL);
+            const bt = document.getElementById('baotang360-iframe');
+            if (bt) bt.src = BAOTANG_360_URL;
         }
         function toggleBaoTang360Fullscreen() {
             const w = document.getElementById('baotang360-wrapper');
@@ -2152,6 +1813,7 @@
         function setVRMode(mode) {
             vrState.mode = mode;
 
+            // Sửa lỗi mất icon khi nút sáng vàng (icon đổi sang text-dn-ink khi active, text-dn-amber khi inactive)
             const modes = [
                 { id: 'streetview', btnId: 'vr-mode-streetview', icon: 'fa-map-pin', label: 'Street View 360° (13)' },
                 { id: 'museum', btnId: 'vr-mode-museum', icon: 'fa-building-columns', label: 'Bảo Tàng Văn Học 360°' },
@@ -2171,6 +1833,7 @@
             document.getElementById('baotang-portal-panel').classList.toggle('hidden', mode !== 'museum');
             document.getElementById('vr-tour-3dvista-panel').classList.toggle('hidden', mode !== 'tour');
 
+            // Quản lý vòng đời iframe để NGẮT ÂM THANH NGAY KHI THOÁT
             if (currentMainTab === 'vr360') {
                 if (mode === 'tour') {
                     startTourVRIframe();
@@ -2180,9 +1843,7 @@
 
                 const btIframe = document.getElementById('baotang360-iframe');
                 if (mode === 'museum') {
-                    if (btIframe && btIframe.getAttribute('src') === 'about:blank') {
-                        loadIframeWithLoader('baotang360-iframe', 'baotang360-loader', BAOTANG_360_URL);
-                    }
+                    if (btIframe && btIframe.getAttribute('src') === 'about:blank') btIframe.src = BAOTANG_360_URL;
                 } else {
                     if (btIframe && btIframe.getAttribute('src') !== 'about:blank') btIframe.src = 'about:blank';
                 }
@@ -2192,31 +1853,30 @@
         // ==================== THỬ THÁCH TRI THỨC (20 CÂU) ====================
         const allQuizQuestions = [
             { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Hai câu ca dao: 'Đồng Nai gạo trắng nước trong / Ai đi đến đó thời không muốn về' chủ yếu ca ngợi điều gì?", options: ["Sự hiểm trở của núi non", "Thiên nhiên trù phú, đất lành ấm no và tình người hào sảng", "Nghề đúc đồng cổ Biên Hòa", "Hệ thống thành lũy thời Nguyễn"], correct: 1, hint: "Chú ý hình ảnh 'gạo trắng', 'nước trong' và tâm trạng 'không muốn về'.", explanation: "Câu ca dao ca ngợi sự trù phú, phì nhiêu của vùng đất Đồng Nai và lòng mến khách khiến ai đến cũng quyến luyến." },
-            { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Trong truyền thuyết 'Sự tích thác Trị An', mối tình và lòng vị tha hóa giải hận thù gắn với đôi trai gái nào?", options: ["Sora Đina (Châu Mạ) và Điểu Du (Châu Ro)", "Đam San và H'Nhị", "Chàng Út và Nàng Sen", "Sơn Tinh và Mỵ Nương"], correct: 0, hint: "Chàng trai là con tù trưởng Sora Đin, cô gái là con tù trưởng Điểu Lôi.", explanation: "Truyền thuyết kể về chàng Sora Đina, nàng Điểu Du và tấm lòng vị tha của già làng Sora Đin lấy tri ân hóa giải mối thù hai buôn làng nên thác mang tên Tri Ân (Trị An)." },
+            { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Trong truyền thuyết 'Sự tích thác Trị An', mối tình và lòng vị tha hóa giải hận thù gắn với đôi trai gái nào?", options: ["Sora Đina (Châu Mạ) và Điểu Du (Châu Ro)", "Đam San và H'Nhị", "Chàng Út và Nàng Sen", "Sơn Tinh và Mỵ Nương"], correct: 0, hint: "Chàng trai là con tù trưởng Sora Đin, cô gái là con tù trưởng Điểu Lôi.", explanation: "Truyền thuyết kể về chàng Sora Đina và nàng Điểu Du lấy lòng tri ân hóa giải mối thù hai buôn làng nên thác mang tên Tri Ân (Trị An)." },
             { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Lối hát kể đối đáp giao duyên dân gian tiêu biểu của đồng bào Mạ tại Đồng Nai có tên gọi là gì?", options: ["Hát Quan họ", "Hát Tăm pớt", "Hát Ví giặm", "Hát Xoan"], correct: 1, hint: "Tên gọi gồm hai tiếng bắt đầu bằng T... p...", explanation: "Hát Tăm pớt là loại hình hát kể đối đáp đặc sắc của đồng bào Mạ ở Tân Phú, Định Quán." },
             { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Hoàn thành nguyên văn câu ca dao Đồng Nai: 'Rồng chầu ngoài Huế, ngựa tế Đồng Nai / ... / Thương người quân tử lạc loài tới đây.'", options: ["Nước sông trong vắt chảy dài Cửu Long", "Nước sông trong chảy lộn sông ngoài", "Thuyền ai xuôi ngược bến Bửu Long", "Trấn Biên đất rộng người thưa"], correct: 1, hint: "Miêu tả dòng nước trong chảy hòa vào sông ngoài.", explanation: "Nguyên văn: 'Rồng chầu ngoài Huế, ngựa tế Đồng Nai / Nước sông trong chảy lộn sông ngoài / Thương người quân tử lạc loài tới đây.'" },
             { cat: "folk", topic: "Dân gian & Truyền thuyết", question: "Lễ hội Sayangva (Cúng thần Lúa) là không gian diễn xướng dân gian truyền thống của dân tộc bản địa nào tại Đồng Nai?", options: ["Dân tộc Chơ Ro", "Dân tộc Tày", "Dân tộc Khmer", "Dân tộc Nùng"], correct: 0, hint: "Cộng đồng sinh sống lâu đời tại Xuân Lộc, Long Khánh, Định Quán.", explanation: "Lễ hội Sayangva là Di sản Văn hóa Phi vật thể Quốc gia của đồng bào Chơ Ro tại Đồng Nai." },
 
             { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Văn Miếu Trấn Biên – ngôi văn miếu đầu tiên tại xứ Đàng Trong – được xây dựng vào năm nào?", options: ["1698", "1715", "1775", "1802"], correct: 1, hint: "Sau cột mốc lập dinh Trấn Biên (1698) đúng 17 năm.", explanation: "Văn Miếu Trấn Biên xây dựng năm Ất Mùi (1715) dưới thời Chúa Nguyễn Phúc Chu, do Trấn thủ Nguyễn Phan Long và Ký lục Phạm Khánh Đức thực hiện." },
             { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Trịnh Hoài Đức là tác giả của bộ sách địa chí – sử học kinh điển nào mô tả toàn diện đất Trấn Biên – Gia Định xưa?", options: ["Phủ Biên Tạp Lục", "Gia Định Thành Thông Chí", "Vũ Trung Tùy Bút", "Đại Việt Sử Ký Toàn Thư"], correct: 1, hint: "Tên bộ sách gắn với thành Gia Định và ba chữ cuối 'Thành Thông Chí'.", explanation: "'Gia Định Thành Thông Chí' của Trịnh Hoài Đức là bộ bách khoa vô giá về lịch sử, địa lý, phong tục Đồng Nai – Gia Định." },
-            { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Ba danh sĩ lừng danh Trịnh Hoài Đức, Lê Quang Định và Ngô Nhân Tịnh (cùng sáng lập Bình Dương Thi Xã) được tôn xưng là gì?", options: ["Trấn Biên Tứ Trụ", "Gia Định Tam Gia", "Đồng Nai Tam Kiệt", "Bình Than Tứ Hữu"], correct: 1, hint: "Nghĩa là 'Ba bậc danh gia đất Gia Định'.", explanation: "'Gia Định Tam Gia' là ba học trò xuất sắc của thầy Võ Trường Toản, đặt nền móng cho văn học viết phương Nam." },
-            { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Bài thơ chữ Hán 'Tân Triều đãi độ' trong 'Cấn Trai thi tập' của Trịnh Hoài Đức viết về khung cảnh ở đâu?", options: ["Bến đò Tân Triều (Vĩnh Cửu)", "Thác Giang Điền", "Núi Chứa Chan", "Hồ Trị An"], correct: 0, hint: "Vùng đất nổi tiếng với bưởi Tân Triều bên sông Đồng Nai.", explanation: "'Tân Triều đãi độ' (Đợi đò Tân Triều) tái hiện vẻ đẹp thanh bình của bến đò Tân Triều xưa." },
+            { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Ba danh sĩ lừng danh Trịnh Hoài Đức, Lê Quang Định và Ngô Nhân Tịnh (cùng sáng lập Bình Dương Thi Xã) được tôn xưng là gì?", options: ["Trấn Biên Tứ Trụ", "Gia Định Tam Gia", "Đồng Nai Tam Kiệt", "Bình Than Tứ Hữu"], correct: 1, hint: "Nghĩa là 'Ba bậc danh gia đất Gia Định'.", explanation: "'Gia Định Tam Gia' là ba học trò xuất sắc của thầy Võ Trường Toản, đặt nền móng cho văn học viết phương Nam." },{ cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Bài thơ chữ Hán 'Tân Triều đãi độ' trong 'Cấn Trai thi tập' của Trịnh Hoài Đức viết về khung cảnh ở đâu?", options: ["Bến đò Tân Triều (Vĩnh Cửu)", "Thác Giang Điền", "Núi Chứa Chan", "Hồ Trị An"], correct: 0, hint: "Vùng đất nổi tiếng với bưởi Tân Triều bên sông Đồng Nai.", explanation: "'Tân Triều đãi độ' (Đợi đò Tân Triều) tái hiện vẻ đẹp thanh bình của bến đò Tân Triều xưa." },
             { cat: "classical", topic: "Trung đại & Gia Định Tam Gia", question: "Thượng thư Lê Quang Định (một trong Gia Định Tam Gia) là tác giả bộ địa chí đầu tiên của nước Việt Nam thống nhất năm 1806 có tên là gì?", options: ["Hoàng Việt nhất thống dư địa chí", "Lịch triều hiến chương loại chí", "Tang thương ngẫu lục", "Kiến văn tiểu lục"], correct: 0, hint: "Nhan đề có cụm từ 'Hoàng Việt nhất thống...'.", explanation: "Năm 1806, Lê Quang Định hoàn thành 'Hoàng Việt nhất thống dư địa chí' (và được Ngô Nhân Tịnh tham gia nhuận chính)." },
 
             { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Hai câu thơ nguyên tác của Huỳnh Văn Nghệ trong bài 'Nhớ Bắc' là câu nào?", options: ["'Từ thuở mang gươm đi mở cõi / Nghìn năm thương nhớ đất Thăng Long'", "'Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long'", "'Từ thuở theo cha đi mở cõi / Đêm ngày thương nhớ đất Thăng Long'", "'Từ lúc ra đi xây chiến khu / Lòng vẫn hướng về đất Thăng Long'"], correct: 1, hint: "Nguyên tác dùng chữ 'Từ độ' và 'Trời Nam'.", explanation: "Theo bản gốc của Thi tướng Huỳnh Văn Nghệ: 'Ai về xứ Bắc ta đi với / Thăm lại non sông giống Lạc Hồng / Từ độ mang gươm đi mở cõi / Trời Nam thương nhớ đất Thăng Long.'" },
-            { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Bài thơ 'Bà bán cau' khắc họa hình ảnh người mẹ tảo tần quê hương Tân Uyên là sáng tác của ai?", options: ["Huỳnh Văn Nghệ", "Lý Văn Sâm", "Bình Nguyên Lộc", "Hoàng Văn Bổn"], correct: 0, hint: "Tác giả cũng chính là 'Thi tướng Chiến khu Đ'.", explanation: "'Bà bán cau' là bài thơ xúc động về tình mẫu tử do Huỳnh Văn Nghệ sáng tác năm 1935." },
+            { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Bài thơ 'Bà bán cau' khắc họa hình ảnh người mẹ tảo tần quê hương Tân Uyên là sáng tác của ai?", options: ["Huỳnh Văn Nghệ", "Lý Văn Sâm", "Bình Nguyên Lộc", "Hoàng Văn Bổn"], correct: 0, hint: "Tác giả cũng chính là 'Thi tướng Chiến khu Đ'.", explanation: "'Bà bán cau' là bài thơ xúc động về tình mẫu tử do Huỳnh Văn Nghệ sáng tác thời trẻ." },
             { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Nhà văn quê nội làng Bình Long (Vĩnh Cửu), từng là Chủ tịch Hội Văn nghệ Đồng Nai, nổi danh với truyện đường rừng 'Kòn Trô' là ai?", options: ["Lý Văn Sâm", "Hoàng Văn Bổn", "Bình Nguyên Lộc", "Trịnh Hoài Đức"], correct: 0, hint: "Ông sinh năm 1921, được truy tặng Giải thưởng Nhà nước năm 2007.", explanation: "Nhà văn Lý Văn Sâm (1921–2000) là cây bút mở đầu xuất sắc cho dòng truyện đường rừng Đồng Nai." },
             { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Nhà văn Hoàng Văn Bổn (quê Bình Lợi, Vĩnh Cửu) viết tiểu thuyết đầu tay nào năm 1952?", options: ["Trên mảnh đất này", "Vỡ đất", "Mùa mưa", "Lũ chúng tôi"], correct: 1, hint: "Nhan đề gồm hai chữ gợi hình ảnh khai hoang và kháng chiến.", explanation: "Tiểu thuyết 'Vỡ đất' (1952) đánh dấu bước trưởng thành rực rỡ của nhà văn chiến sĩ Hoàng Văn Bổn." },
             { cat: "war", topic: "Chiến khu Đ & Đường rừng", question: "Địa danh lịch sử nào ở huyện Vĩnh Cửu là cái nôi của thơ văn kháng chiến 'Miền Đông gian lao mà anh dũng'?", options: ["Chiến khu Đ", "Cù Lao Phố", "Đồi Bửu Long", "Hang Gòn"], correct: 0, hint: "Căn cứ hình thành từ đầu năm 1946 giữa rừng Mã Đà.", explanation: "Chiến khu Đ là trái tim miền Đông và nguồn cảm hứng lớn của Huỳnh Văn Nghệ, Hoàng Văn Bổn, Bùi Cát Vũ." },
 
-            { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Nhà văn Bình Nguyên Lộc (1914–1987, tên thật Tô Văn Tuấn) là tác giả của tiểu thuyết nào đoạt Giải thưởng Văn chương toàn quốc 1959–1960?", options: ["Đò dọc", "Kòn Trô", "Vỡ đất", "Tân Triều đãi độ"], correct: 0, hint: "Gắn với hình ảnh con thuyền buôn xuôi ngược sông nước Nam Bộ.", explanation: "'Đò dọc' là tiểu thuyết tiêu biểu nhất của Bình Nguyên Lộc bên cạnh tập truyện ngắn 'Ký thác' (có 'Rừng mắm')." },
+            { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Nhà văn Bình Nguyên Lộc (1914–1987, tên thật Tô Văn Tuấn) là tác giả của tiểu thuyết nào đoạt Giải thưởng Văn chương toàn quốc 1959?", options: ["Đò dọc", "Kòn Trô", "Vỡ đất", "Tân Triều đãi độ"], correct: 0, hint: "Gắn với hình ảnh con thuyền buôn xuôi ngược sông nước Nam Bộ.", explanation: "'Đò dọc' (1959) là tiểu thuyết tiêu biểu nhất của Bình Nguyên Lộc bên cạnh truyện ngắn 'Rừng mắm'." },
             { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Đoạn văn: 'Đời mắm tuy vô ích nhưng không uổng, như lính ngoài mặt trận vậy mà. Họ đã ngã gục cho con cháu họ hưởng…' trích từ tác phẩm nào?", options: ["Rừng mắm (Bình Nguyên Lộc)", "Kòn Trô (Lý Văn Sâm)", "Miền đất ven sông (Hoàng Văn Bổn)", "Gia Định Thành Thông Chí (Trịnh Hoài Đức)"], correct: 0, hint: "Truyện ngắn trong tập 'Ký thác' nói về loài cây tiên phong lấn biển mở đất.", explanation: "Đây là câu văn nổi tiếng trong truyện ngắn 'Rừng mắm' của nhà văn Bình Nguyên Lộc." },
             { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Bộ tiểu thuyết sử thi đồ sộ gồm 3 tập 'Miền đất ven sông' (1983–1986) viết về mảnh đất và con người bên sông Đồng Nai là của ai?", options: ["Hoàng Văn Bổn", "Lý Văn Sâm", "Ngô Nhân Tịnh", "Huỳnh Văn Nghệ"], correct: 0, hint: "Tác giả sinh tại Bình Lợi (Vĩnh Cửu), từng viết 'Trên mảnh đất này'.", explanation: "'Miền đất ven sông' là bộ tiểu thuyết sử thi xuất sắc của nhà văn Hoàng Văn Bổn." },
-            { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Bảo vật Quốc gia nào tại Bảo tàng Đồng Nai có niên đại khoảng 3.000 năm (được công nhận năm 2023)?", options: ["Đàn đá Bình Đa", "Trống đồng Cổ Loa", "Ấn vàng Hoàng đế chi bảo", "Bình gốm Chu Đậu"], correct: 0, hint: "Tìm thấy năm 1979 tại phường Bình Đa (Biên Hòa).", explanation: "Đàn đá Bình Đa được Thủ tướng Chính phủ công nhận Bảo vật Quốc gia theo Quyết định số 41/QĐ-TTg ngày 30/01/2023." },
+            { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Bảo vật Quốc gia nào tại Bảo tàng Đồng Nai có niên đại khoảng 3.000 năm?", options: ["Đàn đá Bình Đa", "Trống đồng Cổ Loa", "Ấn vàng Hoàng đế chi bảo", "Bình gốm Chu Đậu"], correct: 0, hint: "Tìm thấy năm 1979 tại phường Bình Đa (Biên Hòa).", explanation: "Đàn đá Bình Đa được công nhận Bảo vật Quốc gia năm 2013." },
             { cat: "prose", topic: "Văn xuôi Sử thi & Di sản", question: "Sắc men đặc trưng làm nên danh tiếng cho nghề gốm truyền thống Biên Hòa là gì?", options: ["Men xanh đồng trổ bông", "Men lam Huế", "Men ngọc Chu Đậu", "Men nâu Phù Lãng"], correct: 0, hint: "Loại men xanh ngọc ngả đồng cổ với chấm men hoa văn.", explanation: "Men 'xanh đồng trổ bông' là linh hồn của nghệ thuật gốm mỹ nghệ Biên Hòa." }
         ];
 
-        const QUIZ_BEST_KEY = 'dongnai_lit_quiz_best_v5';
+        const QUIZ_BEST_KEY = 'dongnai_lit_quiz_best_v4';
         let quizMode = 'practice', activeQuizList = [...allQuizQuestions], currentQuizIdx = 0, quizScore = 0, correctCount = 0, currentStreak = 0, maxStreak = 0, quizAnswered = false;
         let lifelines = { half: 2, hint: 2 }, quizHistory = [], timerInterval = null, timeLeft = 20;
 
@@ -2273,7 +1933,7 @@
             });
             const fb = document.getElementById('quiz-feedback'); fb.classList.remove('hidden');
             fb.className = "mt-6 p-5 rounded-2xl bg-rose-50 border border-rose-300 text-rose-950 text-sm";
-            fb.innerHTML = `<div class="font-bold text-rose-700 mb-1"><i class="fa-solid fa-hourglass-end mr-1.5"></i>Hết 20 giây!</div>${escapeHtml(q.explanation)}`;
+            fb.innerHTML = `<div class="font-bold text-rose-700 mb-1"><i class="fa-solid fa-hourglass-end mr-1.5"></i>Hết 20 giây!</div>${q.explanation}`;
             showNextQuestionBtn();
         }
         function updateLifelineButtons() {
@@ -2313,7 +1973,7 @@
             ['A','B','C','D'].forEach((lt, idx) => {
                 const btn = document.createElement('button');
                 btn.className = "w-full text-left p-4 rounded-2xl bg-dn-ivory hover:bg-dn-amberLight/65 border border-slate-300 hover:border-dn-amber transition-all flex items-center space-x-3.5 group";
-                btn.innerHTML = `<span class="w-9 h-9 rounded-xl bg-white border border-slate-300 group-hover:bg-dn-river group-hover:text-white font-bold text-sm flex items-center justify-center shrink-0">${lt}</span><span class="text-sm sm:text-base text-dn-ink font-medium">${escapeHtml(q.options[idx])}</span>`;
+                btn.innerHTML = `<span class="w-9 h-9 rounded-xl bg-white border border-slate-300 group-hover:bg-dn-river group-hover:text-white font-bold text-sm flex items-center justify-center shrink-0">${lt}</span><span class="text-sm sm:text-base text-dn-ink font-medium">${q.options[idx]}</span>`;
                 btn.onclick = () => handleQuizSelect(idx);
                 optionsEl.appendChild(btn);
             });
@@ -2358,10 +2018,10 @@
             feedbackEl.classList.remove('hidden');
             if (isCorrect) {
                 feedbackEl.className = "mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 text-sm leading-relaxed";
-                feedbackEl.innerHTML = `<div class="font-bold text-emerald-700 mb-1"><i class="fa-solid fa-circle-check mr-1.5"></i>Chính xác! (+${pts} điểm${currentStreak >= 2 ? ` • Combo ${currentStreak} 🔥` : ''})</div>${escapeHtml(q.explanation)}`;
+                feedbackEl.innerHTML = `<div class="font-bold text-emerald-700 mb-1"><i class="fa-solid fa-circle-check mr-1.5"></i>Chính xác! (+${pts} điểm${currentStreak >= 2 ? ` • Combo ${currentStreak} 🔥` : ''})</div>${q.explanation}`;
             } else {
                 feedbackEl.className = "mt-6 p-5 rounded-2xl bg-amber-50 border border-amber-300 text-amber-950 text-sm leading-relaxed";
-                feedbackEl.innerHTML = `<div class="font-bold text-amber-800 mb-1"><i class="fa-solid fa-lightbulb mr-1.5"></i>Chưa chính xác!</div>${escapeHtml(q.explanation)}`;
+                feedbackEl.innerHTML = `<div class="font-bold text-amber-800 mb-1"><i class="fa-solid fa-lightbulb mr-1.5"></i>Chưa chính xác!</div>${q.explanation}`;
             }
 
             showNextQuestionBtn();
@@ -2521,7 +2181,6 @@
             loadQuizQuestion();
         };
     </script>
-
 <!-- Thanh điều hướng hệ sinh thái Bảo tàng số (dán trước </body>) -->
 <div id="bt-nav" class="bt-nav" role="region" aria-label="Điều hướng Bảo tàng số">
   <button type="button" class="bt-nav__pill" aria-expanded="false" aria-controls="bt-nav-drawer">
@@ -2789,6 +2448,5 @@
       if (e.key === "Escape") toggle(false);
     });
   })();
-</script>
-</body>
+</script></body>
 </html>
